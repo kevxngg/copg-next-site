@@ -28,9 +28,7 @@
     .then(rel => {
       if (!rel || !/^v?[\d.]+$/.test(rel.tag_name || '')) return;
       const tag = rel.tag_name.startsWith('v') ? rel.tag_name : 'v' + rel.tag_name;
-      document.querySelectorAll('[data-version]').forEach(el => { el.textContent = `${tag} available`; });
-      const line = document.querySelector('[data-version-line]');
-      if (line) line.textContent = `${tag} — free, open source and updated through your root manager.`;
+      if (window.SiteI18n) window.SiteI18n.setVersion(tag);
     })
     .catch(() => {});
 })();
