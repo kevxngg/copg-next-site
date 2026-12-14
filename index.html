@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>COPG Next — Open-source per-app device spoofing for Android</title>
+<meta name="description" content="COPG Next gives every game and app its own phone: device, CPU, GPU, identifiers, SIM and region. Open-source Zygisk module with a WebUI, per app only, no reboot.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:title" content="COPG Next">
+<meta property="og:description" content="Give every game and app its own phone. Open-source, per app, no reboot.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <video class="bg__video" src="assets/bg.mp4" autoplay muted loop playsinline preload="auto"></video>
+  <div class="bg__shade"></div>
+</div>
+
+<header class="nav">
+  <a class="nav__brand" href="#top"><img src="assets/icon.png" alt="" width="28" height="28">COPG Next</a>
+  <nav class="nav__links">
+    <a href="#how">How it works</a>
+    <a href="#features">Features</a>
+    <a href="#install">Install</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn--small" href="https://github.com/kevxngg/COPG-Next/releases/latest">Download</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="hero__eyebrow reveal"><span class="dot"></span><span data-version>Latest release</span> · Zygisk module for Android</p>
+    <h1 class="hero__title reveal">Give every app<br><span>its own phone.</span></h1>
+    <p class="hero__lead reveal">COPG Next makes the games and apps you choose believe they run on a different device — model, CPU, GPU, identifiers, SIM and region — while the rest of your phone stays exactly as it is.</p>
+    <div class="hero__cta reveal">
+      <a class="btn" href="https://github.com/kevxngg/COPG-Next/releases/latest">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Download latest release
+      </a>
+      <a class="btn btn--ghost" href="https://github.com/kevxngg/COPG-Next">View source on GitHub</a>
+    </div>
+    <ul class="hero__facts reveal">
+      <li><strong>Open source</strong><span>Apache-2.0</span></li>
+      <li><strong>Per app</strong><span>nothing system-wide</span></li>
+      <li><strong>No reboot</strong><span>applies on next launch</span></li>
+      <li><strong>Android 10+</strong><span>arm64</span></li>
+    </ul>
+  </section>
+
+  <section class="section" id="what">
+    <div class="section__head reveal">
+      <p class="kicker">What it is</p>
+      <h2>A different flagship for each game. Your real phone for everything else.</h2>
+    </div>
+    <div class="cards cards--3">
+      <article class="card reveal">
+        <h3>Unlock what games hide</h3>
+        <p>Many games keep high-FPS modes, HD graphics or premium tiers for a short list of flagships. COPG Next lets a game see one of those flagships, so it can offer the options it would show on that device.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Scoped to one process</h3>
+        <p>Profiles apply only inside the app you pick, at the moment it starts. Nothing is written to system partitions, no system service is patched, and every other app keeps seeing your real device.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Managed from a WebUI</h3>
+        <p>A control panel built into the module: pick an app, assign a device, toggle options and relaunch. New devices, games, CPUs and GPUs arrive online, listed by name before you add them.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="section__head reveal">
+      <p class="kicker">How it works</p>
+      <h2>From the tap on the icon to the spoofed device, in five steps.</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="step__n">01</span><div><h3>Zygote forks the app</h3><p>Every Android app is forked from zygote. Zygisk (Zygisk Next or ReZygisk) lets a module run code right at that moment, before the app runs any code of its own.</p></div></li>
+      <li class="step reveal"><span class="step__n">02</span><div><h3>COPG Next checks its list</h3><p>If the app is in your configuration, its profile is loaded. If not, the module unloads itself and the app starts completely untouched.</p></div></li>
+      <li class="step reveal"><span class="step__n">03</span><div><h3>Device and CPU are swapped</h3><p>System properties change through a private copy-on-write view for that process only, and a fake <code>/proc/cpuinfo</code> is mounted in the app's own mount namespace.</p></div></li>
+      <li class="step reveal"><span class="step__n">04</span><div><h3>GPU and identity follow</h3><p>GPU strings are rewritten in OpenGL ES, Vulkan, EGL and the vendor driver. Identifiers, DRM, display and network options go through a hook engine loaded only into apps that use them.</p></div></li>
+      <li class="step reveal"><span class="step__n">05</span><div><h3>Remove it, and it's gone</h3><p>Take an app off the list and it starts clean on its next launch. No reboot, no leftovers.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="section" id="features">
+    <div class="section__head reveal">
+      <p class="kicker">Features</p>
+      <h2>Everything an app can read about your phone, per app.</h2>
+    </div>
+    <div class="cards cards--grid">
+      <article class="card reveal"><span class="card__tag">Device</span><h3>Device profiles</h3><p>Brand, model, manufacturer, fingerprint, SDK and advanced Build fields. Picking a device also turns on its real chip's CPU and GPU.</p></article>
+      <article class="card reveal"><span class="card__tag">Hardware</span><h3>CPU</h3><p>A fake <code>/proc/cpuinfo</code> for the app only — Snapdragon 8 Gen 3, 8 Elite, 8 Elite Gen 5 and more — plus a Block CPU mode.</p></article>
+      <article class="card reveal"><span class="card__tag">Hardware</span><h3>GPU</h3><p>GPU name, vendor, IDs and driver versions across every known read path, from OpenGL ES and Vulkan down to the vendor driver.</p></article>
+      <article class="card reveal"><span class="card__tag">Display</span><h3>Refresh rate &amp; density</h3><p>The refresh rate and DPI the app reads, for games that cap FPS by what they think the screen can do.</p></article>
+      <article class="card reveal"><span class="card__tag">Identity</span><h3>Identifiers &amp; DRM</h3><p>Android ID, boot ID, GSF and advertising IDs, Widevine level, IMEI, IMSI, ICCID and MAC addresses — derived or exact.</p></article>
+      <article class="card reveal"><span class="card__tag">Network</span><h3>SIM, region &amp; location</h3><p>Carrier and country, language and time zone, city or map location, cell tower, per-app proxy and VPN hiding.</p></article>
+      <article class="card reveal"><span class="card__tag">Privacy</span><h3>App behaviour</h3><p>Hide developer options and mock location, report a Play Store install source, and comfort tweaks while a game is open.</p></article>
+      <article class="card reveal"><span class="card__tag">Diagnostics</span><h3>Spoof report</h3><p>See what an app really receives, part by part, with the reason when something isn't applied and the modules that get in the way.</p></article>
+    </div>
+    <p class="note reveal">The GPU spoof changes what an app <em>reads</em>. Your real GPU, its extensions and its performance stay the same. Extra FPS or graphics options depend on each game and its servers.</p>
+  </section>
+
+  <section class="section" id="install">
+    <div class="section__head reveal">
+      <p class="kicker">Install</p>
+      <h2>Four requirements, five steps.</h2>
+    </div>
+    <div class="split">
+      <div class="card reveal">
+        <h3>You need</h3>
+        <dl class="req">
+          <div><dt>Android</dt><dd>10 or newer · identifiers and region need 12+</dd></div>
+          <div><dt>Architecture</dt><dd>ARM64 (arm64-v8a)</dd></div>
+          <div><dt>Root</dt><dd>KernelSU, APatch or Magisk — only one installed</dd></div>
+          <div><dt>Zygisk</dt><dd>Zygisk Next or ReZygisk (Magisk's built-in Zygisk off)</dd></div>
+        </dl>
+      </div>
+      <ol class="card reveal list">
+        <li>Download the ZIP from the <a href="https://github.com/kevxngg/COPG-Next/releases/latest">latest release</a>.</li>
+        <li>Install it from your root manager → <b>Modules → Install from storage</b>.</li>
+        <li>Reboot once.</li>
+        <li>Open the WebUI → <b>Library → Packages → Add</b>, pick the app and assign a device.</li>
+        <li>Tap <b>⋮ → Relaunch with profile</b>. Done.</li>
+      </ol>
+    </div>
+    <p class="note reveal">Updates arrive through your root manager like any other module and keep your configuration. The module ID is <code>COPG</code>, so it replaces the original COPG instead of installing next to it.</p>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section__head reveal">
+      <p class="kicker">FAQ</p>
+      <h2>Good to know.</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>Will a game always unlock 120 FPS?</summary><p>No. COPG Next changes what the game reads about your device. Which options a game offers for that device is decided by the game and often by its servers.</p></details>
+      <details class="reveal"><summary>Does it affect other apps or the system?</summary><p>No. Profiles live inside the process of each app you add. The system and every other app keep seeing your real phone.</p></details>
+      <details class="reveal"><summary>Something isn't applied. Where do I start?</summary><p>Open <b>⋮ → Spoof report</b> on the app. It shows each part as applied, partly applied or not applied, and why — for example another LSPosed/Vector module scoping the same app.</p></details>
+      <details class="reveal"><summary>Is this the original COPG?</summary><p>No. COPG Next is an open-source fork of COPG by Alireza Parsi, with a rewritten native engine and new features. It does not include, copy or unlock the original's closed binaries or PRO features.</p></details>
+    </div>
+  </section>
+
+  <section class="final reveal">
+    <h2>Ready to give your games a flagship?</h2>
+    <p data-version-line>Free, open source and updated through your root manager.</p>
+    <div class="hero__cta">
+      <a class="btn" href="https://github.com/kevxngg/COPG-Next/releases/latest">Download latest release</a>
+      <a class="btn btn--ghost" href="https://github.com/kevxngg/COPG-Next/issues">Report a bug</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>COPG Next is a fork of <a href="https://github.com/AlirezaParsi/COPG">COPG</a> by Alireza Parsi. For the full original feature set, support him with an official <a href="https://vendors.copg.my">COPG PRO</a> license.</p>
+  <p>Apache-2.0 · <a href="https://github.com/kevxngg/COPG-Next">github.com/kevxngg/COPG-Next</a></p>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
