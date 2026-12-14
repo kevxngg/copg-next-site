@@ -181,6 +181,7 @@ h3 { margin: 0 0 8px; font-size: 18px; letter-spacing: -.01em; }
 .lang__code { width: 30px; flex-shrink: 0; font: 600 11px/1 var(--font); letter-spacing: .04em; color: var(--muted);
   text-transform: uppercase; text-align: center; padding: 5px 0; border-radius: 6px; background: rgba(255,255,255,.06); }
 .lang__menu:focus { outline: none; }
+.lang__menu[hidden] { display: none !important; }
 .lang__name [dir="rtl"] { align-self: flex-start; }
 .lang__name { display: flex; flex-direction: column; gap: 1px; min-width: 0; flex: 1; }
 .lang__check { width: 16px; height: 16px; color: var(--accent-2); opacity: 0; flex-shrink: 0; }

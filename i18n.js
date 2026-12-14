@@ -451,8 +451,9 @@ foot:"COPG Next는 Alireza Parsi의 COPG 포크입니다. 원본의 모든 기�
     const opts = [...menu.children];
     let active = -1;
     const setActive = i => { active = (i + opts.length) % opts.length; opts.forEach((o, k) => o.classList.toggle('is-active', k === active)); opts[active].scrollIntoView({ block: 'nearest' }); menu.setAttribute('aria-activedescendant', opts[active].id); };
-    const open = () => { box.classList.add('is-open'); btn.setAttribute('aria-expanded', 'true'); setActive(opts.findIndex(o => o.dataset.lang === lang)); menu.focus({ preventScroll: true }); };
-    const close = (focusBtn) => { box.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false'); opts.forEach(o => o.classList.remove('is-active')); if (focusBtn) btn.focus(); };
+    let hideTimer;
+    const open = () => { clearTimeout(hideTimer); menu.hidden = false; void menu.offsetWidth; box.classList.add('is-open'); btn.setAttribute('aria-expanded', 'true'); setActive(opts.findIndex(o => o.dataset.lang === lang)); menu.focus({ preventScroll: true }); };
+    const close = (focusBtn) => { if (!box.classList.contains('is-open')) return; box.classList.remove('is-open'); clearTimeout(hideTimer); hideTimer = setTimeout(() => { menu.hidden = true; }, 160); btn.setAttribute('aria-expanded', 'false'); opts.forEach(o => o.classList.remove('is-active')); if (focusBtn) btn.focus(); };
     const choose = code => { lang = code; try { localStorage.setItem(KEY, lang); } catch (_) {} apply(); close(true); };
     btn.addEventListener('click', () => (box.classList.contains('is-open') ? close() : open()));
     btn.addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); open(); } });
