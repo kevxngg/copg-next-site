@@ -3,6 +3,7 @@
    The language follows the phone or browser (navigator.languages); the picker in the
    top bar overrides it and is remembered. Arabic switches the page to right-to-left. */
 (() => {
+  const EN_NAMES = { en: 'English', es: 'Spanish', pt: 'Portuguese', fr: 'French', de: 'German', ru: 'Russian', ar: 'Arabic', hi: 'Hindi', id: 'Indonesian', zh: 'Chinese', ja: 'Japanese', ko: 'Korean' };
   const NAMES = { en: 'English', es: 'Español', pt: 'Português', fr: 'Français', de: 'Deutsch', ru: 'Русский', ar: 'العربية', hi: 'हिन्दी', id: 'Bahasa Indonesia', zh: '中文', ja: '日本語', ko: '한국어' };
   const RTL = new Set(['ar']);
   const T = {
@@ -426,15 +427,45 @@ foot:"COPG Next는 Alireza Parsi의 COPG 포크입니다. 원본의 모든 기�
     document.documentElement.dir = RTL.has(lang) ? 'rtl' : 'ltr';
     for (const el of nodes) el.textContent = t(el.dataset.i18n);
     document.querySelectorAll('[data-version]').forEach(el => { el.textContent = version ? t('v_avail').replace('{v}', version) : t('v_latest'); });
-    const sel = document.getElementById('lang');
-    if (sel && sel.value !== lang) sel.value = lang;
+    const cur = document.querySelector('.lang__cur');
+    if (cur) cur.textContent = NAMES[lang];
+    document.querySelectorAll('.lang__opt').forEach(o => o.setAttribute('aria-selected', String(o.dataset.lang === lang)));
+    const menu = document.querySelector('.lang__menu'); if (menu) menu.setAttribute('aria-label', t('lang_label'));
     document.title = 'COPG Next — ' + t('hero_tag');
   }
 
-  const sel = document.getElementById('lang');
-  if (sel) {
-    for (const code of Object.keys(NAMES)) { const o = document.createElement('option'); o.value = code; o.textContent = NAMES[code]; sel.append(o); }
-    sel.addEventListener('change', () => { lang = sel.value; try { localStorage.setItem(KEY, lang); } catch (_) {} apply(); });
+  // Custom menu: the native <select> list can't be styled.
+  const box = document.querySelector('.lang'), btn = document.getElementById('lang'), menu = box && box.querySelector('.lang__menu');
+  if (box && btn && menu) {
+    const check = '<svg class="lang__check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    for (const code of Object.keys(NAMES)) {
+      const li = document.createElement('li');
+      li.className = 'lang__opt'; li.role = 'option'; li.dataset.lang = code; li.id = 'lang-' + code;
+      
+      li.innerHTML = '<span class="lang__code"></span><span class="lang__name"><span></span>' + (code === 'en' ? '' : '<small lang="en" dir="ltr"></small>') + '</span>' + check;
+      li.querySelector('.lang__code').textContent = code;
+      const nm = li.querySelector('.lang__name > span'); nm.textContent = NAMES[code]; nm.lang = code; if (RTL.has(code)) nm.dir = 'rtl';
+      const sm = li.querySelector('small'); if (sm) sm.textContent = EN_NAMES[code];
+      menu.append(li);
+    }
+    const opts = [...menu.children];
+    let active = -1;
+    const setActive = i => { active = (i + opts.length) % opts.length; opts.forEach((o, k) => o.classList.toggle('is-active', k === active)); opts[active].scrollIntoView({ block: 'nearest' }); menu.setAttribute('aria-activedescendant', opts[active].id); };
+    const open = () => { box.classList.add('is-open'); btn.setAttribute('aria-expanded', 'true'); setActive(opts.findIndex(o => o.dataset.lang === lang)); menu.focus({ preventScroll: true }); };
+    const close = (focusBtn) => { box.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false'); opts.forEach(o => o.classList.remove('is-active')); if (focusBtn) btn.focus(); };
+    const choose = code => { lang = code; try { localStorage.setItem(KEY, lang); } catch (_) {} apply(); close(true); };
+    btn.addEventListener('click', () => (box.classList.contains('is-open') ? close() : open()));
+    btn.addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); open(); } });
+    menu.addEventListener('click', e => { const o = e.target.closest('.lang__opt'); if (o) choose(o.dataset.lang); });
+    menu.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown') { e.preventDefault(); setActive(active + 1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(active - 1); }
+      else if (e.key === 'Home') { e.preventDefault(); setActive(0); }
+      else if (e.key === 'End') { e.preventDefault(); setActive(opts.length - 1); }
+      else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (active >= 0) choose(opts[active].dataset.lang); }
+      else if (e.key === 'Escape' || e.key === 'Tab') close(e.key === 'Escape');
+    });
+    document.addEventListener('pointerdown', e => { if (!box.contains(e.target)) close(); });
   }
   window.SiteI18n = { setVersion(v) { version = v; apply(); } };
   apply();
