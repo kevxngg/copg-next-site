@@ -2,6 +2,8 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const video = document.querySelector('.bg__video');
   if (reduced && video) { video.removeAttribute('autoplay'); video.pause(); }
+  // A touch slower reads calmer as a background.
+  if (video) video.playbackRate = 0.85;
 
   // Reveal each block once as it enters the view; small, uneven stagger within a group.
   const items = [...document.querySelectorAll('.reveal')];
