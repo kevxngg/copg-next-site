@@ -45,6 +45,14 @@ for (const l of Object.keys(T)) {
 // ── WebUI guide ──
 const guideUrl = l => url(l) + 'webui/';
 const UI_LANGS = new Set(['en', 'es', 'de', 'id', 'zh', 'ar']);   // the WebUI itself speaks these; elsewhere it shows English names
+// One picture per option, cropped from the WebUI at 2x, in the page's language when the WebUI has it.
+const size = f => { const d = fs.readFileSync(f); const t = d.toString('latin1', 12, 16);   // WebP: VP8 (lossy) or VP8X
+  return t === 'VP8X' ? [1 + d.readUIntLE(24, 3), 1 + d.readUIntLE(27, 3)] : [d.readUInt16LE(26) & 0x3fff, d.readUInt16LE(28) & 0x3fff]; };
+const optShot = (l, s, i, name, up) => {
+  const id = s.id === 'devices' && i === 3 ? 'settings-4' : `${s.id}-${i}`, f = `assets/options/${UI_LANGS.has(l) ? l : 'en'}/${id}.webp`;
+  const [w, h] = size(f);
+  return `<img class="opt__shot" src="${up}${f}" alt="${esc(name)}" width="${Math.round(w / 2)}" height="${Math.round(h / 2)}" loading="lazy">`;
+};
 const header = en.slice(en.indexOf('<header'), en.indexOf('</header>') + 9), footer = en.slice(en.indexOf('<footer'), en.indexOf('</footer>') + 9);
 const bg = en.slice(en.indexOf('<div class="bg"'), en.indexOf('<header'));
 const v = f => (en.match(new RegExp(f.replace('.', '\\.') + '\\?v=\\d+')) || [f])[0];
@@ -59,6 +67,7 @@ for (const l of LANGS) {
       const [name, what, how] = text(s, o, i);
       return `        <article class="opt" id="${s.id}-${i + 1}">
           <h3>${esc(name)}${UI_LANGS.has(l) ? '' : ` <small lang="en" dir="ltr">${esc(o[0])}</small>`}${o[2] ? ` <code dir="ltr">${esc(o[2])}</code>` : ''}</h3>
+          ${optShot(l, s, i, name, up)}
           <dl><div><dt>${esc(ui.g_what)}</dt><dd>${esc(what)}</dd></div><div><dt>${esc(ui.g_how)}</dt><dd>${esc(how)}</dd></div></dl>
         </article>`;
     }).join('\n');

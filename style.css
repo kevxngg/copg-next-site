@@ -225,6 +225,7 @@ h3 { margin: 0 0 8px; font-size: 18px; letter-spacing: -.01em; }
 .opt h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 12px; }
 .opt h3 small { color: var(--muted); font-size: 13px; font-weight: 500; }
 .opt h3 code { color: var(--accent-2); font-size: 12px; font-weight: 500; }
+.opt__shot { display: block; max-width: 100%; height: auto; margin: 0 0 16px; border: 1px solid var(--line); border-radius: 14px; background: #212229; }
 .opt dl { display: grid; gap: 10px; margin: 0; }
 .opt dt { color: var(--accent-2); font-size: 13px; font-weight: 650; }
 .opt dd { margin: 2px 0 0; color: #c5cad8; font-size: 15px; overflow-wrap: anywhere; }

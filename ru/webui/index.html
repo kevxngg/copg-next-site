@@ -28,7 +28,7 @@
 <link rel="alternate" hreflang="ko" href="https://kevxngg.github.io/copg-next-site/ko/webui/">
 <link rel="alternate" hreflang="x-default" href="https://kevxngg.github.io/copg-next-site/webui/">
 <link rel="icon" href="../../assets/logo.svg?v=3" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=5">
+<link rel="stylesheet" href="../../style.css?v=6">
 </head>
 <body>
 <div class="bg" aria-hidden="true">
@@ -71,18 +71,22 @@
         <div class="opts">
         <article class="opt" id="start-1">
           <h3>Профиль устройства <small lang="en" dir="ltr">Device profile</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/start-0.webp" alt="Профиль устройства" width="388" height="65" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Выберите телефон, на котором приложение будет «работать». Именно поэтому игра предлагает опции, которые она приберегает для этой модели.</dd></div><div><dt>Как работает</dt><dd>Приложение читает бренд, модель, кодовое имя, отпечаток системы (fingerprint) и чип выбранного телефона. Если в COPG Next есть CPU и GPU этого телефона, они включаются сами.</dd></div></dl>
         </article>
         <article class="opt" id="start-2">
           <h3>Тип: устройство <small lang="en" dir="ltr">Type: Device</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/start-1.webp" alt="Тип: устройство" width="388" height="54" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Обычный режим, в котором доступны все опции.</dd></div><div><dt>Как работает</dt><dd>Приложение получает профиль устройства и всё, что вы включите ниже.</dd></div></dl>
         </article>
         <article class="opt" id="start-3">
           <h3>Тип: подмена CPU <small lang="en" dir="ltr">Type: CPU Spoof</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/start-2.webp" alt="Тип: подмена CPU" width="388" height="54" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Меняет только процессор, а модель телефона оставляет как есть.</dd></div><div><dt>Как работает</dt><dd>Приложение читает другой /proc/cpuinfo, всё остальное остаётся настоящим.</dd></div></dl>
         </article>
         <article class="opt" id="start-4">
           <h3>Тип: блокировка подмены CPU <small lang="en" dir="ltr">Type: Block CPU Spoof</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/start-3.webp" alt="Тип: блокировка подмены CPU" width="388" height="54" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для банков и других важных приложений, которые должны видеть ваш настоящий процессор.</dd></div><div><dt>Как работает</dt><dd>COPG Next следит, чтобы поддельный CPU не попал в это приложение.</dd></div></dl>
         </article>
         </div>
@@ -96,38 +100,47 @@
         <div class="opts">
         <article class="opt" id="hardware-1">
           <h3>С подменой CPU <small lang="en" dir="ltr">With CPU Spoofing</small> <code dir="ltr">cpu=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-0.webp" alt="С подменой CPU" width="386" height="111" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для игр, которые выбирают графику или FPS по процессору.</dd></div><div><dt>Как работает</dt><dd>Приложение открывает /proc/cpuinfo и видит ядра выбранного вами чипа, скопированные с настоящего телефона. Это видит только оно.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-2">
           <h3>Подмена GPU <small lang="en" dir="ltr">GPU Spoof</small> <code dir="ltr">gpu=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-1.webp" alt="Подмена GPU" width="386" height="154" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для игр, которые открывают настройки по списку GPU.</dd></div><div><dt>Как работает</dt><dd>Когда игра спрашивает о видеочипе через OpenGL или Vulkan, она получает выбранные вами название, производителя и версию драйвера. Если появились графические артефакты, выключите опцию: возможно, игра использует функции, которых нет у вашего настоящего GPU.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-3">
           <h3>Чип в системных файлах (/sys) <small lang="en" dir="ltr">Chip in system files (/sys)</small> <code dir="ltr">sysfs</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-2.webp" alt="Чип в системных файлах (/sys)" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для игр, которые не спрашивают Android, а читают данные о чипе прямо из файлов телефона.</dd></div><div><dt>Как работает</dt><dd>Эти файлы (модель GPU, номер чипа, тип ядер и максимальная частота) соответствуют выбранным CPU и GPU. Сначала включите их подмену. По умолчанию опция выключена.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-4">
           <h3>Подмена экрана <small lang="en" dir="ltr">Display Spoof</small> <code dir="ltr">refresh= · dpi=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-3.webp" alt="Подмена экрана" width="386" height="207" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для игр, которые ограничивают FPS по тому, что, как они считают, умеет ваш экран.</dd></div><div><dt>Как работает</dt><dd>Приложение читает частоту обновления (Hz) и плотность (DPI), которые вы ввели. Настоящая частота экрана не меняется. Оставьте поле пустым, чтобы сохранить реальное значение.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-5">
           <h3>Подмена HDR-экрана <small lang="en" dir="ltr">HDR Display Spoof</small> <code dir="ltr">hdr</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-4.webp" alt="Подмена HDR-экрана" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Чтобы игра показала опцию HDR.</dd></div><div><dt>Как работает</dt><dd>Экран сообщает приложению, что поддерживает HDR10, HLG и широкий цветовой охват. Экран без HDR не покажет расширенный диапазон.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-6">
           <h3>Подмена объёма RAM <small lang="en" dir="ltr">RAM Size Spoof</small> <code dir="ltr">ram=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-5.webp" alt="Подмена объёма RAM" width="386" height="190" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для игр, которые выбирают уровень качества по объёму памяти.</dd></div><div><dt>Как работает</dt><dd>Приложение видит выбранный вами объём, от 4 до 32 ГБ, и в Android, и в /proc/meminfo. Памяти больше не станет: если указать намного больше, чем есть, тяжёлая игра может вылететь.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-7">
           <h3>Скрыть троттлинг при нагреве <small lang="en" dir="ltr">Hide Thermal Throttling</small> <code dir="ltr">nothermal</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-6.webp" alt="Скрыть троттлинг при нагреве" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Чтобы игра не снижала FPS или графику, заметив нагрев.</dd></div><div><dt>Как работает</dt><dd>Приложение всегда видит холодный телефон. Собственная защита системы продолжает работать, но телефон может греться сильнее.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-8">
           <h3>Игровой режим: производительность <small lang="en" dir="ltr">Game Mode: Performance</small> <code dir="ltr">gamemode</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-7.webp" alt="Игровой режим: производительность" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для игр, которые предлагают больше, когда Android в режиме производительности.</dd></div><div><dt>Как работает</dt><dd>Игровой режим Android отвечает этому приложению «производительность». Скорость CPU и GPU от этого не растёт.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-9">
           <h3>Блокировка CPU <small lang="en" dir="ltr">Block CPU</small> <code dir="ltr">blocked</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-8.webp" alt="Блокировка CPU" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Оставляет этому приложению, например банку, настоящий процессор.</dd></div><div><dt>Как работает</dt><dd>Это противоположность подмены CPU, поэтому включить можно только что-то одно.</dd></div></dl>
         </article>
         </div>
@@ -141,30 +154,37 @@
         <div class="opts">
         <article class="opt" id="ids-1">
           <h3>Подмена Android ID <small lang="en" dir="ltr">Spoof Android ID</small> <code dir="ltr">aid</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-0.webp" alt="Подмена Android ID" width="386" height="168" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Чтобы приложение не узнавало этот телефон по Android ID.</dd></div><div><dt>Как работает</dt><dd>Приложение получает другой ID: для него он всегда один и тот же, а у каждого приложения свой. Можно ввести и точное значение.</dd></div></dl>
         </article>
         <article class="opt" id="ids-2">
           <h3>Подмена Boot ID <small lang="en" dir="ltr">Spoof Boot ID</small> <code dir="ltr">bootid</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-1.webp" alt="Подмена Boot ID" width="386" height="121" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>При каждой перезагрузке Android создаёт номер, и некоторые приложения используют его, чтобы следить за вами.</dd></div><div><dt>Как работает</dt><dd>Выберите: постоянный (свой у каждого приложения), новый при каждом запуске (как будто телефон перезагрузили) или фиксированный (заданный вами).</dd></div></dl>
         </article>
         <article class="opt" id="ids-3">
           <h3>Подмена GSF ID <small lang="en" dir="ltr">GSF ID Spoof</small> <code dir="ltr">gsf</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-2.webp" alt="Подмена GSF ID" width="386" height="153" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Скрывает ID, который сервисы Google присваивают вашему телефону.</dd></div><div><dt>Как работает</dt><dd>Приложение читает другой номер. Многие современные приложения вообще не могут его прочитать.</dd></div></dl>
         </article>
         <article class="opt" id="ids-4">
           <h3>Подмена рекламного ID <small lang="en" dir="ltr">Spoof Advertising ID</small> <code dir="ltr">gaid</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-3.webp" alt="Подмена рекламного ID" width="386" height="153" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Чтобы реклама не могла связать это приложение с остальными.</dd></div><div><dt>Как работает</dt><dd>Приложение получает собственный рекламный ID. Если вы отключили персонализацию рекламы в Android, оно по-прежнему видит нули.</dd></div></dl>
         </article>
         <article class="opt" id="ids-5">
           <h3>Подмена Widevine <small lang="en" dir="ltr">Widevine Spoof</small> <code dir="ltr">drm</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-4.webp" alt="Подмена Widevine" width="386" height="336" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для приложений, которые проверяют уровень защиты видео (L1, L2 или L3) или его ID.</dd></div><div><dt>Как работает</dt><dd>Приложение читает выбранные вами уровень и ID. Видеосервисы проверяют настоящий уровень на своих серверах, поэтому HD это не открывает.</dd></div></dl>
         </article>
         <article class="opt" id="ids-6">
           <h3>Подмена IMEI, IMSI и ICCID <small lang="en" dir="ltr">IMEI, IMSI &amp; ICCID Spoof</small> <code dir="ltr">imei= · imsi= · iccid=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-5.webp" alt="Подмена IMEI, IMSI и ICCID" width="386" height="282" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Скрывает номера вашего телефона и SIM.</dd></div><div><dt>Как работает</dt><dd>Приложение получает те, что вы ввели или сгенерировали. Начиная с Android 10 обычные приложения не могут их читать, поэтому опция важна только для приложений с особыми разрешениями.</dd></div></dl>
         </article>
         <article class="opt" id="ids-7">
           <h3>Подмена MAC-адреса <small lang="en" dir="ltr">MAC Address Spoof</small> <code dir="ltr">wifimac= · btmac=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-6.webp" alt="Подмена MAC-адреса" width="386" height="207" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Скрывает адреса вашего Wi‑Fi и Bluetooth.</dd></div><div><dt>Как работает</dt><dd>Приложение видит адреса, которые вы ввели или сгенерировали. Настоящее подключение не меняется.</dd></div></dl>
         </article>
         </div>
@@ -177,26 +197,32 @@
         <div class="opts">
         <article class="opt" id="network-1">
           <h3>SIM / оператор <small lang="en" dir="ltr">SIM / carrier</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/network-0.webp" alt="SIM / оператор" width="388" height="62" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Чтобы приложение видело не ваших оператора и страну, а другие.</dd></div><div><dt>Как работает</dt><dd>Оно читает оператора, выбранного вами из списка. Если SIM нет, оно может увидеть виртуальную. Связи и мобильного интернета это не даёт.</dd></div></dl>
         </article>
         <article class="opt" id="network-2">
           <h3>Местоположение <small lang="en" dir="ltr">Location</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/network-1.webp" alt="Местоположение" width="388" height="62" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Чтобы приложение видело вас в другом месте.</dd></div><div><dt>Как работает</dt><dd>Выберите страну и город или точку на карте. Работает и для приложений, которые определяют место через сервисы Google Play. Сервер всё равно может видеть ваш IP-адрес.</dd></div></dl>
         </article>
         <article class="opt" id="network-3">
           <h3>Регион <small lang="en" dir="ltr">Region</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/network-2.webp" alt="Регион" width="388" height="62" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Открывает приложение на другом языке или с другим часовым поясом.</dd></div><div><dt>Как работает</dt><dd>Выбранные язык и часовой пояс видит только это приложение. В самом Android остаются ваши.</dd></div></dl>
         </article>
         <article class="opt" id="network-4">
           <h3>Подмена вышки связи <small lang="en" dir="ltr">Cell Tower Spoof</small> <code dir="ltr">cell=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/network-3.webp" alt="Подмена вышки связи" width="386" height="247" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для приложений, которые определяют ваше место по вышке сотовой связи.</dd></div><div><dt>Как работает</dt><dd>Приложение читает номера вышки, которые вы ввели. Нужна рабочая SIM: опция лишь меняет данные вышки, которая уже есть.</dd></div></dl>
         </article>
         <article class="opt" id="network-5">
           <h3>Прокси для этого приложения <small lang="en" dir="ltr">Proxy for This App</small> <code dir="ltr">proxy=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/network-4.webp" alt="Прокси для этого приложения" width="386" height="132" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Направляет одно приложение через прокси, не трогая остальные.</dd></div><div><dt>Как работает</dt><dd>Введите сервер:порт. Приложения, которые используют обычное подключение Android, его соблюдают; многие игры работают через собственную сеть и игнорируют прокси.</dd></div></dl>
         </article>
         <article class="opt" id="network-6">
           <h3>Скрыть VPN <small lang="en" dir="ltr">Hide VPN</small> <code dir="ltr">hidevpn</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/network-5.webp" alt="Скрыть VPN" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для приложений, которые отказываются работать с VPN.</dd></div><div><dt>Как работает</dt><dd>Приложение не видит VPN, но его трафик по-прежнему идёт через него.</dd></div></dl>
         </article>
         </div>
@@ -209,22 +235,27 @@
         <div class="opts">
         <article class="opt" id="system-1">
           <h3>Подмена свойств через COW <small lang="en" dir="ltr">COW Prop Spoof</small> <code dir="ltr">cow</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/system-0.webp" alt="Подмена свойств через COW" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для игр на нативном коде, которые всё равно узнают ваш настоящий телефон.</dd></div><div><dt>Как работает</dt><dd>Дополнительно меняет системные свойства, включая платформу чипа, в приватной копии для этого приложения. Лучшее дополнение к профилю устройства.</dd></div></dl>
         </article>
         <article class="opt" id="system-2">
           <h3>Скрыть параметры разработчика <small lang="en" dir="ltr">Hide Developer Options</small> <code dir="ltr">hidedev</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/system-1.webp" alt="Скрыть параметры разработчика" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для приложений, которым не нравится отладка по USB.</dd></div><div><dt>Как работает</dt><dd>Это приложение видит параметры разработчика и отладку выключенными. В ваших настройках они остаются включёнными.</dd></div></dl>
         </article>
         <article class="opt" id="system-3">
           <h3>Скрыть фиктивное местоположение <small lang="en" dir="ltr">Mock Location Hide</small> <code dir="ltr">mock</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/system-2.webp" alt="Скрыть фиктивное местоположение" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Если вы используете приложение для подмены GPS, а другое приложение это замечает.</dd></div><div><dt>Как работает</dt><dd>Координаты приходят без пометки «фиктивные».</dd></div></dl>
         </article>
         <article class="opt" id="system-4">
           <h3>Источник установки: Play Store <small lang="en" dir="ltr">Fake Play Install Source</small> <code dir="ltr">playsrc</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/system-3.webp" alt="Источник установки: Play Store" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Для приложений, которые требуют установки из Play Store.</dd></div><div><dt>Как работает</dt><dd>Приложение видит, что его установил Play Store. Проверки на стороне сервера это не обходит.</dd></div></dl>
         </article>
         <article class="opt" id="system-5">
           <h3>Разрешить скриншоты <small lang="en" dir="ltr">Allow Screenshots</small> <code dir="ltr">allowss</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/system-4.webp" alt="Разрешить скриншоты" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Чтобы делать скриншоты или запись экрана в приложениях, которые это запрещают.</dd></div><div><dt>Как работает</dt><dd>Запрет приложения на захват экрана игнорируется. Защищённое видео всё равно может получиться чёрным.</dd></div></dl>
         </article>
         </div>
@@ -237,18 +268,22 @@
         <div class="opts">
         <article class="opt" id="comfort-1">
           <h3>Не беспокоить <small lang="en" dir="ltr">Do Not Disturb</small> <code dir="ltr">dnd</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/comfort-0.webp" alt="Не беспокоить" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Никаких звонков и уведомлений посреди матча.</dd></div><div><dt>Как работает</dt><dd>Включает режим «Не беспокоить», когда игра открывается, и возвращает ваш режим, когда вы выходите.</dd></div></dl>
         </article>
         <article class="opt" id="comfort-2">
           <h3>Отключить автояркость <small lang="en" dir="ltr">Disable Auto-Brightness</small> <code dir="ltr">dab</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/comfort-1.webp" alt="Отключить автояркость" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Чтобы экран не темнел и не становился ярче сам по себе.</dd></div><div><dt>Как работает</dt><dd>Сохраняет текущую яркость, а потом возвращает автоматический режим.</dd></div></dl>
         </article>
         <article class="opt" id="comfort-3">
           <h3>Не выключать экран <small lang="en" dir="ltr">Keep Screen On</small> <code dir="ltr">kso</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/comfort-2.webp" alt="Не выключать экран" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Чтобы экран не гас, если вы его не касаетесь.</dd></div><div><dt>Как работает</dt><dd>Пока игра открыта, автоотключение экрана приостановлено.</dd></div></dl>
         </article>
         <article class="opt" id="comfort-4">
           <h3>Отключить журнал <small lang="en" dir="ltr">Disable Logging</small> <code dir="ltr">nolog</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/comfort-3.webp" alt="Отключить журнал" width="386" height="51" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Немного разгружает CPU во время игры.</dd></div><div><dt>Как работает</dt><dd>Приостанавливает системный журнал и снова запускает его, когда вы выходите. Выключите эту опцию, если хотите воспользоваться отчётом о подмене.</dd></div></dl>
         </article>
         </div>
@@ -262,38 +297,47 @@
         <div class="opts">
         <article class="opt" id="actions-1">
           <h3>Изменить профиль <small lang="en" dir="ltr">Edit profile</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-0.webp" alt="Изменить профиль" width="388" height="60" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Меняет устройство или опции приложения.</dd></div><div><dt>Как работает</dt><dd>Открывает редактор. Изменения применяются при следующем запуске приложения.</dd></div></dl>
         </article>
         <article class="opt" id="actions-2">
           <h3>Скопировать настройки в другое приложение <small lang="en" dir="ltr">Copy settings to another app</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-1.webp" alt="Скопировать настройки в другое приложение" width="388" height="74" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Одинаково настраивает несколько игр без повторения всех шагов.</dd></div><div><dt>Как работает</dt><dd>Выберите другое приложение, и оно получит то же устройство и те же опции. IMEI, MAC-адреса и точные ID не копируются.</dd></div></dl>
         </article>
         <article class="opt" id="actions-3">
           <h3>Отчёт о подмене <small lang="en" dir="ltr">Spoof report</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-2.webp" alt="Отчёт о подмене" width="388" height="60" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Показывает, действительно ли всё работает, а если нет — почему.</dd></div><div><dt>Как работает</dt><dd>Смотрите раздел ниже.</dd></div></dl>
         </article>
         <article class="opt" id="actions-4">
           <h3>Перезапустить с профилем <small lang="en" dir="ltr">Relaunch with profile</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-3.webp" alt="Перезапустить с профилем" width="388" height="60" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Применяет то, что вы только что изменили.</dd></div><div><dt>Как работает</dt><dd>Полностью закрывает приложение и открывает его снова.</dd></div></dl>
         </article>
         <article class="opt" id="actions-5">
           <h3>Остановить принудительно <small lang="en" dir="ltr">Force stop</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-4.webp" alt="Остановить принудительно" width="388" height="60" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Полностью закрывает приложение.</dd></div><div><dt>Как работает</dt><dd>То же, что и кнопка самого Android.</dd></div></dl>
         </article>
         <article class="opt" id="actions-6">
           <h3>О приложении <small lang="en" dir="ltr">App info</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-5.webp" alt="О приложении" width="388" height="60" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Переход к настройкам приложения в Android.</dd></div><div><dt>Как работает</dt><dd>Открывает системный экран: разрешения, хранилище, батарея.</dd></div></dl>
         </article>
         <article class="opt" id="actions-7">
           <h3>Очистить данные <small lang="en" dir="ltr">Clear data</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-6.webp" alt="Очистить данные" width="388" height="60" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Приложение начинает с нуля — например, если оно запомнило ваш настоящий GPU.</dd></div><div><dt>Как работает</dt><dd>Удаляет входы в аккаунты, локальные сохранения и кэш. Сначала спрашивает подтверждение; отменить это нельзя.</dd></div></dl>
         </article>
         <article class="opt" id="actions-8">
           <h3>Удалить приложение <small lang="en" dir="ltr">Uninstall</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-7.webp" alt="Удалить приложение" width="388" height="60" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Удаляет приложение с телефона.</dd></div><div><dt>Как работает</dt><dd>Сначала спрашивает подтверждение. Профиль COPG остаётся в списке.</dd></div></dl>
         </article>
         <article class="opt" id="actions-9">
           <h3>Убрать из списка <small lang="en" dir="ltr">Remove from list</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-8.webp" alt="Убрать из списка" width="388" height="60" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Возвращает приложение в обычное состояние.</dd></div><div><dt>Как работает</dt><dd>Со следующего запуска COPG Next его больше не трогает. Само приложение остаётся установленным.</dd></div></dl>
         </article>
         </div>
@@ -307,18 +351,22 @@
         <div class="opts">
         <article class="opt" id="report-1">
           <h3>COPG в этом приложении <small lang="en" dir="ltr">COPG in this app</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/report-0.webp" alt="COPG в этом приложении" width="380" height="76" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Проверяет, что модуль загрузился в приложение.</dd></div><div><dt>Как работает</dt><dd>Если сбой здесь, причина обычно в выключенном Zygisk или в другом модуле.</dd></div></dl>
         </article>
         <article class="opt" id="report-2">
           <h3>Устройство и чип, CPU, GPU <small lang="en" dir="ltr">Device and chip, CPU, GPU</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/report-1.webp" alt="Устройство и чип, CPU, GPU" width="380" height="453" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Показывает, читает ли приложение выбранные вами значения.</dd></div><div><dt>Как работает</dt><dd>У каждой части указано: применено, частично или не применено. Рядом — значение, которое видит приложение, и ваше настоящее.</dd></div></dl>
         </article>
         <article class="opt" id="report-3">
           <h3>Системные файлы <small lang="en" dir="ltr">System files</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/report-2.webp" alt="Системные файлы" width="380" height="76" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Проверяет /sys и /proc/meminfo.</dd></div><div><dt>Как работает</dt><dd>Считает, сколько файлов соответствует профилю.</dd></div></dl>
         </article>
         <article class="opt" id="report-4">
           <h3>Сохранённые отчёты <small lang="en" dir="ltr">Saved reports</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/report-3.webp" alt="Сохранённые отчёты" width="380" height="110" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Сравнивает, что было до изменения и что стало после.</dd></div><div><dt>Как работает</dt><dd>Для каждого приложения хранятся пять последних отчётов, и вы видите, что изменилось.</dd></div></dl>
         </article>
         </div>
@@ -332,18 +380,22 @@
         <div class="opts">
         <article class="opt" id="devices-1">
           <h3>Добавить <small lang="en" dir="ltr">Add</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/devices-0.webp" alt="Добавить" width="95" height="64" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Создаёт телефон, которого нет в списке.</dd></div><div><dt>Как работает</dt><dd>Вы указываете модель, производителя и fingerprint. Всё, что оставите пустым, останется настоящим.</dd></div></dl>
         </article>
         <article class="opt" id="devices-2">
           <h3>Изменить ✎ <small lang="en" dir="ltr">Edit ✎</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/devices-1.webp" alt="Изменить ✎" width="372" height="92" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Правит данные телефона.</dd></div><div><dt>Как работает</dt><dd>Изменение действует на все приложения, которые его используют.</dd></div></dl>
         </article>
         <article class="opt" id="devices-3">
           <h3>Поделиться и импортировать <small lang="en" dir="ltr">Share and Import</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/devices-2.webp" alt="Поделиться и импортировать" width="372" height="92" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Передаёт телефон другу или на другой ваш смартфон.</dd></div><div><dt>Как работает</dt><dd>Сохраняет файл без серийных номеров и Android ID; импорт читает этот файл.</dd></div></dl>
         </article>
         <article class="opt" id="devices-4">
           <h3>Новый контент <small lang="en" dir="ltr">New content</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-4.webp" alt="Новый контент" width="370" height="119" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Новые телефоны, игры, CPU и GPU без обновления модуля.</dd></div><div><dt>Как работает</dt><dd>WebUI показывает каждую новинку по названию, а решаете вы. Если данные телефона исправили, он предложит вам это изменение.</dd></div></dl>
         </article>
         </div>
@@ -357,34 +409,42 @@
         <div class="opts">
         <article class="opt" id="settings-1">
           <h3>Тема и акцентный цвет <small lang="en" dir="ltr">Theme and Accent</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-0.webp" alt="Тема и акцентный цвет" width="370" height="109" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Настраивает внешний вид WebUI на ваш вкус.</dd></div><div><dt>Как работает</dt><dd>Светлая, тёмная, AMOLED или автоматическая тема и 13 цветов плюс ваш собственный.</dd></div></dl>
         </article>
         <article class="opt" id="settings-2">
           <h3>Анимация при открытии <small lang="en" dir="ltr">Opening animation</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-1.webp" alt="Анимация при открытии" width="370" height="54" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Включает или выключает 3D-логотип.</dd></div><div><dt>Как работает</dt><dd>Если она выключена, WebUI открывается сразу. Пропустить её можно и касанием.</dd></div></dl>
         </article>
         <article class="opt" id="settings-3">
           <h3>Язык и полный экран <small lang="en" dir="ltr">Language and Fullscreen</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-2.webp" alt="Язык и полный экран" width="370" height="109" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Меняет язык или скрывает системные панели.</dd></div><div><dt>Как работает</dt><dd>Восемь языков. Применяется сразу.</dd></div></dl>
         </article>
         <article class="opt" id="settings-4">
           <h3>Журнал отладки <small lang="en" dir="ltr">Debug Logs</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-3.webp" alt="Журнал отладки" width="370" height="54" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Показывает больше подробностей в консоли, когда что-то не работает.</dd></div><div><dt>Как работает</dt><dd>При обычном использовании держите выключенным.</dd></div></dl>
         </article>
         <article class="opt" id="settings-5">
           <h3>Проверять новый контент <small lang="en" dir="ltr">Check for new content</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-4.webp" alt="Проверять новый контент" width="370" height="119" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Сообщает, когда появляются новые телефоны или игры.</dd></div><div><dt>Как работает</dt><dd>Проверяет время от времени, когда вы открываете WebUI. Кнопка «Проверить сейчас» проверяет немедленно.</dd></div></dl>
         </article>
         <article class="opt" id="settings-6">
           <h3>Интеграции <small lang="en" dir="ltr">Integrations</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-5.webp" alt="Интеграции" width="370" height="54" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Проверяет, что с root, Zygisk и движком всё в порядке.</dd></div><div><dt>Как работает</dt><dd>Показывает состояние и версию каждого компонента.</dd></div></dl>
         </article>
         <article class="opt" id="settings-7">
           <h3>Резервная копия и синхронизация <small lang="en" dir="ltr">Backup &amp; Sync</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-6.webp" alt="Резервная копия и синхронизация" width="412" height="493" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Чтобы не потерять свои профили.</dd></div><div><dt>Как работает</dt><dd>Экспортируйте и импортируйте конфигурацию. Кроме того, десять последних версий сохраняются автоматически.</dd></div></dl>
         </article>
         <article class="opt" id="settings-8">
           <h3>Экспорт отчёта об ошибке <small lang="en" dir="ltr">Export bug report</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-7.webp" alt="Экспорт отчёта об ошибке" width="370" height="54" loading="lazy">
           <dl><div><dt>Для чего</dt><dd>Чтобы попросить о помощи, сразу приложив всё нужное.</dd></div><div><dt>Как работает</dt><dd>Создаёт файл с журналами и конфигурацией. Просмотрите его, прежде чем делиться: в нём есть список ваших приложений.</dd></div></dl>
         </article>
         </div>

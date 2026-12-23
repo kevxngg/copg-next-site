@@ -28,7 +28,7 @@
 <link rel="alternate" hreflang="ko" href="https://kevxngg.github.io/copg-next-site/ko/webui/">
 <link rel="alternate" hreflang="x-default" href="https://kevxngg.github.io/copg-next-site/webui/">
 <link rel="icon" href="../../assets/logo.svg?v=3" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=5">
+<link rel="stylesheet" href="../../style.css?v=6">
 </head>
 <body>
 <div class="bg" aria-hidden="true">
@@ -71,18 +71,22 @@
         <div class="opts">
         <article class="opt" id="start-1">
           <h3>ملف الجهاز</h3>
+          <img class="opt__shot" src="../../assets/options/ar/start-0.webp" alt="ملف الجهاز" width="388" height="65" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>اختر الهاتف الذي يعتقد التطبيق أنه يعمل عليه. هذا ما يجعل اللعبة تعرض الخيارات التي تخصّصها لذلك الطراز.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق العلامة والطراز والاسم الرمزي وبصمة النظام وشريحة الهاتف الذي تختاره. وإذا كان COPG Next يتضمن CPU وGPU لذلك الهاتف، فسيتفعّلان تلقائيًا.</dd></div></dl>
         </article>
         <article class="opt" id="start-2">
           <h3>النوع: جهاز</h3>
+          <img class="opt__shot" src="../../assets/options/ar/start-1.webp" alt="النوع: جهاز" width="388" height="54" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>الوضع العادي، وفيه كل الخيارات متاحة.</dd></div><div><dt>كيف يعمل</dt><dd>يحصل التطبيق على ملف جهاز إضافةً إلى كل ما تفعّله أدناه.</dd></div></dl>
         </article>
         <article class="opt" id="start-3">
           <h3>النوع: تزييف CPU</h3>
+          <img class="opt__shot" src="../../assets/options/ar/start-2.webp" alt="النوع: تزييف CPU" width="388" height="54" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>تغيير المعالج فقط وترك طراز الهاتف كما هو.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق ملف ‎/proc/cpuinfo‎ مختلفًا، ويبقى كل شيء آخر حقيقيًا.</dd></div></dl>
         </article>
         <article class="opt" id="start-4">
           <h3>النوع: حظر تزييف CPU</h3>
+          <img class="opt__shot" src="../../assets/options/ar/start-3.webp" alt="النوع: حظر تزييف CPU" width="388" height="54" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للبنوك والتطبيقات الحساسة التي يجب أن ترى معالجك الحقيقي.</dd></div><div><dt>كيف يعمل</dt><dd>يحرص COPG Next على ألّا يصل أي CPU مزيّف إلى ذلك التطبيق.</dd></div></dl>
         </article>
         </div>
@@ -96,38 +100,47 @@
         <div class="opts">
         <article class="opt" id="hardware-1">
           <h3>انتحال المعالج <code dir="ltr">cpu=</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/hardware-0.webp" alt="انتحال المعالج" width="386" height="111" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للألعاب التي تنظر إلى المعالج لتحديد الرسومات أو FPS.</dd></div><div><dt>كيف يعمل</dt><dd>يفتح التطبيق ‎/proc/cpuinfo‎ فيجد أنوية الشريحة التي اخترتها، منسوخة من هاتف حقيقي. لا يراها إلا ذلك التطبيق.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-2">
           <h3>تزييف GPU ‏(GPU Spoof) <code dir="ltr">gpu=</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/hardware-1.webp" alt="تزييف GPU ‏(GPU Spoof)" width="386" height="154" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للألعاب التي تفعّل الإعدادات وفق قائمة من معالجات GPU.</dd></div><div><dt>كيف يعمل</dt><dd>عندما تسأل اللعبة عن معالج الرسوم عبر OpenGL أو Vulkan، تحصل على الاسم والشركة المصنّعة وإصدار التعريف التي اخترتها. إذا لاحظت تشوهات في الرسومات فأوقف الخيار: ربما تستخدم اللعبة ميزات لا يملكها GPU الحقيقي لديك.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-3">
           <h3>الشريحة في ملفات النظام (/sys) <code dir="ltr">sysfs</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/hardware-2.webp" alt="الشريحة في ملفات النظام (/sys)" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للألعاب التي لا تسأل Android، بل تقرأ الشريحة مباشرةً من ملفات الهاتف.</dd></div><div><dt>كيف يعمل</dt><dd>تتطابق هذه الملفات (طراز GPU ورقم الشريحة ونوع الأنوية وسرعتها القصوى) مع CPU وGPU اللذين اخترتهما. فعّلهما أولًا. هذا الخيار متوقف افتراضيًا.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-4">
           <h3>تزييف الشاشة (Display Spoof) <code dir="ltr">refresh= · dpi=</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/hardware-3.webp" alt="تزييف الشاشة (Display Spoof)" width="386" height="207" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للألعاب التي تحدّ FPS وفق ما تظن أن شاشتك قادرة عليه.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق معدل التحديث (Hz) والكثافة (DPI) اللذين تكتبهما. تحتفظ شاشتك بمعدلها الحقيقي. اترك الحقل فارغًا للإبقاء على القيمة الحقيقية.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-5">
           <h3>تزييف شاشة HDR <code dir="ltr">hdr</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/hardware-4.webp" alt="تزييف شاشة HDR" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>لجعل اللعبة تُظهر خيار HDR.</dd></div><div><dt>كيف يعمل</dt><dd>تخبر الشاشة التطبيق أنها تدعم HDR10 وHLG والألوان الواسعة. الشاشة التي لا تدعم HDR لن تعرض المدى الإضافي.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-6">
           <h3>تزييف حجم الذاكرة <code dir="ltr">ram=</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/hardware-5.webp" alt="تزييف حجم الذاكرة" width="386" height="190" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للألعاب التي تختار مستوى الجودة حسب حجم الذاكرة.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق الحجم الذي تختاره، من 4 إلى 32 غيغابايت، في Android وفي ‎/proc/meminfo‎. لن تكسب ذاكرة إضافية: اختيار حجم أكبر بكثير مما لديك قد يؤدي إلى إغلاق لعبة ثقيلة.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-7">
           <h3>إخفاء الخنق الحراري <code dir="ltr">nothermal</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/hardware-6.webp" alt="إخفاء الخنق الحراري" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>لمنع اللعبة من خفض FPS أو الرسومات عندما تلاحظ ارتفاع الحرارة.</dd></div><div><dt>كيف يعمل</dt><dd>يرى التطبيق هاتفًا باردًا دائمًا. يحتفظ النظام بحمايته الخاصة، لكن قد ترتفع حرارة الهاتف أكثر.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-8">
           <h3>وضع الألعاب: الأداء <code dir="ltr">gamemode</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/hardware-7.webp" alt="وضع الألعاب: الأداء" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للألعاب التي تقدّم المزيد عندما يكون Android في وضع الأداء.</dd></div><div><dt>كيف يعمل</dt><dd>يجيب وضع الألعاب في Android ذلك التطبيق بأنه في وضع «الأداء». لا يرفع ذلك سرعة CPU أو GPU.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-9">
           <h3>حظر CPU <code dir="ltr">blocked</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/hardware-8.webp" alt="حظر CPU" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>الإبقاء على المعالج الحقيقي لهذا التطبيق، كتطبيق بنك مثلًا.</dd></div><div><dt>كيف يعمل</dt><dd>هو عكس تزييف CPU، لذا لا يمكن تفعيل سوى واحد منهما.</dd></div></dl>
         </article>
         </div>
@@ -141,30 +154,37 @@
         <div class="opts">
         <article class="opt" id="ids-1">
           <h3>تزييف Android ID <code dir="ltr">aid</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/ids-0.webp" alt="تزييف Android ID" width="386" height="168" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>كي لا يتعرّف التطبيق على هذا الهاتف من خلال Android ID.</dd></div><div><dt>كيف يعمل</dt><dd>يحصل التطبيق على معرّف آخر ثابت له دائمًا ومختلف من تطبيق إلى آخر. يمكنك أيضًا كتابة معرّف محدد.</dd></div></dl>
         </article>
         <article class="opt" id="ids-2">
           <h3>تزييف Boot ID ‏(Spoof Boot ID) <code dir="ltr">bootid</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/ids-1.webp" alt="تزييف Boot ID ‏(Spoof Boot ID)" width="386" height="121" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>ينشئ Android رقمًا عند كل إعادة تشغيل، وتستخدمه بعض التطبيقات لتتبّعك.</dd></div><div><dt>كيف يعمل</dt><dd>اختر ثابت (Stable) لرقم خاص بكل تطبيق، أو جديد عند كل تشغيل (New each start) كأن الهاتف أُعيد تشغيله، أو محدد (Fixed) لرقم من اختيارك.</dd></div></dl>
         </article>
         <article class="opt" id="ids-3">
           <h3>تزييف GSF ID ‏(GSF ID Spoof) <code dir="ltr">gsf</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/ids-2.webp" alt="تزييف GSF ID ‏(GSF ID Spoof)" width="386" height="153" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>إخفاء المعرّف الذي تمنحه خدمات Google لهاتفك.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق رقمًا آخر. كثير من التطبيقات الحديثة لا يمكنها قراءته أصلًا.</dd></div></dl>
         </article>
         <article class="opt" id="ids-4">
           <h3>تزييف معرّف الإعلانات (Spoof Advertising ID) <code dir="ltr">gaid</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/ids-3.webp" alt="تزييف معرّف الإعلانات (Spoof Advertising ID)" width="386" height="153" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>كي لا تتمكن الإعلانات من ربط هذا التطبيق بغيره.</dd></div><div><dt>كيف يعمل</dt><dd>يحصل التطبيق على معرّف إعلانات خاص به. إذا أوقفت تخصيص الإعلانات في Android، فسيظل يرى أصفارًا.</dd></div></dl>
         </article>
         <article class="opt" id="ids-5">
           <h3>تزييف Widevine ‏(Widevine Spoof) <code dir="ltr">drm</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/ids-4.webp" alt="تزييف Widevine ‏(Widevine Spoof)" width="386" height="336" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للتطبيقات التي تفحص مستوى حماية الفيديو (L1 أو L2 أو L3) أو معرّفه.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق المستوى والمعرّفات التي تختارها. تتحقق خدمات الفيديو من المستوى الحقيقي على خوادمها، لذا لا يفتح هذا الخيار جودة HD.</dd></div></dl>
         </article>
         <article class="opt" id="ids-6">
           <h3>تزييف IMEI وIMSI وICCID ‏(IMEI, IMSI &amp; ICCID Spoof) <code dir="ltr">imei= · imsi= · iccid=</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/ids-5.webp" alt="تزييف IMEI وIMSI وICCID ‏(IMEI, IMSI &amp; ICCID Spoof)" width="386" height="282" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>إخفاء أرقام هاتفك وشريحة SIM.</dd></div><div><dt>كيف يعمل</dt><dd>يتلقى التطبيق الأرقام التي تكتبها أو تولّدها. منذ Android 10 لا تستطيع التطبيقات العادية قراءتها، لذا لا يهم هذا الخيار إلا مع التطبيقات ذات الأذونات الخاصة.</dd></div></dl>
         </article>
         <article class="opt" id="ids-7">
           <h3>تزييف عنوان MAC ‏(MAC Address Spoof) <code dir="ltr">wifimac= · btmac=</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/ids-6.webp" alt="تزييف عنوان MAC ‏(MAC Address Spoof)" width="386" height="207" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>إخفاء عنوان Wi‑Fi وBluetooth في هاتفك.</dd></div><div><dt>كيف يعمل</dt><dd>يرى التطبيق العناوين التي تكتبها أو تولّدها. اتصالك الحقيقي لا يتغير.</dd></div></dl>
         </article>
         </div>
@@ -177,26 +197,32 @@
         <div class="opts">
         <article class="opt" id="network-1">
           <h3>شريحة SIM / المشغّل</h3>
+          <img class="opt__shot" src="../../assets/options/ar/network-0.webp" alt="شريحة SIM / المشغّل" width="388" height="62" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>كي يرى التطبيق مشغّلًا وبلدًا غير مشغّلك وبلدك.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق المشغّل الذي تختاره من القائمة. وإن لم تكن لديك شريحة SIM فيمكنه رؤية شريحة افتراضية. لا يمنحك ذلك إشارة ولا بيانات.</dd></div></dl>
         </article>
         <article class="opt" id="network-2">
           <h3>الموقع</h3>
+          <img class="opt__shot" src="../../assets/options/ar/network-1.webp" alt="الموقع" width="388" height="62" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>كي يراك التطبيق في مكان آخر.</dd></div><div><dt>كيف يعمل</dt><dd>اختر بلدًا ومدينة أو نقطة على الخريطة. يشمل ذلك أيضًا التطبيقات التي تحدد موقعك عبر خدمات Google Play. يبقى بإمكان الخادم رؤية عنوان IP الخاص بك.</dd></div></dl>
         </article>
         <article class="opt" id="network-3">
           <h3>المنطقة</h3>
+          <img class="opt__shot" src="../../assets/options/ar/network-2.webp" alt="المنطقة" width="388" height="62" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>فتح تطبيق بلغة أخرى أو بمنطقة زمنية أخرى.</dd></div><div><dt>كيف يعمل</dt><dd>ذلك التطبيق وحده يقرأ اللغة والمنطقة الزمنية اللتين تختارهما. يبقى Android على إعداداتك.</dd></div></dl>
         </article>
         <article class="opt" id="network-4">
           <h3>تزييف برج الاتصال (Cell Tower Spoof) <code dir="ltr">cell=</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/network-3.webp" alt="تزييف برج الاتصال (Cell Tower Spoof)" width="386" height="247" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للتطبيقات التي تستنتج مكانك من برج الهاتف.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق أرقام البرج التي تكتبها. يحتاج إلى شريحة SIM تعمل، لأنه يغيّر فقط برجًا موجودًا بالفعل.</dd></div></dl>
         </article>
         <article class="opt" id="network-5">
           <h3>وكيل لهذا التطبيق (Proxy for This App) <code dir="ltr">proxy=</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/network-4.webp" alt="وكيل لهذا التطبيق (Proxy for This App)" width="386" height="132" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>تمرير تطبيق واحد عبر وكيل دون المساس بالبقية.</dd></div><div><dt>كيف يعمل</dt><dd>اكتب الخادم:المنفذ. التطبيقات التي تستخدم اتصال Android العادي تلتزم به، لكن كثيرًا من الألعاب تستخدم شبكتها الخاصة وتتجاهله.</dd></div></dl>
         </article>
         <article class="opt" id="network-6">
           <h3>إخفاء VPN ‏(Hide VPN) <code dir="ltr">hidevpn</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/network-5.webp" alt="إخفاء VPN ‏(Hide VPN)" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للتطبيقات التي ترفض العمل مع VPN.</dd></div><div><dt>كيف يعمل</dt><dd>لا يرى التطبيق VPN، لكن بياناته تظل تمر عبره.</dd></div></dl>
         </article>
         </div>
@@ -209,22 +235,27 @@
         <div class="opts">
         <article class="opt" id="system-1">
           <h3>تزييف خصائص COW <code dir="ltr">cow</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/system-0.webp" alt="تزييف خصائص COW" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للألعاب المكتوبة بشيفرة أصلية (native) والتي ما زالت تتعرّف على هاتفك الحقيقي.</dd></div><div><dt>كيف يعمل</dt><dd>يغيّر أيضًا خصائص النظام، بما فيها منصة الشريحة، في نسخة خاصة بذلك التطبيق. وهو أفضل مكمّل لملف الجهاز.</dd></div></dl>
         </article>
         <article class="opt" id="system-2">
           <h3>إخفاء خيارات المطوّر (Hide Developer Options) <code dir="ltr">hidedev</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/system-1.webp" alt="إخفاء خيارات المطوّر (Hide Developer Options)" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للتطبيقات التي تعترض على تصحيح أخطاء USB.</dd></div><div><dt>كيف يعمل</dt><dd>يرى ذلك التطبيق خيارات المطوّر وتصحيح الأخطاء متوقفة. وتبقى مفعّلة في إعداداتك.</dd></div></dl>
         </article>
         <article class="opt" id="system-3">
           <h3>إخفاء الموقع الوهمي (Mock Location Hide) <code dir="ltr">mock</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/system-2.webp" alt="إخفاء الموقع الوهمي (Mock Location Hide)" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>إذا كنت تستخدم تطبيق GPS وهميًا ويكتشفه تطبيق آخر.</dd></div><div><dt>كيف يعمل</dt><dd>تصل المواقع دون علامة «وهمي».</dd></div></dl>
         </article>
         <article class="opt" id="system-4">
           <h3>تزييف مصدر التثبيت من Play ‏(Fake Play Install Source) <code dir="ltr">playsrc</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/system-3.webp" alt="تزييف مصدر التثبيت من Play ‏(Fake Play Install Source)" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>للتطبيقات التي تشترط تثبيتها من متجر Play.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق أن متجر Play هو الذي ثبّته. لا يتجاوز ذلك عمليات التحقق التي تتم على خادم.</dd></div></dl>
         </article>
         <article class="opt" id="system-5">
           <h3>السماح بلقطات الشاشة (Allow Screenshots) <code dir="ltr">allowss</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/system-4.webp" alt="السماح بلقطات الشاشة (Allow Screenshots)" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>لالتقاط صور الشاشة أو تسجيلها في التطبيقات التي تمنع ذلك.</dd></div><div><dt>كيف يعمل</dt><dd>يُتجاهل طلب التطبيق منع الالتقاط. قد يظهر الفيديو المحمي أسود رغم ذلك.</dd></div></dl>
         </article>
         </div>
@@ -237,18 +268,22 @@
         <div class="opts">
         <article class="opt" id="comfort-1">
           <h3>عدم الإزعاج <code dir="ltr">dnd</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/comfort-0.webp" alt="عدم الإزعاج" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>لا مكالمات ولا إشعارات في منتصف المباراة.</dd></div><div><dt>كيف يعمل</dt><dd>يفعّل وضع عدم الإزعاج عند فتح اللعبة ويعيد وضعك السابق عند الخروج.</dd></div></dl>
         </article>
         <article class="opt" id="comfort-2">
           <h3>تعطيل السطوع التلقائي <code dir="ltr">dab</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/comfort-1.webp" alt="تعطيل السطوع التلقائي" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>كي لا تخفت الشاشة أو تسطع من تلقاء نفسها.</dd></div><div><dt>كيف يعمل</dt><dd>يبقي السطوع الحالي ثم يعيد الوضع التلقائي بعد ذلك.</dd></div></dl>
         </article>
         <article class="opt" id="comfort-3">
           <h3>إبقاء الشاشة مضاءة <code dir="ltr">kso</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/comfort-2.webp" alt="إبقاء الشاشة مضاءة" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>كي لا تنطفئ الشاشة إذا لم تلمسها.</dd></div><div><dt>كيف يعمل</dt><dd>تتوقف مهلة إطفاء الشاشة مؤقتًا ما دامت اللعبة مفتوحة.</dd></div></dl>
         </article>
         <article class="opt" id="comfort-4">
           <h3>تعطيل التسجيل <code dir="ltr">nolog</code></h3>
+          <img class="opt__shot" src="../../assets/options/ar/comfort-3.webp" alt="تعطيل التسجيل" width="386" height="51" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>تخفيف العبء قليلًا عن CPU أثناء اللعب.</dd></div><div><dt>كيف يعمل</dt><dd>يوقف سجل النظام مؤقتًا ويعيد تشغيله عند الخروج. أوقف هذا الخيار إذا أردت استخدام تقرير التزييف.</dd></div></dl>
         </article>
         </div>
@@ -262,38 +297,47 @@
         <div class="opts">
         <article class="opt" id="actions-1">
           <h3>تعديل الملف الشخصي (Edit profile)</h3>
+          <img class="opt__shot" src="../../assets/options/ar/actions-0.webp" alt="تعديل الملف الشخصي (Edit profile)" width="388" height="60" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>تغيير جهاز التطبيق أو خياراته.</dd></div><div><dt>كيف يعمل</dt><dd>يفتح المحرّر. تُطبَّق التغييرات عند تشغيل التطبيق في المرة التالية.</dd></div></dl>
         </article>
         <article class="opt" id="actions-2">
           <h3>نسخ الإعدادات إلى تطبيق آخر</h3>
+          <img class="opt__shot" src="../../assets/options/ar/actions-1.webp" alt="نسخ الإعدادات إلى تطبيق آخر" width="388" height="74" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>ضبط عدة ألعاب بالطريقة نفسها دون تكرار كل خطوة.</dd></div><div><dt>كيف يعمل</dt><dd>اختر التطبيق الآخر فيحصل على الجهاز والخيارات نفسها. لا يُنسخ IMEI ولا عناوين MAC ولا المعرّفات المحددة.</dd></div></dl>
         </article>
         <article class="opt" id="actions-3">
           <h3>تقرير التزييف</h3>
+          <img class="opt__shot" src="../../assets/options/ar/actions-2.webp" alt="تقرير التزييف" width="388" height="60" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>معرفة ما إذا كان كل شيء يعمل فعلًا، والسبب إن لم يكن كذلك.</dd></div><div><dt>كيف يعمل</dt><dd>راجع القسم أدناه.</dd></div></dl>
         </article>
         <article class="opt" id="actions-4">
           <h3>إعادة التشغيل بالملف الشخصي (Relaunch with profile)</h3>
+          <img class="opt__shot" src="../../assets/options/ar/actions-3.webp" alt="إعادة التشغيل بالملف الشخصي (Relaunch with profile)" width="388" height="60" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>تطبيق ما غيّرته للتو.</dd></div><div><dt>كيف يعمل</dt><dd>يغلق التطبيق تمامًا ثم يفتحه من جديد.</dd></div></dl>
         </article>
         <article class="opt" id="actions-5">
           <h3>إيقاف إجباري (Force stop)</h3>
+          <img class="opt__shot" src="../../assets/options/ar/actions-4.webp" alt="إيقاف إجباري (Force stop)" width="388" height="60" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>إغلاق التطبيق تمامًا.</dd></div><div><dt>كيف يعمل</dt><dd>مثل زر Android نفسه.</dd></div></dl>
         </article>
         <article class="opt" id="actions-6">
           <h3>معلومات التطبيق (App info)</h3>
+          <img class="opt__shot" src="../../assets/options/ar/actions-5.webp" alt="معلومات التطبيق (App info)" width="388" height="60" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>الانتقال إلى إعدادات التطبيق في Android.</dd></div><div><dt>كيف يعمل</dt><dd>يفتح شاشة النظام: الأذونات والتخزين والبطارية.</dd></div></dl>
         </article>
         <article class="opt" id="actions-7">
           <h3>مسح البيانات (Clear data)</h3>
+          <img class="opt__shot" src="../../assets/options/ar/actions-6.webp" alt="مسح البيانات (Clear data)" width="388" height="60" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>جعل التطبيق يبدأ من الصفر، مثلًا إذا كان قد حفظ GPU الحقيقي لديك.</dd></div><div><dt>كيف يعمل</dt><dd>يحذف تسجيلات الدخول والبيانات المحفوظة محليًا وذاكرة التخزين المؤقت. يطلب التأكيد أولًا، ولا يمكن التراجع عنه.</dd></div></dl>
         </article>
         <article class="opt" id="actions-8">
           <h3>إلغاء التثبيت (Uninstall)</h3>
+          <img class="opt__shot" src="../../assets/options/ar/actions-7.webp" alt="إلغاء التثبيت (Uninstall)" width="388" height="60" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>إزالة التطبيق من الهاتف.</dd></div><div><dt>كيف يعمل</dt><dd>يطلب التأكيد أولًا. يبقى ملف COPG الخاص به في القائمة.</dd></div></dl>
         </article>
         <article class="opt" id="actions-9">
           <h3>إزالة من القائمة (Remove from list)</h3>
+          <img class="opt__shot" src="../../assets/options/ar/actions-8.webp" alt="إزالة من القائمة (Remove from list)" width="388" height="60" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>العودة إلى الوضع الطبيعي في ذلك التطبيق.</dd></div><div><dt>كيف يعمل</dt><dd>يتوقف COPG Next عن التدخل فيه بدءًا من تشغيله التالي. ويبقى التطبيق مثبّتًا.</dd></div></dl>
         </article>
         </div>
@@ -307,18 +351,22 @@
         <div class="opts">
         <article class="opt" id="report-1">
           <h3>COPG في هذا التطبيق</h3>
+          <img class="opt__shot" src="../../assets/options/ar/report-0.webp" alt="COPG في هذا التطبيق" width="380" height="76" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>التأكد من أن الوحدة دخلت إلى التطبيق.</dd></div><div><dt>كيف يعمل</dt><dd>إذا فشل هذا الجزء، فالسبب عادةً أن Zygisk متوقف أو أن وحدة أخرى تتدخل.</dd></div></dl>
         </article>
         <article class="opt" id="report-2">
           <h3>الجهاز والشريحة وCPU وGPU</h3>
+          <img class="opt__shot" src="../../assets/options/ar/report-1.webp" alt="الجهاز والشريحة وCPU وGPU" width="380" height="453" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>معرفة ما إذا كان التطبيق يقرأ القيم التي اخترتها.</dd></div><div><dt>كيف يعمل</dt><dd>يظهر كل جزء: مطبّق أو جزئيًا أو غير مطبّق، مع القيمة التي يراها التطبيق بجانب قيمتك الحقيقية.</dd></div></dl>
         </article>
         <article class="opt" id="report-3">
           <h3>ملفات النظام</h3>
+          <img class="opt__shot" src="../../assets/options/ar/report-2.webp" alt="ملفات النظام" width="380" height="95" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>فحص ‎/sys‎ و‎/proc/meminfo‎.</dd></div><div><dt>كيف يعمل</dt><dd>يحصي عدد الملفات التي تطابق الملف الشخصي.</dd></div></dl>
         </article>
         <article class="opt" id="report-4">
           <h3>التقارير المحفوظة</h3>
+          <img class="opt__shot" src="../../assets/options/ar/report-3.webp" alt="التقارير المحفوظة" width="380" height="110" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>المقارنة بين ما قبل التغيير وما بعده.</dd></div><div><dt>كيف يعمل</dt><dd>تُحفظ آخر خمسة تقارير لكل تطبيق، ويخبرك بما تغيّر.</dd></div></dl>
         </article>
         </div>
@@ -332,18 +380,22 @@
         <div class="opts">
         <article class="opt" id="devices-1">
           <h3>إضافة</h3>
+          <img class="opt__shot" src="../../assets/options/ar/devices-0.webp" alt="إضافة" width="103" height="64" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>إنشاء هاتف غير موجود في القائمة.</dd></div><div><dt>كيف يعمل</dt><dd>تملأ الطراز والشركة المصنّعة والبصمة. وما تتركه فارغًا يبقى حقيقيًا.</dd></div></dl>
         </article>
         <article class="opt" id="devices-2">
           <h3>تعديل ✎</h3>
+          <img class="opt__shot" src="../../assets/options/ar/devices-1.webp" alt="تعديل ✎" width="372" height="92" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>تعديل بيانات هاتف.</dd></div><div><dt>كيف يعمل</dt><dd>يصل التغيير إلى كل تطبيق يستخدمه.</dd></div></dl>
         </article>
         <article class="opt" id="devices-3">
           <h3>المشاركة والاستيراد</h3>
+          <img class="opt__shot" src="../../assets/options/ar/devices-2.webp" alt="المشاركة والاستيراد" width="372" height="92" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>إرسال هاتف إلى صديق أو إلى هاتفك الآخر.</dd></div><div><dt>كيف يعمل</dt><dd>يحفظ ملفًا دون أرقام تسلسلية ولا Android ID، ويقرؤه خيار الاستيراد.</dd></div></dl>
         </article>
         <article class="opt" id="devices-4">
           <h3>محتوى جديد</h3>
+          <img class="opt__shot" src="../../assets/options/ar/settings-4.webp" alt="محتوى جديد" width="370" height="109" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>الحصول على هواتف وألعاب وCPU وGPU جديدة دون تحديث الوحدة.</dd></div><div><dt>كيف يعمل</dt><dd>تعرض WebUI كل عنصر جديد باسمه، والقرار لك. وإذا صُحّحت بيانات هاتف، فستعرض عليك التغيير.</dd></div></dl>
         </article>
         </div>
@@ -357,34 +409,42 @@
         <div class="opts">
         <article class="opt" id="settings-1">
           <h3>المظهر ولون التمييز</h3>
+          <img class="opt__shot" src="../../assets/options/ar/settings-0.webp" alt="المظهر ولون التمييز" width="370" height="109" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>جعل WebUI بالشكل الذي يعجبك.</dd></div><div><dt>كيف يعمل</dt><dd>فاتح أو داكن أو AMOLED أو تلقائي، مع 13 لونًا إضافةً إلى لونك الخاص.</dd></div></dl>
         </article>
         <article class="opt" id="settings-2">
           <h3>حركة الافتتاح</h3>
+          <img class="opt__shot" src="../../assets/options/ar/settings-1.webp" alt="حركة الافتتاح" width="370" height="54" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>تشغيل الشعار ثلاثي الأبعاد أو إيقافه.</dd></div><div><dt>كيف يعمل</dt><dd>عند إيقافها تُفتح WebUI مباشرةً. ويمكن أيضًا تخطيها بلمسة.</dd></div></dl>
         </article>
         <article class="opt" id="settings-3">
           <h3>اللغة وملء الشاشة</h3>
+          <img class="opt__shot" src="../../assets/options/ar/settings-2.webp" alt="اللغة وملء الشاشة" width="370" height="109" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>تغيير اللغة أو إخفاء أشرطة النظام.</dd></div><div><dt>كيف يعمل</dt><dd>ثماني لغات. يُطبَّق فورًا.</dd></div></dl>
         </article>
         <article class="opt" id="settings-4">
           <h3>سجلات التصحيح</h3>
+          <img class="opt__shot" src="../../assets/options/ar/settings-3.webp" alt="سجلات التصحيح" width="370" height="54" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>رؤية تفاصيل أكثر في وحدة التحكم (console) عندما يفشل شيء ما.</dd></div><div><dt>كيف يعمل</dt><dd>اتركه متوقفًا في الاستخدام العادي.</dd></div></dl>
         </article>
         <article class="opt" id="settings-5">
           <h3>البحث عن محتوى جديد</h3>
+          <img class="opt__shot" src="../../assets/options/ar/settings-4.webp" alt="البحث عن محتوى جديد" width="370" height="109" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>إعلامك عند توفر هواتف أو ألعاب جديدة.</dd></div><div><dt>كيف يعمل</dt><dd>يبحث من وقت لآخر عندما تفتح WebUI. أما «تحقّق الآن» فيبحث فورًا.</dd></div></dl>
         </article>
         <article class="opt" id="settings-6">
           <h3>عمليات التكامل (Integrations)</h3>
+          <img class="opt__shot" src="../../assets/options/ar/settings-5.webp" alt="عمليات التكامل (Integrations)" width="370" height="54" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>التأكد من أن root وZygisk والمحرك تعمل جيدًا.</dd></div><div><dt>كيف يعمل</dt><dd>يعرض حالة كل منها وإصداره.</dd></div></dl>
         </article>
         <article class="opt" id="settings-7">
           <h3>النسخ الاحتياطي والمزامنة</h3>
+          <img class="opt__shot" src="../../assets/options/ar/settings-6.webp" alt="النسخ الاحتياطي والمزامنة" width="412" height="493" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>كي لا تفقد ملفاتك الشخصية.</dd></div><div><dt>كيف يعمل</dt><dd>صدّر إعداداتك واستوردها. كما تُحفظ آخر عشر نسخ تلقائيًا.</dd></div></dl>
         </article>
         <article class="opt" id="settings-8">
           <h3>تصدير تقرير الأخطاء (Export bug report)</h3>
+          <img class="opt__shot" src="../../assets/options/ar/settings-7.webp" alt="تصدير تقرير الأخطاء (Export bug report)" width="370" height="54" loading="lazy">
           <dl><div><dt>ما فائدته</dt><dd>طلب المساعدة مع كل ما يلزم.</dd></div><div><dt>كيف يعمل</dt><dd>ينشئ ملفًا يضم السجلات والإعدادات. راجعه قبل مشاركته، فهو يحتوي على قائمة تطبيقاتك.</dd></div></dl>
         </article>
         </div>

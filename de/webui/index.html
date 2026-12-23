@@ -28,7 +28,7 @@
 <link rel="alternate" hreflang="ko" href="https://kevxngg.github.io/copg-next-site/ko/webui/">
 <link rel="alternate" hreflang="x-default" href="https://kevxngg.github.io/copg-next-site/webui/">
 <link rel="icon" href="../../assets/logo.svg?v=3" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=5">
+<link rel="stylesheet" href="../../style.css?v=6">
 </head>
 <body>
 <div class="bg" aria-hidden="true">
@@ -71,18 +71,22 @@
         <div class="opts">
         <article class="opt" id="start-1">
           <h3>Geräteprofil</h3>
+          <img class="opt__shot" src="../../assets/options/de/start-0.webp" alt="Geräteprofil" width="388" height="65" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Wähle, auf welchem Handy die App zu laufen glaubt. Dadurch bietet ein Spiel die Optionen an, die es für dieses Modell vorsieht.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App liest Marke, Modell, Codename, System-Fingerprint und Chip des gewählten Handys. Wenn COPG Next CPU und GPU dieses Handys mitbringt, schalten sie sich von selbst ein.</dd></div></dl>
         </article>
         <article class="opt" id="start-2">
           <h3>Typ: Gerät</h3>
+          <img class="opt__shot" src="../../assets/options/de/start-1.webp" alt="Typ: Gerät" width="388" height="58" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Der normale Modus, in dem alle Optionen verfügbar sind.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App bekommt ein Geräteprofil und dazu alles, was du weiter unten einschaltest.</dd></div></dl>
         </article>
         <article class="opt" id="start-3">
           <h3>Typ: CPU-Spoof</h3>
+          <img class="opt__shot" src="../../assets/options/de/start-2.webp" alt="Typ: CPU-Spoof" width="388" height="58" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Nur den Prozessor ändern und das Handymodell lassen, wie es ist.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App liest eine andere /proc/cpuinfo; alles andere bleibt echt.</dd></div></dl>
         </article>
         <article class="opt" id="start-4">
           <h3>Typ: CPU-Spoof blockieren</h3>
+          <img class="opt__shot" src="../../assets/options/de/start-3.webp" alt="Typ: CPU-Spoof blockieren" width="388" height="58" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Banking- und andere sensible Apps, die deinen echten Prozessor sehen müssen.</dd></div><div><dt>So funktioniert’s</dt><dd>COPG Next sorgt dafür, dass keine falsche CPU bei dieser App ankommt.</dd></div></dl>
         </article>
         </div>
@@ -96,38 +100,47 @@
         <div class="opts">
         <article class="opt" id="hardware-1">
           <h3>Mit CPU-Spoofing <code dir="ltr">cpu=</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/hardware-0.webp" alt="Mit CPU-Spoofing" width="386" height="111" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Spiele, die Grafik oder FPS nach dem Prozessor festlegen.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App öffnet /proc/cpuinfo und findet die Kerne des gewählten Chips, kopiert von einem echten Handy. Nur diese App sieht das.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-2">
           <h3>GPU vortäuschen (GPU Spoof) <code dir="ltr">gpu=</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/hardware-1.webp" alt="GPU vortäuschen (GPU Spoof)" width="386" height="154" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Spiele, die Einstellungen anhand einer GPU-Liste freischalten.</dd></div><div><dt>So funktioniert’s</dt><dd>Fragt das Spiel in OpenGL oder Vulkan nach dem Grafikchip, bekommt es Namen, Hersteller und Treiberversion, die du gewählt hast. Bei Grafikfehlern schalte die Option aus: Das Spiel nutzt dann vielleicht Funktionen, die deine echte GPU nicht hat.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-3">
           <h3>Chip in Systemdateien (/sys) <code dir="ltr">sysfs</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/hardware-2.webp" alt="Chip in Systemdateien (/sys)" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Spiele, die nicht Android fragen, sondern den Chip direkt aus den Dateien des Handys lesen.</dd></div><div><dt>So funktioniert’s</dt><dd>Diese Dateien (GPU-Modell, Chipnummer, Kerntyp und Höchsttakt) passen dann zur gewählten CPU und GPU. Schalte diese beiden zuerst ein. Standardmäßig ist die Option aus.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-4">
           <h3>Display vortäuschen (Display Spoof) <code dir="ltr">refresh= · dpi=</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/hardware-3.webp" alt="Display vortäuschen (Display Spoof)" width="386" height="207" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Spiele, die die FPS danach begrenzen, was sie deinem Bildschirm zutrauen.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App liest die Bildwiederholrate (Hz) und die Pixeldichte (DPI), die du eingibst. Dein Display behält seine echte Rate. Lass ein Feld leer, um den echten Wert zu behalten.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-5">
           <h3>HDR-Display vortäuschen <code dir="ltr">hdr</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/hardware-4.webp" alt="HDR-Display vortäuschen" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Damit ein Spiel seine HDR-Option anzeigt.</dd></div><div><dt>So funktioniert’s</dt><dd>Der Bildschirm meldet der App, dass er HDR10, HLG und einen erweiterten Farbraum unterstützt. Ein Display ohne HDR zeigt den zusätzlichen Umfang trotzdem nicht.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-6">
           <h3>RAM-Größe vortäuschen <code dir="ltr">ram=</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/hardware-5.webp" alt="RAM-Größe vortäuschen" width="386" height="190" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Spiele, die die Qualitätsstufe nach der Speichermenge wählen.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App liest die von dir gewählte Gesamtmenge, von 4 bis 32 GB, in Android und in /proc/meminfo. Du bekommst dadurch nicht mehr Speicher: Wählst du viel mehr, als du hast, kann sich ein anspruchsvolles Spiel schließen.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-7">
           <h3>Thermische Drosselung verbergen <code dir="ltr">nothermal</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/hardware-6.webp" alt="Thermische Drosselung verbergen" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Damit ein Spiel FPS oder Grafik nicht senkt, wenn es Hitze bemerkt.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App sieht immer ein kühles Handy. Das System behält seinen eigenen Schutz, aber das Handy kann wärmer werden.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-8">
           <h3>Spielmodus: Leistung <code dir="ltr">gamemode</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/hardware-7.webp" alt="Spielmodus: Leistung" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Spiele, die mehr anbieten, wenn Android im Leistungsmodus ist.</dd></div><div><dt>So funktioniert’s</dt><dd>Androids Spielmodus antwortet dieser App mit „Leistung“. CPU und GPU werden dadurch nicht schneller.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-9">
           <h3>CPU sperren <code dir="ltr">blocked</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/hardware-8.webp" alt="CPU sperren" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für diese App den echten Prozessor behalten, zum Beispiel bei einer Bank.</dd></div><div><dt>So funktioniert’s</dt><dd>Das ist das Gegenteil von CPU-Spoofing, daher kann nur eines von beiden eingeschaltet sein.</dd></div></dl>
         </article>
         </div>
@@ -141,30 +154,37 @@
         <div class="opts">
         <article class="opt" id="ids-1">
           <h3>Android ID fälschen <code dir="ltr">aid</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/ids-0.webp" alt="Android ID fälschen" width="386" height="168" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Damit eine App dieses Handy nicht an seiner Android-ID erkennt.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App bekommt eine andere ID, die für sie immer gleich bleibt und sich von App zu App unterscheidet. Du kannst auch eine bestimmte eingeben.</dd></div></dl>
         </article>
         <article class="opt" id="ids-2">
           <h3>Boot-ID fälschen (Spoof Boot ID) <code dir="ltr">bootid</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/ids-1.webp" alt="Boot-ID fälschen (Spoof Boot ID)" width="386" height="121" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Android erzeugt bei jedem Neustart eine Nummer, und manche Apps verfolgen dich damit.</dd></div><div><dt>So funktioniert’s</dt><dd>Wähle „Stabil“ (eine pro App), „Bei jedem Start neu“ (als wäre das Handy neu gestartet) oder „Fest“ (deine eigene).</dd></div></dl>
         </article>
         <article class="opt" id="ids-3">
           <h3>GSF-ID fälschen (GSF ID Spoof) <code dir="ltr">gsf</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/ids-2.webp" alt="GSF-ID fälschen (GSF ID Spoof)" width="386" height="153" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Verbirgt die ID, die die Google-Dienste deinem Handy geben.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App liest eine andere Nummer. Viele moderne Apps können sie gar nicht lesen.</dd></div></dl>
         </article>
         <article class="opt" id="ids-4">
           <h3>Werbe-ID fälschen (Spoof Advertising ID) <code dir="ltr">gaid</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/ids-3.webp" alt="Werbe-ID fälschen (Spoof Advertising ID)" width="386" height="153" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Damit Werbung diese App nicht mit den anderen verknüpfen kann.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App bekommt ihre eigene Werbe-ID. Hast du personalisierte Werbung in Android ausgeschaltet, sieht sie weiterhin Nullen.</dd></div></dl>
         </article>
         <article class="opt" id="ids-5">
           <h3>Widevine vortäuschen (Widevine Spoof) <code dir="ltr">drm</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/ids-4.webp" alt="Widevine vortäuschen (Widevine Spoof)" width="386" height="336" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Apps, die die Stufe des Videoschutzes (L1, L2 oder L3) oder dessen ID prüfen.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App liest die Stufe und die IDs, die du wählst. Videodienste prüfen die echte Stufe auf ihren Servern, HD wird dadurch also nicht freigeschaltet.</dd></div></dl>
         </article>
         <article class="opt" id="ids-6">
           <h3>IMEI, IMSI und ICCID fälschen (IMEI, IMSI &amp; ICCID Spoof) <code dir="ltr">imei= · imsi= · iccid=</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/ids-5.webp" alt="IMEI, IMSI und ICCID fälschen (IMEI, IMSI &amp; ICCID Spoof)" width="386" height="282" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Verbirgt die Nummern deines Handys und deiner SIM.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App bekommt die Nummern, die du eingibst oder erzeugst. Seit Android 10 können normale Apps sie nicht lesen, deshalb ist das nur für Apps mit Sonderberechtigungen wichtig.</dd></div></dl>
         </article>
         <article class="opt" id="ids-7">
           <h3>MAC-Adresse fälschen (MAC Address Spoof) <code dir="ltr">wifimac= · btmac=</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/ids-6.webp" alt="MAC-Adresse fälschen (MAC Address Spoof)" width="386" height="207" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Verbirgt die Adressen deines Wi‑Fi und Bluetooth.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App sieht die Adressen, die du eingibst oder erzeugst. Deine echte Verbindung ändert sich nicht.</dd></div></dl>
         </article>
         </div>
@@ -177,26 +197,32 @@
         <div class="opts">
         <article class="opt" id="network-1">
           <h3>SIM / Anbieter</h3>
+          <img class="opt__shot" src="../../assets/options/de/network-0.webp" alt="SIM / Anbieter" width="388" height="62" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Damit eine App einen anderen Anbieter und ein anderes Land sieht als deine.</dd></div><div><dt>So funktioniert’s</dt><dd>Sie liest den Anbieter, den du aus der Liste wählst. Hast du keine SIM, kann sie eine virtuelle sehen. Empfang oder mobile Daten bekommst du dadurch nicht.</dd></div></dl>
         </article>
         <article class="opt" id="network-2">
           <h3>Standort</h3>
+          <img class="opt__shot" src="../../assets/options/de/network-1.webp" alt="Standort" width="388" height="62" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Damit eine App dich an einem anderen Ort sieht.</dd></div><div><dt>So funktioniert’s</dt><dd>Wähle Land und Stadt oder einen Punkt auf der Karte. Das gilt auch für Apps, die dich über die Google Play-Dienste orten. Ein Server kann deine IP-Adresse weiterhin sehen.</dd></div></dl>
         </article>
         <article class="opt" id="network-3">
           <h3>Region</h3>
+          <img class="opt__shot" src="../../assets/options/de/network-2.webp" alt="Region" width="388" height="62" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Eine App in einer anderen Sprache oder mit einer anderen Zeitzone öffnen.</dd></div><div><dt>So funktioniert’s</dt><dd>Nur diese App liest die gewählte Sprache und Zeitzone. Android selbst bleibt bei deinen.</dd></div></dl>
         </article>
         <article class="opt" id="network-4">
           <h3>Funkzelle fälschen (Cell Tower Spoof) <code dir="ltr">cell=</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/network-3.webp" alt="Funkzelle fälschen (Cell Tower Spoof)" width="386" height="247" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Apps, die deinen Standort über den Mobilfunkmast ermitteln.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App liest die Funkzellen-Nummern, die du eingibst. Dafür brauchst du eine funktionierende SIM, denn geändert wird nur eine Funkzelle, die schon da ist.</dd></div></dl>
         </article>
         <article class="opt" id="network-5">
           <h3>Proxy für diese App (Proxy for This App) <code dir="ltr">proxy=</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/network-4.webp" alt="Proxy für diese App (Proxy for This App)" width="386" height="132" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Eine einzelne App über einen Proxy leiten, ohne den Rest anzufassen.</dd></div><div><dt>So funktioniert’s</dt><dd>Du gibst Server:Port ein. Apps, die die normale Verbindung von Android nutzen, halten sich daran; viele Spiele nutzen ihre eigene Netzwerktechnik und ignorieren ihn.</dd></div></dl>
         </article>
         <article class="opt" id="network-6">
           <h3>VPN verbergen (Hide VPN) <code dir="ltr">hidevpn</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/network-5.webp" alt="VPN verbergen (Hide VPN)" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Apps, die mit einem VPN nicht funktionieren wollen.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App sieht das VPN nicht, ihr Datenverkehr läuft aber weiterhin darüber.</dd></div></dl>
         </article>
         </div>
@@ -209,22 +235,27 @@
         <div class="opts">
         <article class="opt" id="system-1">
           <h3>COW-Prop-Spoof <code dir="ltr">cow</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/system-0.webp" alt="COW-Prop-Spoof" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Spiele in nativem Code, die dein echtes Handy trotzdem noch erkennen.</dd></div><div><dt>So funktioniert’s</dt><dd>Ändert zusätzlich die Systemeigenschaften, einschließlich der Chip-Plattform, in einer privaten Kopie für diese App. Die beste Ergänzung zu einem Geräteprofil.</dd></div></dl>
         </article>
         <article class="opt" id="system-2">
           <h3>Entwickleroptionen verbergen (Hide Developer Options) <code dir="ltr">hidedev</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/system-1.webp" alt="Entwickleroptionen verbergen (Hide Developer Options)" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Apps, die sich über USB-Debugging beschweren.</dd></div><div><dt>So funktioniert’s</dt><dd>Diese App sieht Entwickleroptionen und Debugging als ausgeschaltet. In deinen Einstellungen bleiben sie an.</dd></div></dl>
         </article>
         <article class="opt" id="system-3">
           <h3>Simulierten Standort verbergen (Mock Location Hide) <code dir="ltr">mock</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/system-2.webp" alt="Simulierten Standort verbergen (Mock Location Hide)" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Wenn du eine Fake-GPS-App nutzt und eine andere App das erkennt.</dd></div><div><dt>So funktioniert’s</dt><dd>Die Standorte kommen ohne die Markierung „simuliert“ an.</dd></div></dl>
         </article>
         <article class="opt" id="system-4">
           <h3>Play Store als Installationsquelle vortäuschen (Fake Play Install Source) <code dir="ltr">playsrc</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/system-3.webp" alt="Play Store als Installationsquelle vortäuschen (Fake Play Install Source)" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Für Apps, die verlangen, aus dem Play Store installiert zu sein.</dd></div><div><dt>So funktioniert’s</dt><dd>Die App liest den Play Store als ihre Installationsquelle. Prüfungen auf einem Server werden damit nicht umgangen.</dd></div></dl>
         </article>
         <article class="opt" id="system-5">
           <h3>Screenshots erlauben (Allow Screenshots) <code dir="ltr">allowss</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/system-4.webp" alt="Screenshots erlauben (Allow Screenshots)" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Um Screenshots oder Aufnahmen in Apps zu machen, die das blockieren.</dd></div><div><dt>So funktioniert’s</dt><dd>Der Wunsch der App, Aufnahmen zu blockieren, wird ignoriert. Geschützte Videos können trotzdem schwarz bleiben.</dd></div></dl>
         </article>
         </div>
@@ -237,18 +268,22 @@
         <div class="opts">
         <article class="opt" id="comfort-1">
           <h3>Nicht stören <code dir="ltr">dnd</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/comfort-0.webp" alt="Nicht stören" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Keine Anrufe oder Benachrichtigungen mitten im Match.</dd></div><div><dt>So funktioniert’s</dt><dd>Schaltet „Nicht stören“ ein, wenn das Spiel öffnet, und stellt deine Einstellung wieder her, wenn du es verlässt.</dd></div></dl>
         </article>
         <article class="opt" id="comfort-2">
           <h3>Auto-Helligkeit deaktivieren <code dir="ltr">dab</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/comfort-1.webp" alt="Auto-Helligkeit deaktivieren" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Damit der Bildschirm nicht von selbst dunkler oder heller wird.</dd></div><div><dt>So funktioniert’s</dt><dd>Behält deine aktuelle Helligkeit bei und stellt danach den automatischen Modus wieder her.</dd></div></dl>
         </article>
         <article class="opt" id="comfort-3">
           <h3>Bildschirm anlassen <code dir="ltr">kso</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/comfort-2.webp" alt="Bildschirm anlassen" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Damit der Bildschirm nicht ausgeht, wenn du ihn nicht berührst.</dd></div><div><dt>So funktioniert’s</dt><dd>Die automatische Bildschirmabschaltung pausiert, solange das Spiel offen ist.</dd></div></dl>
         </article>
         <article class="opt" id="comfort-4">
           <h3>Protokollierung deaktivieren <code dir="ltr">nolog</code></h3>
+          <img class="opt__shot" src="../../assets/options/de/comfort-3.webp" alt="Protokollierung deaktivieren" width="386" height="51" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Ein wenig CPU frei machen, während du spielst.</dd></div><div><dt>So funktioniert’s</dt><dd>Pausiert das Systemprotokoll und startet es wieder, wenn du das Spiel verlässt. Schalte die Option aus, wenn du den Spoof-Bericht nutzen willst.</dd></div></dl>
         </article>
         </div>
@@ -262,38 +297,47 @@
         <div class="opts">
         <article class="opt" id="actions-1">
           <h3>Profil bearbeiten (Edit profile)</h3>
+          <img class="opt__shot" src="../../assets/options/de/actions-0.webp" alt="Profil bearbeiten (Edit profile)" width="388" height="60" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Das Gerät oder die Optionen einer App ändern.</dd></div><div><dt>So funktioniert’s</dt><dd>Öffnet den Editor. Änderungen gelten ab dem nächsten Start der App.</dd></div></dl>
         </article>
         <article class="opt" id="actions-2">
           <h3>Einstellungen auf andere App kopieren</h3>
+          <img class="opt__shot" src="../../assets/options/de/actions-1.webp" alt="Einstellungen auf andere App kopieren" width="388" height="74" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Mehrere Spiele gleich einrichten, ohne jeden Schritt zu wiederholen.</dd></div><div><dt>So funktioniert’s</dt><dd>Wähle die andere App, und sie bekommt dasselbe Gerät und dieselben Optionen. IMEI, MACs und exakte IDs werden nicht kopiert.</dd></div></dl>
         </article>
         <article class="opt" id="actions-3">
           <h3>Spoof-Bericht</h3>
+          <img class="opt__shot" src="../../assets/options/de/actions-2.webp" alt="Spoof-Bericht" width="388" height="60" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Herausfinden, ob wirklich alles funktioniert, und wenn nicht, warum.</dd></div><div><dt>So funktioniert’s</dt><dd>Siehe den Abschnitt weiter unten.</dd></div></dl>
         </article>
         <article class="opt" id="actions-4">
           <h3>Mit Profil neu starten (Relaunch with profile)</h3>
+          <img class="opt__shot" src="../../assets/options/de/actions-3.webp" alt="Mit Profil neu starten (Relaunch with profile)" width="388" height="60" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Anwenden, was du gerade geändert hast.</dd></div><div><dt>So funktioniert’s</dt><dd>Schließt die App vollständig und öffnet sie wieder.</dd></div></dl>
         </article>
         <article class="opt" id="actions-5">
           <h3>Beenden erzwingen (Force stop)</h3>
+          <img class="opt__shot" src="../../assets/options/de/actions-4.webp" alt="Beenden erzwingen (Force stop)" width="388" height="60" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Eine App vollständig schließen.</dd></div><div><dt>So funktioniert’s</dt><dd>Dasselbe wie die entsprechende Schaltfläche von Android.</dd></div></dl>
         </article>
         <article class="opt" id="actions-6">
           <h3>App-Info (App info)</h3>
+          <img class="opt__shot" src="../../assets/options/de/actions-5.webp" alt="App-Info (App info)" width="388" height="60" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Zu den Einstellungen der App in Android gehen.</dd></div><div><dt>So funktioniert’s</dt><dd>Öffnet die Systemseite: Berechtigungen, Speicher, Akku.</dd></div></dl>
         </article>
         <article class="opt" id="actions-7">
           <h3>Daten löschen (Clear data)</h3>
+          <img class="opt__shot" src="../../assets/options/de/actions-6.webp" alt="Daten löschen (Clear data)" width="388" height="60" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Die App bei null anfangen lassen, zum Beispiel wenn sie deine echte GPU gespeichert hat.</dd></div><div><dt>So funktioniert’s</dt><dd>Löscht Anmeldungen, lokale Spielstände und Cache. Es wird vorher nachgefragt und lässt sich nicht rückgängig machen.</dd></div></dl>
         </article>
         <article class="opt" id="actions-8">
           <h3>Deinstallieren (Uninstall)</h3>
+          <img class="opt__shot" src="../../assets/options/de/actions-7.webp" alt="Deinstallieren (Uninstall)" width="388" height="60" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Die App vom Handy entfernen.</dd></div><div><dt>So funktioniert’s</dt><dd>Es wird vorher nachgefragt. Das COPG-Profil der App bleibt in der Liste.</dd></div></dl>
         </article>
         <article class="opt" id="actions-9">
           <h3>Aus der Liste entfernen (Remove from list)</h3>
+          <img class="opt__shot" src="../../assets/options/de/actions-8.webp" alt="Aus der Liste entfernen (Remove from list)" width="388" height="60" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Bei dieser App zum Normalzustand zurückkehren.</dd></div><div><dt>So funktioniert’s</dt><dd>COPG Next rührt sie ab ihrem nächsten Start nicht mehr an. Die App bleibt installiert.</dd></div></dl>
         </article>
         </div>
@@ -307,18 +351,22 @@
         <div class="opts">
         <article class="opt" id="report-1">
           <h3>COPG in dieser App</h3>
+          <img class="opt__shot" src="../../assets/options/de/report-0.webp" alt="COPG in dieser App" width="380" height="76" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Prüfen, ob das Modul in die App gelangt ist.</dd></div><div><dt>So funktioniert’s</dt><dd>Scheitert es hier, liegt es meist daran, dass Zygisk aus ist, oder an einem anderen Modul.</dd></div></dl>
         </article>
         <article class="opt" id="report-2">
           <h3>Gerät und Chip, CPU, GPU</h3>
+          <img class="opt__shot" src="../../assets/options/de/report-1.webp" alt="Gerät und Chip, CPU, GPU" width="380" height="453" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Sehen, ob die App die Werte liest, die du gewählt hast.</dd></div><div><dt>So funktioniert’s</dt><dd>Bei jedem Teil steht „Angewendet“, „Teilweise“ oder „Nicht angewendet“, dazu der Wert, den die App sieht, neben deinem echten.</dd></div></dl>
         </article>
         <article class="opt" id="report-3">
           <h3>Systemdateien</h3>
+          <img class="opt__shot" src="../../assets/options/de/report-2.webp" alt="Systemdateien" width="380" height="95" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>/sys und /proc/meminfo prüfen.</dd></div><div><dt>So funktioniert’s</dt><dd>Zählt, wie viele der Dateien zum Profil passen.</dd></div></dl>
         </article>
         <article class="opt" id="report-4">
           <h3>Gespeicherte Berichte</h3>
+          <img class="opt__shot" src="../../assets/options/de/report-3.webp" alt="Gespeicherte Berichte" width="380" height="110" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Vorher und nachher vergleichen, wenn du etwas änderst.</dd></div><div><dt>So funktioniert’s</dt><dd>Die letzten fünf jeder App werden gespeichert, und du erfährst, was sich geändert hat.</dd></div></dl>
         </article>
         </div>
@@ -332,18 +380,22 @@
         <div class="opts">
         <article class="opt" id="devices-1">
           <h3>Hinzufügen</h3>
+          <img class="opt__shot" src="../../assets/options/de/devices-0.webp" alt="Hinzufügen" width="139" height="64" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Ein Handy anlegen, das nicht in der Liste steht.</dd></div><div><dt>So funktioniert’s</dt><dd>Du trägst Modell, Hersteller und Fingerprint ein. Was du leer lässt, bleibt echt.</dd></div></dl>
         </article>
         <article class="opt" id="devices-2">
           <h3>Bearbeiten ✎</h3>
+          <img class="opt__shot" src="../../assets/options/de/devices-1.webp" alt="Bearbeiten ✎" width="372" height="92" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Die Daten eines Handys anpassen.</dd></div><div><dt>So funktioniert’s</dt><dd>Die Änderung gilt für jede App, die es verwendet.</dd></div></dl>
         </article>
         <article class="opt" id="devices-3">
           <h3>Teilen und Importieren</h3>
+          <img class="opt__shot" src="../../assets/options/de/devices-2.webp" alt="Teilen und Importieren" width="372" height="92" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Ein Handyprofil an Freunde oder auf dein anderes Handy weitergeben.</dd></div><div><dt>So funktioniert’s</dt><dd>Speichert eine Datei ohne Seriennummern und Android-ID; „Importieren“ liest sie ein.</dd></div></dl>
         </article>
         <article class="opt" id="devices-4">
           <h3>Neue Inhalte</h3>
+          <img class="opt__shot" src="../../assets/options/de/settings-4.webp" alt="Neue Inhalte" width="370" height="119" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Neue Handys, Spiele, CPUs und GPUs bekommen, ohne das Modul zu aktualisieren.</dd></div><div><dt>So funktioniert’s</dt><dd>Das WebUI zeigt jeden neuen Eintrag mit Namen, und du entscheidest. Wurden die Daten eines Handys korrigiert, bietet es dir die Änderung an.</dd></div></dl>
         </article>
         </div>
@@ -357,34 +409,42 @@
         <div class="opts">
         <article class="opt" id="settings-1">
           <h3>Design und Akzentfarbe</h3>
+          <img class="opt__shot" src="../../assets/options/de/settings-0.webp" alt="Design und Akzentfarbe" width="370" height="109" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Das WebUI so aussehen lassen, wie es dir gefällt.</dd></div><div><dt>So funktioniert’s</dt><dd>Hell, dunkel, AMOLED oder automatisch, dazu 13 Farben plus deine eigene.</dd></div></dl>
         </article>
         <article class="opt" id="settings-2">
           <h3>Startanimation</h3>
+          <img class="opt__shot" src="../../assets/options/de/settings-1.webp" alt="Startanimation" width="370" height="54" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Das 3D-Logo ein- oder ausschalten.</dd></div><div><dt>So funktioniert’s</dt><dd>Ist sie aus, öffnet sich das WebUI direkt. Antippen überspringt sie ebenfalls.</dd></div></dl>
         </article>
         <article class="opt" id="settings-3">
           <h3>Sprache und Vollbild</h3>
+          <img class="opt__shot" src="../../assets/options/de/settings-2.webp" alt="Sprache und Vollbild" width="370" height="109" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Die Sprache ändern oder die Systemleisten ausblenden.</dd></div><div><dt>So funktioniert’s</dt><dd>Acht Sprachen. Gilt sofort.</dd></div></dl>
         </article>
         <article class="opt" id="settings-4">
           <h3>Debug-Protokolle</h3>
+          <img class="opt__shot" src="../../assets/options/de/settings-3.webp" alt="Debug-Protokolle" width="370" height="54" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Mehr Details in der Konsole sehen, wenn etwas nicht klappt.</dd></div><div><dt>So funktioniert’s</dt><dd>Lass sie im normalen Gebrauch aus.</dd></div></dl>
         </article>
         <article class="opt" id="settings-5">
           <h3>Nach neuen Inhalten suchen</h3>
+          <img class="opt__shot" src="../../assets/options/de/settings-4.webp" alt="Nach neuen Inhalten suchen" width="370" height="119" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Bescheid bekommen, wenn es neue Handys oder Spiele gibt.</dd></div><div><dt>So funktioniert’s</dt><dd>Sucht ab und zu, wenn du das WebUI öffnest. „Jetzt suchen“ sucht sofort.</dd></div></dl>
         </article>
         <article class="opt" id="settings-6">
           <h3>Integrationen</h3>
+          <img class="opt__shot" src="../../assets/options/de/settings-5.webp" alt="Integrationen" width="370" height="54" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Prüfen, ob root, Zygisk und die Engine in Ordnung sind.</dd></div><div><dt>So funktioniert’s</dt><dd>Zeigt Status und Version von jedem davon.</dd></div></dl>
         </article>
         <article class="opt" id="settings-7">
           <h3>Sicherung &amp; Sync</h3>
+          <img class="opt__shot" src="../../assets/options/de/settings-6.webp" alt="Sicherung &amp; Sync" width="412" height="512" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Damit du deine Profile nicht verlierst.</dd></div><div><dt>So funktioniert’s</dt><dd>Exportiere und importiere deine Konfiguration. Die letzten zehn Versionen werden außerdem automatisch gespeichert.</dd></div></dl>
         </article>
         <article class="opt" id="settings-8">
           <h3>Fehlerbericht exportieren</h3>
+          <img class="opt__shot" src="../../assets/options/de/settings-7.webp" alt="Fehlerbericht exportieren" width="370" height="54" loading="lazy">
           <dl><div><dt>Wofür es da ist</dt><dd>Um Hilfe bitten und gleich alles Nötige mitschicken.</dd></div><div><dt>So funktioniert’s</dt><dd>Erstellt eine Datei mit Protokollen und Konfiguration. Sieh sie dir an, bevor du sie teilst: Sie enthält die Liste deiner Apps.</dd></div></dl>
         </article>
         </div>

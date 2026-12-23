@@ -31,7 +31,7 @@
 var w=s&&L.indexOf(s)>=0?s:(navigator.languages||[navigator.language||'en']).map(function(x){return String(x).toLowerCase().split('-')[0]}).filter(function(x){return L.indexOf(x)>=0})[0];
 if(w&&w!=='en'&&!/[?&]lang=en\b/.test(location.search))location.replace('../'+w+'/webui/'+location.hash)})();</script>
 <link rel="icon" href="../assets/logo.svg?v=3" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=5">
+<link rel="stylesheet" href="../style.css?v=6">
 </head>
 <body>
 <div class="bg" aria-hidden="true">
@@ -74,18 +74,22 @@ if(w&&w!=='en'&&!/[?&]lang=en\b/.test(location.search))location.replace('../'+w+
         <div class="opts">
         <article class="opt" id="start-1">
           <h3>Device profile</h3>
+          <img class="opt__shot" src="../assets/options/en/start-0.webp" alt="Device profile" width="388" height="65" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Choose which phone the app believes it runs on. This is what makes a game offer the options it keeps for that model.</dd></div><div><dt>How it works</dt><dd>The app reads the brand, model, code name, system fingerprint and chip of the phone you pick. If COPG Next ships that phone's CPU and GPU, they turn on by themselves.</dd></div></dl>
         </article>
         <article class="opt" id="start-2">
           <h3>Type: Device</h3>
+          <img class="opt__shot" src="../assets/options/en/start-1.webp" alt="Type: Device" width="388" height="54" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>The normal mode, with every option available.</dd></div><div><dt>How it works</dt><dd>The app gets a device profile plus whatever you turn on below.</dd></div></dl>
         </article>
         <article class="opt" id="start-3">
           <h3>Type: CPU Spoof</h3>
+          <img class="opt__shot" src="../assets/options/en/start-2.webp" alt="Type: CPU Spoof" width="388" height="54" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Change only the processor and leave the phone model as it is.</dd></div><div><dt>How it works</dt><dd>The app reads a different /proc/cpuinfo; everything else stays real.</dd></div></dl>
         </article>
         <article class="opt" id="start-4">
           <h3>Type: Block CPU Spoof</h3>
+          <img class="opt__shot" src="../assets/options/en/start-3.webp" alt="Type: Block CPU Spoof" width="388" height="54" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For banks and sensitive apps that must see your real processor.</dd></div><div><dt>How it works</dt><dd>COPG Next makes sure no fake CPU reaches that app.</dd></div></dl>
         </article>
         </div>
@@ -99,38 +103,47 @@ if(w&&w!=='en'&&!/[?&]lang=en\b/.test(location.search))location.replace('../'+w+
         <div class="opts">
         <article class="opt" id="hardware-1">
           <h3>With CPU Spoofing <code dir="ltr">cpu=</code></h3>
+          <img class="opt__shot" src="../assets/options/en/hardware-0.webp" alt="With CPU Spoofing" width="386" height="111" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For games that look at the processor to decide graphics or FPS.</dd></div><div><dt>How it works</dt><dd>The app opens /proc/cpuinfo and finds the cores of the chip you chose, copied from a real phone. Only that app sees it.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-2">
           <h3>GPU Spoof <code dir="ltr">gpu=</code></h3>
+          <img class="opt__shot" src="../assets/options/en/hardware-1.webp" alt="GPU Spoof" width="386" height="154" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For games that enable settings from a list of GPUs.</dd></div><div><dt>How it works</dt><dd>When the game asks for the graphics card in OpenGL or Vulkan, it gets the name, maker and driver version you chose. If you see graphic glitches, turn it off: the game may be using features your real GPU lacks.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-3">
           <h3>Chip in system files (/sys) <code dir="ltr">sysfs</code></h3>
+          <img class="opt__shot" src="../assets/options/en/hardware-2.webp" alt="Chip in system files (/sys)" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For games that do not ask Android and read the chip straight from the phone's files.</dd></div><div><dt>How it works</dt><dd>Those files (GPU model, chip number, core type and top speed) match the CPU and GPU you chose. Turn those on first. It is off by default.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-4">
           <h3>Display Spoof <code dir="ltr">refresh= · dpi=</code></h3>
+          <img class="opt__shot" src="../assets/options/en/hardware-3.webp" alt="Display Spoof" width="386" height="207" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For games that limit FPS to what they think your screen can do.</dd></div><div><dt>How it works</dt><dd>The app reads the refresh rate (Hz) and density (DPI) you type. Your panel keeps its real rate. Leave a field empty to keep the real value.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-5">
           <h3>HDR Display Spoof <code dir="ltr">hdr</code></h3>
+          <img class="opt__shot" src="../assets/options/en/hardware-4.webp" alt="HDR Display Spoof" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>To make a game show its HDR option.</dd></div><div><dt>How it works</dt><dd>The screen tells the app that it supports HDR10, HLG and wide colour. A panel without HDR will not show the extra range.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-6">
           <h3>RAM Size Spoof <code dir="ltr">ram=</code></h3>
+          <img class="opt__shot" src="../assets/options/en/hardware-5.webp" alt="RAM Size Spoof" width="386" height="190" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For games that pick the quality tier from the amount of memory.</dd></div><div><dt>How it works</dt><dd>The app reads the total you choose, from 4 to 32 GB, in Android and in /proc/meminfo. You do not gain memory: choosing far more than you have can make a heavy game close.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-7">
           <h3>Hide Thermal Throttling <code dir="ltr">nothermal</code></h3>
+          <img class="opt__shot" src="../assets/options/en/hardware-6.webp" alt="Hide Thermal Throttling" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>To stop a game from lowering FPS or graphics when it notices heat.</dd></div><div><dt>How it works</dt><dd>The app always sees a cool phone. The system keeps its own protection, but the phone may run hotter.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-8">
           <h3>Game Mode: Performance <code dir="ltr">gamemode</code></h3>
+          <img class="opt__shot" src="../assets/options/en/hardware-7.webp" alt="Game Mode: Performance" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For games that offer more when Android is in performance mode.</dd></div><div><dt>How it works</dt><dd>Android's game mode answers &quot;performance&quot; to that app. It does not raise CPU or GPU speed.</dd></div></dl>
         </article>
         <article class="opt" id="hardware-9">
           <h3>Block CPU <code dir="ltr">blocked</code></h3>
+          <img class="opt__shot" src="../assets/options/en/hardware-8.webp" alt="Block CPU" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Keep the real processor for this app, for example a bank.</dd></div><div><dt>How it works</dt><dd>It is the opposite of CPU spoofing, so only one of the two can be on.</dd></div></dl>
         </article>
         </div>
@@ -144,30 +157,37 @@ if(w&&w!=='en'&&!/[?&]lang=en\b/.test(location.search))location.replace('../'+w+
         <div class="opts">
         <article class="opt" id="ids-1">
           <h3>Spoof Android ID <code dir="ltr">aid</code></h3>
+          <img class="opt__shot" src="../assets/options/en/ids-0.webp" alt="Spoof Android ID" width="386" height="168" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>So an app does not recognise this phone by its Android ID.</dd></div><div><dt>How it works</dt><dd>The app gets another ID that is always the same for it and different for each app. You can also type an exact one.</dd></div></dl>
         </article>
         <article class="opt" id="ids-2">
           <h3>Spoof Boot ID <code dir="ltr">bootid</code></h3>
+          <img class="opt__shot" src="../assets/options/en/ids-1.webp" alt="Spoof Boot ID" width="386" height="121" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Android creates a number on every restart, and some apps use it to follow you.</dd></div><div><dt>How it works</dt><dd>Choose Stable (one per app), New each start (as if the phone had restarted) or Fixed (your own).</dd></div></dl>
         </article>
         <article class="opt" id="ids-3">
           <h3>GSF ID Spoof <code dir="ltr">gsf</code></h3>
+          <img class="opt__shot" src="../assets/options/en/ids-2.webp" alt="GSF ID Spoof" width="386" height="153" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Hide the ID that Google Services gives your phone.</dd></div><div><dt>How it works</dt><dd>The app reads another number. Many modern apps cannot read it at all.</dd></div></dl>
         </article>
         <article class="opt" id="ids-4">
           <h3>Spoof Advertising ID <code dir="ltr">gaid</code></h3>
+          <img class="opt__shot" src="../assets/options/en/ids-3.webp" alt="Spoof Advertising ID" width="386" height="153" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>So ads cannot link this app with the others.</dd></div><div><dt>How it works</dt><dd>The app gets its own advertising ID. If you turned off ad personalisation in Android, it still sees zeros.</dd></div></dl>
         </article>
         <article class="opt" id="ids-5">
           <h3>Widevine Spoof <code dir="ltr">drm</code></h3>
+          <img class="opt__shot" src="../assets/options/en/ids-4.webp" alt="Widevine Spoof" width="386" height="336" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For apps that check the video protection level (L1, L2 or L3) or its ID.</dd></div><div><dt>How it works</dt><dd>The app reads the level and IDs you choose. Video services verify the real level on their servers, so it does not unlock HD.</dd></div></dl>
         </article>
         <article class="opt" id="ids-6">
           <h3>IMEI, IMSI &amp; ICCID Spoof <code dir="ltr">imei= · imsi= · iccid=</code></h3>
+          <img class="opt__shot" src="../assets/options/en/ids-5.webp" alt="IMEI, IMSI &amp; ICCID Spoof" width="386" height="282" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Hide the numbers of your phone and your SIM.</dd></div><div><dt>How it works</dt><dd>The app receives the ones you type or generate. Since Android 10 normal apps cannot read them, so it only matters for apps with special permissions.</dd></div></dl>
         </article>
         <article class="opt" id="ids-7">
           <h3>MAC Address Spoof <code dir="ltr">wifimac= · btmac=</code></h3>
+          <img class="opt__shot" src="../assets/options/en/ids-6.webp" alt="MAC Address Spoof" width="386" height="207" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Hide the address of your Wi‑Fi and Bluetooth.</dd></div><div><dt>How it works</dt><dd>The app sees the addresses you type or generate. Your real connection does not change.</dd></div></dl>
         </article>
         </div>
@@ -180,26 +200,32 @@ if(w&&w!=='en'&&!/[?&]lang=en\b/.test(location.search))location.replace('../'+w+
         <div class="opts">
         <article class="opt" id="network-1">
           <h3>SIM / carrier</h3>
+          <img class="opt__shot" src="../assets/options/en/network-0.webp" alt="SIM / carrier" width="388" height="62" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>So an app sees a carrier and country other than yours.</dd></div><div><dt>How it works</dt><dd>It reads the carrier you pick from the list. If you have no SIM, it can see a virtual one. It gives you no signal or data.</dd></div></dl>
         </article>
         <article class="opt" id="network-2">
           <h3>Location</h3>
+          <img class="opt__shot" src="../assets/options/en/network-1.webp" alt="Location" width="388" height="62" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>So an app sees you in another place.</dd></div><div><dt>How it works</dt><dd>Choose a country and city or a point on the map. It also covers apps that locate you through Google Play services. A server can still see your IP address.</dd></div></dl>
         </article>
         <article class="opt" id="network-3">
           <h3>Region</h3>
+          <img class="opt__shot" src="../assets/options/en/network-2.webp" alt="Region" width="388" height="62" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Open an app in another language or with another time zone.</dd></div><div><dt>How it works</dt><dd>Only that app reads the language and time zone you choose. Android stays in yours.</dd></div></dl>
         </article>
         <article class="opt" id="network-4">
           <h3>Cell Tower Spoof <code dir="ltr">cell=</code></h3>
+          <img class="opt__shot" src="../assets/options/en/network-3.webp" alt="Cell Tower Spoof" width="386" height="247" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For apps that work out where you are from the phone tower.</dd></div><div><dt>How it works</dt><dd>The app reads the tower numbers you type. It needs a working SIM, because it only changes a tower that already exists.</dd></div></dl>
         </article>
         <article class="opt" id="network-5">
           <h3>Proxy for This App <code dir="ltr">proxy=</code></h3>
+          <img class="opt__shot" src="../assets/options/en/network-4.webp" alt="Proxy for This App" width="386" height="132" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Send one app through a proxy without touching the rest.</dd></div><div><dt>How it works</dt><dd>You type server:port. Apps that use Android's normal connection respect it; many games use their own network and ignore it.</dd></div></dl>
         </article>
         <article class="opt" id="network-6">
           <h3>Hide VPN <code dir="ltr">hidevpn</code></h3>
+          <img class="opt__shot" src="../assets/options/en/network-5.webp" alt="Hide VPN" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For apps that refuse to work with a VPN.</dd></div><div><dt>How it works</dt><dd>The app does not see the VPN, but its traffic still goes through it.</dd></div></dl>
         </article>
         </div>
@@ -212,22 +238,27 @@ if(w&&w!=='en'&&!/[?&]lang=en\b/.test(location.search))location.replace('../'+w+
         <div class="opts">
         <article class="opt" id="system-1">
           <h3>COW Prop Spoof <code dir="ltr">cow</code></h3>
+          <img class="opt__shot" src="../assets/options/en/system-0.webp" alt="COW Prop Spoof" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For games written in native code that still recognise your real phone.</dd></div><div><dt>How it works</dt><dd>It also changes the system properties, including the chip platform, in a private copy for that app. It is the best companion of a device profile.</dd></div></dl>
         </article>
         <article class="opt" id="system-2">
           <h3>Hide Developer Options <code dir="ltr">hidedev</code></h3>
+          <img class="opt__shot" src="../assets/options/en/system-1.webp" alt="Hide Developer Options" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For apps that complain about USB debugging.</dd></div><div><dt>How it works</dt><dd>That app sees developer options and debugging turned off. In your settings they stay on.</dd></div></dl>
         </article>
         <article class="opt" id="system-3">
           <h3>Mock Location Hide <code dir="ltr">mock</code></h3>
+          <img class="opt__shot" src="../assets/options/en/system-2.webp" alt="Mock Location Hide" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>If you use a fake GPS app and another one detects it.</dd></div><div><dt>How it works</dt><dd>The locations arrive without the &quot;simulated&quot; mark.</dd></div></dl>
         </article>
         <article class="opt" id="system-4">
           <h3>Fake Play Install Source <code dir="ltr">playsrc</code></h3>
+          <img class="opt__shot" src="../assets/options/en/system-3.webp" alt="Fake Play Install Source" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>For apps that ask to be installed from the Play Store.</dd></div><div><dt>How it works</dt><dd>The app reads the Play Store as its installer. It does not get past checks made on a server.</dd></div></dl>
         </article>
         <article class="opt" id="system-5">
           <h3>Allow Screenshots <code dir="ltr">allowss</code></h3>
+          <img class="opt__shot" src="../assets/options/en/system-4.webp" alt="Allow Screenshots" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>To take screenshots or record in apps that block it.</dd></div><div><dt>How it works</dt><dd>The app's request to block captures is ignored. Protected video can still come out black.</dd></div></dl>
         </article>
         </div>
@@ -240,18 +271,22 @@ if(w&&w!=='en'&&!/[?&]lang=en\b/.test(location.search))location.replace('../'+w+
         <div class="opts">
         <article class="opt" id="comfort-1">
           <h3>Do Not Disturb <code dir="ltr">dnd</code></h3>
+          <img class="opt__shot" src="../assets/options/en/comfort-0.webp" alt="Do Not Disturb" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>No calls or notifications in the middle of a match.</dd></div><div><dt>How it works</dt><dd>It turns on Do Not Disturb when the game opens and puts yours back when you leave.</dd></div></dl>
         </article>
         <article class="opt" id="comfort-2">
           <h3>Disable Auto-Brightness <code dir="ltr">dab</code></h3>
+          <img class="opt__shot" src="../assets/options/en/comfort-1.webp" alt="Disable Auto-Brightness" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>So the screen does not dim or brighten by itself.</dd></div><div><dt>How it works</dt><dd>It keeps the brightness you have and restores the automatic mode afterwards.</dd></div></dl>
         </article>
         <article class="opt" id="comfort-3">
           <h3>Keep Screen On <code dir="ltr">kso</code></h3>
+          <img class="opt__shot" src="../assets/options/en/comfort-2.webp" alt="Keep Screen On" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>So the screen does not turn off if you do not touch it.</dd></div><div><dt>How it works</dt><dd>The screen timeout pauses while the game is open.</dd></div></dl>
         </article>
         <article class="opt" id="comfort-4">
           <h3>Disable Logging <code dir="ltr">nolog</code></h3>
+          <img class="opt__shot" src="../assets/options/en/comfort-3.webp" alt="Disable Logging" width="386" height="51" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Free a little CPU while you play.</dd></div><div><dt>How it works</dt><dd>It pauses the system log and starts it again when you leave. Turn it off if you want to use the spoof report.</dd></div></dl>
         </article>
         </div>
@@ -265,38 +300,47 @@ if(w&&w!=='en'&&!/[?&]lang=en\b/.test(location.search))location.replace('../'+w+
         <div class="opts">
         <article class="opt" id="actions-1">
           <h3>Edit profile</h3>
+          <img class="opt__shot" src="../assets/options/en/actions-0.webp" alt="Edit profile" width="388" height="60" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Change the device or the options of an app.</dd></div><div><dt>How it works</dt><dd>It opens the editor. Changes apply the next time the app starts.</dd></div></dl>
         </article>
         <article class="opt" id="actions-2">
           <h3>Copy settings to another app</h3>
+          <img class="opt__shot" src="../assets/options/en/actions-1.webp" alt="Copy settings to another app" width="388" height="74" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Set up several games the same way without repeating every step.</dd></div><div><dt>How it works</dt><dd>Choose the other app and it gets the same device and options. IMEI, MACs and exact IDs are not copied.</dd></div></dl>
         </article>
         <article class="opt" id="actions-3">
           <h3>Spoof report</h3>
+          <img class="opt__shot" src="../assets/options/en/actions-2.webp" alt="Spoof report" width="388" height="60" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Find out if everything really works, and why not when it does not.</dd></div><div><dt>How it works</dt><dd>See the section below.</dd></div></dl>
         </article>
         <article class="opt" id="actions-4">
           <h3>Relaunch with profile</h3>
+          <img class="opt__shot" src="../assets/options/en/actions-3.webp" alt="Relaunch with profile" width="388" height="60" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Apply what you just changed.</dd></div><div><dt>How it works</dt><dd>It closes the app completely and opens it again.</dd></div></dl>
         </article>
         <article class="opt" id="actions-5">
           <h3>Force stop</h3>
+          <img class="opt__shot" src="../assets/options/en/actions-4.webp" alt="Force stop" width="388" height="60" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Close an app completely.</dd></div><div><dt>How it works</dt><dd>The same as Android's own button.</dd></div></dl>
         </article>
         <article class="opt" id="actions-6">
           <h3>App info</h3>
+          <img class="opt__shot" src="../assets/options/en/actions-5.webp" alt="App info" width="388" height="60" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Go to the app's settings in Android.</dd></div><div><dt>How it works</dt><dd>It opens the system screen: permissions, storage, battery.</dd></div></dl>
         </article>
         <article class="opt" id="actions-7">
           <h3>Clear data</h3>
+          <img class="opt__shot" src="../assets/options/en/actions-6.webp" alt="Clear data" width="388" height="60" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Make the app start from zero, for example if it saved your real GPU.</dd></div><div><dt>How it works</dt><dd>It deletes logins, local saves and cache. It asks first and cannot be undone.</dd></div></dl>
         </article>
         <article class="opt" id="actions-8">
           <h3>Uninstall</h3>
+          <img class="opt__shot" src="../assets/options/en/actions-7.webp" alt="Uninstall" width="388" height="60" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Remove the app from the phone.</dd></div><div><dt>How it works</dt><dd>It asks first. Its COPG profile stays in the list.</dd></div></dl>
         </article>
         <article class="opt" id="actions-9">
           <h3>Remove from list</h3>
+          <img class="opt__shot" src="../assets/options/en/actions-8.webp" alt="Remove from list" width="388" height="60" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Go back to normal in that app.</dd></div><div><dt>How it works</dt><dd>COPG Next stops touching it on its next start. The app stays installed.</dd></div></dl>
         </article>
         </div>
@@ -310,18 +354,22 @@ if(w&&w!=='en'&&!/[?&]lang=en\b/.test(location.search))location.replace('../'+w+
         <div class="opts">
         <article class="opt" id="report-1">
           <h3>COPG in this app</h3>
+          <img class="opt__shot" src="../assets/options/en/report-0.webp" alt="COPG in this app" width="380" height="76" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Check that the module got into the app.</dd></div><div><dt>How it works</dt><dd>If it fails here, the cause is usually Zygisk being off or another module.</dd></div></dl>
         </article>
         <article class="opt" id="report-2">
           <h3>Device and chip, CPU, GPU</h3>
+          <img class="opt__shot" src="../assets/options/en/report-1.webp" alt="Device and chip, CPU, GPU" width="380" height="453" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>See if the app reads the values you chose.</dd></div><div><dt>How it works</dt><dd>Each part says Applied, Partly or Not applied, with the value the app sees next to your real one.</dd></div></dl>
         </article>
         <article class="opt" id="report-3">
           <h3>System files</h3>
+          <img class="opt__shot" src="../assets/options/en/report-2.webp" alt="System files" width="380" height="76" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Check /sys and /proc/meminfo.</dd></div><div><dt>How it works</dt><dd>It counts how many of the files match the profile.</dd></div></dl>
         </article>
         <article class="opt" id="report-4">
           <h3>Saved reports</h3>
+          <img class="opt__shot" src="../assets/options/en/report-3.webp" alt="Saved reports" width="380" height="110" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Compare before and after a change.</dd></div><div><dt>How it works</dt><dd>The last five of each app are saved and it tells you what changed.</dd></div></dl>
         </article>
         </div>
@@ -335,18 +383,22 @@ if(w&&w!=='en'&&!/[?&]lang=en\b/.test(location.search))location.replace('../'+w+
         <div class="opts">
         <article class="opt" id="devices-1">
           <h3>Add</h3>
+          <img class="opt__shot" src="../assets/options/en/devices-0.webp" alt="Add" width="95" height="64" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Create a phone that is not in the list.</dd></div><div><dt>How it works</dt><dd>You fill in its model, maker and fingerprint. What you leave empty stays real.</dd></div></dl>
         </article>
         <article class="opt" id="devices-2">
           <h3>Edit ✎</h3>
+          <img class="opt__shot" src="../assets/options/en/devices-1.webp" alt="Edit ✎" width="372" height="92" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Adjust the data of a phone.</dd></div><div><dt>How it works</dt><dd>The change reaches every app that uses it.</dd></div></dl>
         </article>
         <article class="opt" id="devices-3">
           <h3>Share and Import</h3>
+          <img class="opt__shot" src="../assets/options/en/devices-2.webp" alt="Share and Import" width="372" height="92" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Pass a phone to a friend or to your other mobile.</dd></div><div><dt>How it works</dt><dd>It saves a file without serial numbers or Android ID; Import reads it.</dd></div></dl>
         </article>
         <article class="opt" id="devices-4">
           <h3>New content</h3>
+          <img class="opt__shot" src="../assets/options/en/settings-4.webp" alt="New content" width="370" height="119" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Get new phones, games, CPUs and GPUs without updating the module.</dd></div><div><dt>How it works</dt><dd>The WebUI shows each new item by name and you decide. If a phone's data was corrected, it offers you the change.</dd></div></dl>
         </article>
         </div>
@@ -360,34 +412,42 @@ if(w&&w!=='en'&&!/[?&]lang=en\b/.test(location.search))location.replace('../'+w+
         <div class="opts">
         <article class="opt" id="settings-1">
           <h3>Theme and Accent</h3>
+          <img class="opt__shot" src="../assets/options/en/settings-0.webp" alt="Theme and Accent" width="370" height="109" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Make the WebUI look the way you like.</dd></div><div><dt>How it works</dt><dd>Light, dark, AMOLED or automatic, and 13 colours plus your own.</dd></div></dl>
         </article>
         <article class="opt" id="settings-2">
           <h3>Opening animation</h3>
+          <img class="opt__shot" src="../assets/options/en/settings-1.webp" alt="Opening animation" width="370" height="54" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Turn the 3D logo on or off.</dd></div><div><dt>How it works</dt><dd>Off, the WebUI opens directly. A tap also skips it.</dd></div></dl>
         </article>
         <article class="opt" id="settings-3">
           <h3>Language and Fullscreen</h3>
+          <img class="opt__shot" src="../assets/options/en/settings-2.webp" alt="Language and Fullscreen" width="370" height="109" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Change the language or hide the system bars.</dd></div><div><dt>How it works</dt><dd>Eight languages. It applies at once.</dd></div></dl>
         </article>
         <article class="opt" id="settings-4">
           <h3>Debug Logs</h3>
+          <img class="opt__shot" src="../assets/options/en/settings-3.webp" alt="Debug Logs" width="370" height="54" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>See more detail in the console when something fails.</dd></div><div><dt>How it works</dt><dd>Leave it off in normal use.</dd></div></dl>
         </article>
         <article class="opt" id="settings-5">
           <h3>Check for new content</h3>
+          <img class="opt__shot" src="../assets/options/en/settings-4.webp" alt="Check for new content" width="370" height="119" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Be told when there are new phones or games.</dd></div><div><dt>How it works</dt><dd>It looks from time to time when you open the WebUI. &quot;Check now&quot; looks right away.</dd></div></dl>
         </article>
         <article class="opt" id="settings-6">
           <h3>Integrations</h3>
+          <img class="opt__shot" src="../assets/options/en/settings-5.webp" alt="Integrations" width="370" height="54" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Check that root, Zygisk and the engine are fine.</dd></div><div><dt>How it works</dt><dd>It shows the state and version of each one.</dd></div></dl>
         </article>
         <article class="opt" id="settings-7">
           <h3>Backup &amp; Sync</h3>
+          <img class="opt__shot" src="../assets/options/en/settings-6.webp" alt="Backup &amp; Sync" width="412" height="493" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Do not lose your profiles.</dd></div><div><dt>How it works</dt><dd>Export and import your configuration. The last ten versions are also saved on their own.</dd></div></dl>
         </article>
         <article class="opt" id="settings-8">
           <h3>Export bug report</h3>
+          <img class="opt__shot" src="../assets/options/en/settings-7.webp" alt="Export bug report" width="370" height="54" loading="lazy">
           <dl><div><dt>What it is for</dt><dd>Ask for help with everything needed.</dd></div><div><dt>How it works</dt><dd>It creates a file with logs and configuration. Look at it before sharing it: it contains your list of apps.</dd></div></dl>
         </article>
         </div>

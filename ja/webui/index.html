@@ -28,7 +28,7 @@
 <link rel="alternate" hreflang="ko" href="https://kevxngg.github.io/copg-next-site/ko/webui/">
 <link rel="alternate" hreflang="x-default" href="https://kevxngg.github.io/copg-next-site/webui/">
 <link rel="icon" href="../../assets/logo.svg?v=3" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=5">
+<link rel="stylesheet" href="../../style.css?v=6">
 </head>
 <body>
 <div class="bg" aria-hidden="true">
@@ -71,18 +71,22 @@
         <div class="opts">
         <article class="opt" id="start-1">
           <h3>端末プロファイル <small lang="en" dir="ltr">Device profile</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/start-0.webp" alt="端末プロファイル" width="388" height="65" loading="lazy">
           <dl><div><dt>用途</dt><dd>アプリに、どのスマホで動いていると認識させるかを選びます。ゲームがその機種専用のオプションを表示するのは、この設定によるものです。</dd></div><div><dt>仕組み</dt><dd>アプリは、選んだスマホのブランド、機種、コードネーム、システムのフィンガープリント、チップを読み取ります。そのスマホの CPU と GPU が COPG Next に収録されていれば、自動で有効になります。</dd></div></dl>
         </article>
         <article class="opt" id="start-2">
           <h3>種類：端末 <small lang="en" dir="ltr">Type: Device</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/start-1.webp" alt="種類：端末" width="388" height="54" loading="lazy">
           <dl><div><dt>用途</dt><dd>すべてのオプションを使える通常のモードです。</dd></div><div><dt>仕組み</dt><dd>アプリには、端末プロファイルと、以下で有効にした項目が適用されます。</dd></div></dl>
         </article>
         <article class="opt" id="start-3">
           <h3>種類：CPU 偽装 <small lang="en" dir="ltr">Type: CPU Spoof</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/start-2.webp" alt="種類：CPU 偽装" width="388" height="54" loading="lazy">
           <dl><div><dt>用途</dt><dd>スマホの機種はそのままに、プロセッサーだけを変えます。</dd></div><div><dt>仕組み</dt><dd>アプリは別の /proc/cpuinfo を読み取ります。それ以外はすべて本物のままです。</dd></div></dl>
         </article>
         <article class="opt" id="start-4">
           <h3>種類：CPU 偽装をブロック <small lang="en" dir="ltr">Type: Block CPU Spoof</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/start-3.webp" alt="種類：CPU 偽装をブロック" width="388" height="54" loading="lazy">
           <dl><div><dt>用途</dt><dd>本当のプロセッサーを見せる必要がある、銀行などの慎重に扱いたいアプリ向けです。</dd></div><div><dt>仕組み</dt><dd>偽の CPU 情報がそのアプリに届かないよう、COPG Next が防ぎます。</dd></div></dl>
         </article>
         </div>
@@ -96,38 +100,47 @@
         <div class="opts">
         <article class="opt" id="hardware-1">
           <h3>CPU 偽装を使う <small lang="en" dir="ltr">With CPU Spoofing</small> <code dir="ltr">cpu=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-0.webp" alt="CPU 偽装を使う" width="386" height="111" loading="lazy">
           <dl><div><dt>用途</dt><dd>プロセッサーを見て画質や FPS を決めるゲーム向けです。</dd></div><div><dt>仕組み</dt><dd>アプリが /proc/cpuinfo を開くと、選んだチップのコア情報が見えます。内容は実機からコピーしたものです。見えるのはそのアプリだけです。</dd></div></dl>
         </article>
         <article class="opt" id="hardware-2">
           <h3>GPU 偽装 <small lang="en" dir="ltr">GPU Spoof</small> <code dir="ltr">gpu=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-1.webp" alt="GPU 偽装" width="386" height="154" loading="lazy">
           <dl><div><dt>用途</dt><dd>GPU のリストをもとに設定を解放するゲーム向けです。</dd></div><div><dt>仕組み</dt><dd>ゲームが OpenGL や Vulkan で GPU を問い合わせると、選んだ名前、メーカー、ドライバーバージョンが返されます。画面の表示が乱れたらオフにしてください。実際の GPU にない機能をゲームが使っている可能性があります。</dd></div></dl>
         </article>
         <article class="opt" id="hardware-3">
           <h3>システムファイル内のチップ情報（/sys） <small lang="en" dir="ltr">Chip in system files (/sys)</small> <code dir="ltr">sysfs</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-2.webp" alt="システムファイル内のチップ情報（/sys）" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>Android に問い合わせず、スマホのファイルから直接チップを読み取るゲーム向けです。</dd></div><div><dt>仕組み</dt><dd>該当するファイル（GPU の型番、チップ番号、コアの種類、最高速度）を、選んだ CPU と GPU に合わせます。先にその 2 つを有効にしてください。初期状態ではオフです。</dd></div></dl>
         </article>
         <article class="opt" id="hardware-4">
           <h3>ディスプレイ偽装 <small lang="en" dir="ltr">Display Spoof</small> <code dir="ltr">refresh= · dpi=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-3.webp" alt="ディスプレイ偽装" width="386" height="207" loading="lazy">
           <dl><div><dt>用途</dt><dd>画面性能の判定に応じて FPS を制限するゲーム向けです。</dd></div><div><dt>仕組み</dt><dd>アプリは、入力したリフレッシュレート（Hz）と画面密度（DPI）を読み取ります。パネルの実際のリフレッシュレートは変わりません。空欄にした項目は本当の値のままです。</dd></div></dl>
         </article>
         <article class="opt" id="hardware-5">
           <h3>HDR ディスプレイ偽装 <small lang="en" dir="ltr">HDR Display Spoof</small> <code dir="ltr">hdr</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-4.webp" alt="HDR ディスプレイ偽装" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>ゲームに HDR オプションを表示させます。</dd></div><div><dt>仕組み</dt><dd>画面が HDR10、HLG、広色域に対応しているとアプリに伝えます。HDR 非対応のパネルでは、広がった階調は表示されません。</dd></div></dl>
         </article>
         <article class="opt" id="hardware-6">
           <h3>RAM 容量の偽装 <small lang="en" dir="ltr">RAM Size Spoof</small> <code dir="ltr">ram=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-5.webp" alt="RAM 容量の偽装" width="386" height="190" loading="lazy">
           <dl><div><dt>用途</dt><dd>メモリ容量で画質のランクを決めるゲーム向けです。</dd></div><div><dt>仕組み</dt><dd>アプリは、選んだ容量（4〜32 GB）を Android と /proc/meminfo から読み取ります。メモリが増えるわけではありません。実際より大幅に多い値を選ぶと、重いゲームが終了することがあります。</dd></div></dl>
         </article>
         <article class="opt" id="hardware-7">
           <h3>発熱による性能制限を隠す <small lang="en" dir="ltr">Hide Thermal Throttling</small> <code dir="ltr">nothermal</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-6.webp" alt="発熱による性能制限を隠す" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>ゲームが発熱を検知して FPS や画質を下げるのを防ぎます。</dd></div><div><dt>仕組み</dt><dd>アプリからは、スマホが常に冷えているように見えます。システム自体の保護機能は働き続けますが、スマホが熱くなりやすくなることがあります。</dd></div></dl>
         </article>
         <article class="opt" id="hardware-8">
           <h3>ゲームモード：パフォーマンス <small lang="en" dir="ltr">Game Mode: Performance</small> <code dir="ltr">gamemode</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-7.webp" alt="ゲームモード：パフォーマンス" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>Android がパフォーマンスモードのときに選択肢が増えるゲーム向けです。</dd></div><div><dt>仕組み</dt><dd>Android のゲームモードが、そのアプリに「パフォーマンス」と答えます。CPU や GPU の速度は上がりません。</dd></div></dl>
         </article>
         <article class="opt" id="hardware-9">
           <h3>CPU ブロック <small lang="en" dir="ltr">Block CPU</small> <code dir="ltr">blocked</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/hardware-8.webp" alt="CPU ブロック" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>銀行アプリなど、このアプリには本当のプロセッサーを見せたいときに使います。</dd></div><div><dt>仕組み</dt><dd>CPU 偽装とは逆の機能なので、どちらか一方しか有効にできません。</dd></div></dl>
         </article>
         </div>
@@ -141,30 +154,37 @@
         <div class="opts">
         <article class="opt" id="ids-1">
           <h3>Android ID の偽装 <small lang="en" dir="ltr">Spoof Android ID</small> <code dir="ltr">aid</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-0.webp" alt="Android ID の偽装" width="386" height="168" loading="lazy">
           <dl><div><dt>用途</dt><dd>アプリが Android ID でこのスマホを見分けられないようにします。</dd></div><div><dt>仕組み</dt><dd>アプリには別の ID が渡されます。同じアプリには常に同じ ID、アプリごとには異なる ID です。値を直接入力することもできます。</dd></div></dl>
         </article>
         <article class="opt" id="ids-2">
           <h3>Boot ID の偽装 <small lang="en" dir="ltr">Spoof Boot ID</small> <code dir="ltr">bootid</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-1.webp" alt="Boot ID の偽装" width="386" height="121" loading="lazy">
           <dl><div><dt>用途</dt><dd>Android は再起動のたびに番号を作成し、一部のアプリはそれを追跡に使います。</dd></div><div><dt>仕組み</dt><dd>「固定（アプリごとに 1 つ）」、「起動ごとに新規（スマホを再起動したかのように）」、「指定（自分で決めた値）」から選びます。</dd></div></dl>
         </article>
         <article class="opt" id="ids-3">
           <h3>GSF ID の偽装 <small lang="en" dir="ltr">GSF ID Spoof</small> <code dir="ltr">gsf</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-2.webp" alt="GSF ID の偽装" width="386" height="153" loading="lazy">
           <dl><div><dt>用途</dt><dd>Google のサービスがスマホに割り当てる ID を隠します。</dd></div><div><dt>仕組み</dt><dd>アプリは別の番号を読み取ります。最近のアプリの多くは、そもそもこの ID を読み取れません。</dd></div></dl>
         </article>
         <article class="opt" id="ids-4">
           <h3>広告 ID の偽装 <small lang="en" dir="ltr">Spoof Advertising ID</small> <code dir="ltr">gaid</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-3.webp" alt="広告 ID の偽装" width="386" height="153" loading="lazy">
           <dl><div><dt>用途</dt><dd>広告がこのアプリとほかのアプリを結びつけられないようにします。</dd></div><div><dt>仕組み</dt><dd>アプリには専用の広告 ID が渡されます。Android で広告のパーソナライズをオフにしている場合は、これまでどおりゼロが見えます。</dd></div></dl>
         </article>
         <article class="opt" id="ids-5">
           <h3>Widevine の偽装 <small lang="en" dir="ltr">Widevine Spoof</small> <code dir="ltr">drm</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-4.webp" alt="Widevine の偽装" width="386" height="336" loading="lazy">
           <dl><div><dt>用途</dt><dd>動画の保護レベル（L1、L2、L3）やその ID を確認するアプリ向けです。</dd></div><div><dt>仕組み</dt><dd>アプリは、選んだレベルと ID を読み取ります。動画サービスは本当のレベルをサーバー側で確認するため、HD 再生は解放されません。</dd></div></dl>
         </article>
         <article class="opt" id="ids-6">
           <h3>IMEI・IMSI・ICCID の偽装 <small lang="en" dir="ltr">IMEI, IMSI &amp; ICCID Spoof</small> <code dir="ltr">imei= · imsi= · iccid=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-5.webp" alt="IMEI・IMSI・ICCID の偽装" width="386" height="282" loading="lazy">
           <dl><div><dt>用途</dt><dd>スマホと SIM の番号を隠します。</dd></div><div><dt>仕組み</dt><dd>アプリには、入力または生成した番号が渡されます。Android 10 以降、通常のアプリはこれらを読み取れないため、意味があるのは特別な権限を持つアプリだけです。</dd></div></dl>
         </article>
         <article class="opt" id="ids-7">
           <h3>MAC アドレスの偽装 <small lang="en" dir="ltr">MAC Address Spoof</small> <code dir="ltr">wifimac= · btmac=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/ids-6.webp" alt="MAC アドレスの偽装" width="386" height="207" loading="lazy">
           <dl><div><dt>用途</dt><dd>Wi‑Fi と Bluetooth のアドレスを隠します。</dd></div><div><dt>仕組み</dt><dd>アプリには、入力または生成したアドレスが見えます。実際の接続は変わりません。</dd></div></dl>
         </article>
         </div>
@@ -177,26 +197,32 @@
         <div class="opts">
         <article class="opt" id="network-1">
           <h3>SIM / キャリア <small lang="en" dir="ltr">SIM / carrier</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/network-0.webp" alt="SIM / キャリア" width="388" height="62" loading="lazy">
           <dl><div><dt>用途</dt><dd>アプリに、実際とは別のキャリアと国を見せます。</dd></div><div><dt>仕組み</dt><dd>アプリは、リストから選んだキャリアを読み取ります。SIM が入っていなくても、仮想の SIM を見せられます。電波やデータ通信が使えるようになるわけではありません。</dd></div></dl>
         </article>
         <article class="opt" id="network-2">
           <h3>位置情報 <small lang="en" dir="ltr">Location</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/network-1.webp" alt="位置情報" width="388" height="62" loading="lazy">
           <dl><div><dt>用途</dt><dd>アプリに、別の場所にいるように見せます。</dd></div><div><dt>仕組み</dt><dd>国と都市、または地図上の地点を選びます。Google Play 開発者サービス経由で位置を調べるアプリにも対応します。サーバーからは IP アドレスが見えたままです。</dd></div></dl>
         </article>
         <article class="opt" id="network-3">
           <h3>地域 <small lang="en" dir="ltr">Region</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/network-2.webp" alt="地域" width="388" height="62" loading="lazy">
           <dl><div><dt>用途</dt><dd>アプリを別の言語やタイムゾーンで開きます。</dd></div><div><dt>仕組み</dt><dd>選んだ言語とタイムゾーンを読み取るのは、そのアプリだけです。Android 本体の設定は変わりません。</dd></div></dl>
         </article>
         <article class="opt" id="network-4">
           <h3>基地局の偽装 <small lang="en" dir="ltr">Cell Tower Spoof</small> <code dir="ltr">cell=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/network-3.webp" alt="基地局の偽装" width="386" height="247" loading="lazy">
           <dl><div><dt>用途</dt><dd>携帯電話の基地局から居場所を割り出すアプリ向けです。</dd></div><div><dt>仕組み</dt><dd>アプリは、入力した基地局の番号を読み取ります。すでにある基地局の情報を書き換えるだけなので、使用できる SIM が必要です。</dd></div></dl>
         </article>
         <article class="opt" id="network-5">
           <h3>このアプリのプロキシ <small lang="en" dir="ltr">Proxy for This App</small> <code dir="ltr">proxy=</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/network-4.webp" alt="このアプリのプロキシ" width="386" height="132" loading="lazy">
           <dl><div><dt>用途</dt><dd>ほかに影響を与えず、ひとつのアプリだけをプロキシ経由にします。</dd></div><div><dt>仕組み</dt><dd>「サーバー:ポート」の形式で入力します。Android 標準の接続を使うアプリでは有効ですが、多くのゲームは独自の通信を使うため無視します。</dd></div></dl>
         </article>
         <article class="opt" id="network-6">
           <h3>VPN を隠す <small lang="en" dir="ltr">Hide VPN</small> <code dir="ltr">hidevpn</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/network-5.webp" alt="VPN を隠す" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>VPN を使っていると動かないアプリ向けです。</dd></div><div><dt>仕組み</dt><dd>アプリから VPN は見えませんが、通信は引き続き VPN を通ります。</dd></div></dl>
         </article>
         </div>
@@ -209,22 +235,27 @@
         <div class="opts">
         <article class="opt" id="system-1">
           <h3>COW プロパティ偽装 <small lang="en" dir="ltr">COW Prop Spoof</small> <code dir="ltr">cow</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/system-0.webp" alt="COW プロパティ偽装" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>ネイティブコードで書かれ、本当のスマホを見抜いてしまうゲーム向けです。</dd></div><div><dt>仕組み</dt><dd>そのアプリ専用のコピーの中で、チップのプラットフォームを含むシステムプロパティも変更します。端末プロファイルと組み合わせるのに最適です。</dd></div></dl>
         </article>
         <article class="opt" id="system-2">
           <h3>開発者オプションを隠す <small lang="en" dir="ltr">Hide Developer Options</small> <code dir="ltr">hidedev</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/system-1.webp" alt="開発者オプションを隠す" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>USB デバッグについて警告するアプリ向けです。</dd></div><div><dt>仕組み</dt><dd>そのアプリからは、開発者オプションとデバッグがオフに見えます。実際の設定ではオンのままです。</dd></div></dl>
         </article>
         <article class="opt" id="system-3">
           <h3>仮の位置情報を隠す <small lang="en" dir="ltr">Mock Location Hide</small> <code dir="ltr">mock</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/system-2.webp" alt="仮の位置情報を隠す" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>偽の GPS アプリを使っていて、別のアプリに検出される場合に使います。</dd></div><div><dt>仕組み</dt><dd>位置情報が「仮の位置」の印なしで届きます。</dd></div></dl>
         </article>
         <article class="opt" id="system-4">
           <h3>インストール元を Play ストアに偽装 <small lang="en" dir="ltr">Fake Play Install Source</small> <code dir="ltr">playsrc</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/system-3.webp" alt="インストール元を Play ストアに偽装" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>Play ストアからのインストールを求めるアプリ向けです。</dd></div><div><dt>仕組み</dt><dd>アプリは、インストール元を Play ストアとして読み取ります。サーバー側で行われる確認は回避できません。</dd></div></dl>
         </article>
         <article class="opt" id="system-5">
           <h3>スクリーンショットを許可 <small lang="en" dir="ltr">Allow Screenshots</small> <code dir="ltr">allowss</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/system-4.webp" alt="スクリーンショットを許可" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>スクリーンショットや録画を禁止しているアプリで、それらを使えるようにします。</dd></div><div><dt>仕組み</dt><dd>撮影を禁止するアプリからの要求を無視します。保護された動画は、それでも真っ黒に映ることがあります。</dd></div></dl>
         </article>
         </div>
@@ -237,18 +268,22 @@
         <div class="opts">
         <article class="opt" id="comfort-1">
           <h3>サイレントモード <small lang="en" dir="ltr">Do Not Disturb</small> <code dir="ltr">dnd</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/comfort-0.webp" alt="サイレントモード" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>対戦の途中で着信や通知に邪魔されません。</dd></div><div><dt>仕組み</dt><dd>ゲームを開くとサイレントモードをオンにし、離れると元の設定に戻します。</dd></div></dl>
         </article>
         <article class="opt" id="comfort-2">
           <h3>明るさの自動調節をオフ <small lang="en" dir="ltr">Disable Auto-Brightness</small> <code dir="ltr">dab</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/comfort-1.webp" alt="明るさの自動調節をオフ" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>画面が勝手に暗くなったり明るくなったりしないようにします。</dd></div><div><dt>仕組み</dt><dd>今の明るさを保ち、あとで自動調節に戻します。</dd></div></dl>
         </article>
         <article class="opt" id="comfort-3">
           <h3>画面をオンのままにする <small lang="en" dir="ltr">Keep Screen On</small> <code dir="ltr">kso</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/comfort-2.webp" alt="画面をオンのままにする" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>操作しなくても画面が消えないようにします。</dd></div><div><dt>仕組み</dt><dd>ゲームを開いている間、画面の自動消灯を止めます。</dd></div></dl>
         </article>
         <article class="opt" id="comfort-4">
           <h3>ログを停止 <small lang="en" dir="ltr">Disable Logging</small> <code dir="ltr">nolog</code></h3>
+          <img class="opt__shot" src="../../assets/options/en/comfort-3.webp" alt="ログを停止" width="386" height="51" loading="lazy">
           <dl><div><dt>用途</dt><dd>プレイ中に CPU の負荷を少し減らします。</dd></div><div><dt>仕組み</dt><dd>システムログを一時停止し、ゲームを離れると再開します。偽装レポートを使いたいときは、このオプションをオフにしてください。</dd></div></dl>
         </article>
         </div>
@@ -262,38 +297,47 @@
         <div class="opts">
         <article class="opt" id="actions-1">
           <h3>プロファイルを編集 <small lang="en" dir="ltr">Edit profile</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-0.webp" alt="プロファイルを編集" width="388" height="60" loading="lazy">
           <dl><div><dt>用途</dt><dd>アプリに割り当てた端末やオプションを変更します。</dd></div><div><dt>仕組み</dt><dd>編集画面を開きます。変更は、次にアプリを起動したときに反映されます。</dd></div></dl>
         </article>
         <article class="opt" id="actions-2">
           <h3>設定を別のアプリにコピー <small lang="en" dir="ltr">Copy settings to another app</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-1.webp" alt="設定を別のアプリにコピー" width="388" height="74" loading="lazy">
           <dl><div><dt>用途</dt><dd>同じ手順を繰り返さずに、複数のゲームを同じ設定にできます。</dd></div><div><dt>仕組み</dt><dd>コピー先のアプリを選ぶと、同じ端末とオプションが設定されます。IMEI、MAC アドレス、直接指定した ID はコピーされません。</dd></div></dl>
         </article>
         <article class="opt" id="actions-3">
           <h3>偽装レポート <small lang="en" dir="ltr">Spoof report</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-2.webp" alt="偽装レポート" width="388" height="60" loading="lazy">
           <dl><div><dt>用途</dt><dd>すべてが本当に機能しているか、機能していない場合はその理由を確認できます。</dd></div><div><dt>仕組み</dt><dd>下のセクションをご覧ください。</dd></div></dl>
         </article>
         <article class="opt" id="actions-4">
           <h3>プロファイルで再起動 <small lang="en" dir="ltr">Relaunch with profile</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-3.webp" alt="プロファイルで再起動" width="388" height="60" loading="lazy">
           <dl><div><dt>用途</dt><dd>変更したばかりの内容を反映します。</dd></div><div><dt>仕組み</dt><dd>アプリを完全に終了してから、もう一度開きます。</dd></div></dl>
         </article>
         <article class="opt" id="actions-5">
           <h3>強制停止 <small lang="en" dir="ltr">Force stop</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-4.webp" alt="強制停止" width="388" height="60" loading="lazy">
           <dl><div><dt>用途</dt><dd>アプリを完全に終了します。</dd></div><div><dt>仕組み</dt><dd>Android 標準のボタンと同じです。</dd></div></dl>
         </article>
         <article class="opt" id="actions-6">
           <h3>アプリ情報 <small lang="en" dir="ltr">App info</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-5.webp" alt="アプリ情報" width="388" height="60" loading="lazy">
           <dl><div><dt>用途</dt><dd>Android のアプリ設定に移動します。</dd></div><div><dt>仕組み</dt><dd>権限、ストレージ、バッテリーなどを確認できるシステム画面を開きます。</dd></div></dl>
         </article>
         <article class="opt" id="actions-7">
           <h3>データを消去 <small lang="en" dir="ltr">Clear data</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-6.webp" alt="データを消去" width="388" height="60" loading="lazy">
           <dl><div><dt>用途</dt><dd>アプリを最初の状態に戻します。たとえば、本当の GPU がアプリに記録されてしまったときに使います。</dd></div><div><dt>仕組み</dt><dd>ログイン情報、端末内のセーブデータ、キャッシュを削除します。実行前に確認が表示されます。元に戻すことはできません。</dd></div></dl>
         </article>
         <article class="opt" id="actions-8">
           <h3>アンインストール <small lang="en" dir="ltr">Uninstall</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-7.webp" alt="アンインストール" width="388" height="60" loading="lazy">
           <dl><div><dt>用途</dt><dd>スマホからアプリを削除します。</dd></div><div><dt>仕組み</dt><dd>実行前に確認が表示されます。COPG のプロファイルはリストに残ります。</dd></div></dl>
         </article>
         <article class="opt" id="actions-9">
           <h3>リストから削除 <small lang="en" dir="ltr">Remove from list</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/actions-8.webp" alt="リストから削除" width="388" height="60" loading="lazy">
           <dl><div><dt>用途</dt><dd>そのアプリを通常の状態に戻します。</dd></div><div><dt>仕組み</dt><dd>次回の起動から、COPG Next はそのアプリに何もしなくなります。アプリはインストールされたままです。</dd></div></dl>
         </article>
         </div>
@@ -307,18 +351,22 @@
         <div class="opts">
         <article class="opt" id="report-1">
           <h3>このアプリ内の COPG <small lang="en" dir="ltr">COPG in this app</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/report-0.webp" alt="このアプリ内の COPG" width="380" height="76" loading="lazy">
           <dl><div><dt>用途</dt><dd>モジュールがアプリに入れたかを確認します。</dd></div><div><dt>仕組み</dt><dd>ここで失敗する場合、たいていは Zygisk がオフになっているか、別のモジュールが原因です。</dd></div></dl>
         </article>
         <article class="opt" id="report-2">
           <h3>端末とチップ、CPU、GPU <small lang="en" dir="ltr">Device and chip, CPU, GPU</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/report-1.webp" alt="端末とチップ、CPU、GPU" width="380" height="453" loading="lazy">
           <dl><div><dt>用途</dt><dd>選んだ値をアプリが読み取っているかを確認します。</dd></div><div><dt>仕組み</dt><dd>項目ごとに「適用済み」「一部」「未適用」と表示し、アプリに見えている値と本当の値を並べて示します。</dd></div></dl>
         </article>
         <article class="opt" id="report-3">
           <h3>システムファイル <small lang="en" dir="ltr">System files</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/report-2.webp" alt="システムファイル" width="380" height="76" loading="lazy">
           <dl><div><dt>用途</dt><dd>/sys と /proc/meminfo を確認します。</dd></div><div><dt>仕組み</dt><dd>プロファイルと一致しているファイルの数を表示します。</dd></div></dl>
         </article>
         <article class="opt" id="report-4">
           <h3>保存されたレポート <small lang="en" dir="ltr">Saved reports</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/report-3.webp" alt="保存されたレポート" width="380" height="110" loading="lazy">
           <dl><div><dt>用途</dt><dd>変更の前後を比較できます。</dd></div><div><dt>仕組み</dt><dd>アプリごとに直近 5 件が保存され、何が変わったかを表示します。</dd></div></dl>
         </article>
         </div>
@@ -332,18 +380,22 @@
         <div class="opts">
         <article class="opt" id="devices-1">
           <h3>追加 <small lang="en" dir="ltr">Add</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/devices-0.webp" alt="追加" width="95" height="64" loading="lazy">
           <dl><div><dt>用途</dt><dd>リストにないスマホを作成します。</dd></div><div><dt>仕組み</dt><dd>機種、メーカー、フィンガープリントを入力します。空欄の項目は本当の値のままです。</dd></div></dl>
         </article>
         <article class="opt" id="devices-2">
           <h3>編集 ✎ <small lang="en" dir="ltr">Edit ✎</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/devices-1.webp" alt="編集 ✎" width="372" height="92" loading="lazy">
           <dl><div><dt>用途</dt><dd>スマホのデータを調整します。</dd></div><div><dt>仕組み</dt><dd>変更は、そのスマホを使っているすべてのアプリに反映されます。</dd></div></dl>
         </article>
         <article class="opt" id="devices-3">
           <h3>共有とインポート <small lang="en" dir="ltr">Share and Import</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/devices-2.webp" alt="共有とインポート" width="372" height="92" loading="lazy">
           <dl><div><dt>用途</dt><dd>スマホのデータを友だちや自分の別のスマホに渡します。</dd></div><div><dt>仕組み</dt><dd>シリアル番号と Android ID を含まないファイルを保存し、「インポート」で読み込みます。</dd></div></dl>
         </article>
         <article class="opt" id="devices-4">
           <h3>新しいコンテンツ <small lang="en" dir="ltr">New content</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-4.webp" alt="新しいコンテンツ" width="370" height="119" loading="lazy">
           <dl><div><dt>用途</dt><dd>モジュールを更新しなくても、新しいスマホ、ゲーム、CPU、GPU を入手できます。</dd></div><div><dt>仕組み</dt><dd>WebUI が新しい項目をひとつずつ名前で表示し、追加するかどうかはあなたが決めます。スマホのデータが修正された場合は、その変更を提案します。</dd></div></dl>
         </article>
         </div>
@@ -357,34 +409,42 @@
         <div class="opts">
         <article class="opt" id="settings-1">
           <h3>テーマとアクセントカラー <small lang="en" dir="ltr">Theme and Accent</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-0.webp" alt="テーマとアクセントカラー" width="370" height="109" loading="lazy">
           <dl><div><dt>用途</dt><dd>WebUI を好みの見た目にします。</dd></div><div><dt>仕組み</dt><dd>ライト、ダーク、AMOLED、自動から選べます。色は 13 色に加えて、好きな色も指定できます。</dd></div></dl>
         </article>
         <article class="opt" id="settings-2">
           <h3>オープニングアニメーション <small lang="en" dir="ltr">Opening animation</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-1.webp" alt="オープニングアニメーション" width="370" height="54" loading="lazy">
           <dl><div><dt>用途</dt><dd>3D ロゴのオン・オフを切り替えます。</dd></div><div><dt>仕組み</dt><dd>オフにすると、WebUI がすぐに開きます。タップでもスキップできます。</dd></div></dl>
         </article>
         <article class="opt" id="settings-3">
           <h3>言語と全画面表示 <small lang="en" dir="ltr">Language and Fullscreen</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-2.webp" alt="言語と全画面表示" width="370" height="109" loading="lazy">
           <dl><div><dt>用途</dt><dd>言語を変更したり、システムバーを隠したりします。</dd></div><div><dt>仕組み</dt><dd>8 言語に対応しています。すぐに反映されます。</dd></div></dl>
         </article>
         <article class="opt" id="settings-4">
           <h3>デバッグログ <small lang="en" dir="ltr">Debug Logs</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-3.webp" alt="デバッグログ" width="370" height="54" loading="lazy">
           <dl><div><dt>用途</dt><dd>問題が起きたときに、コンソールでより詳しい情報を確認できます。</dd></div><div><dt>仕組み</dt><dd>普段はオフのままにしてください。</dd></div></dl>
         </article>
         <article class="opt" id="settings-5">
           <h3>新しいコンテンツを確認 <small lang="en" dir="ltr">Check for new content</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-4.webp" alt="新しいコンテンツを確認" width="370" height="119" loading="lazy">
           <dl><div><dt>用途</dt><dd>新しいスマホやゲームが追加されたときに知らせます。</dd></div><div><dt>仕組み</dt><dd>WebUI を開いたときに、ときどき確認します。「今すぐ確認」を押すと、その場で確認します。</dd></div></dl>
         </article>
         <article class="opt" id="settings-6">
           <h3>連携 <small lang="en" dir="ltr">Integrations</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-5.webp" alt="連携" width="370" height="54" loading="lazy">
           <dl><div><dt>用途</dt><dd>root、Zygisk、エンジンに問題がないかを確認します。</dd></div><div><dt>仕組み</dt><dd>それぞれの状態とバージョンを表示します。</dd></div></dl>
         </article>
         <article class="opt" id="settings-7">
           <h3>バックアップと同期 <small lang="en" dir="ltr">Backup &amp; Sync</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-6.webp" alt="バックアップと同期" width="412" height="493" loading="lazy">
           <dl><div><dt>用途</dt><dd>プロファイルを失わないようにします。</dd></div><div><dt>仕組み</dt><dd>設定をエクスポート・インポートできます。直近 10 件のバージョンも自動で保存されます。</dd></div></dl>
         </article>
         <article class="opt" id="settings-8">
           <h3>不具合レポートをエクスポート <small lang="en" dir="ltr">Export bug report</small></h3>
+          <img class="opt__shot" src="../../assets/options/en/settings-7.webp" alt="不具合レポートをエクスポート" width="370" height="54" loading="lazy">
           <dl><div><dt>用途</dt><dd>必要な情報をそろえて助けを求められます。</dd></div><div><dt>仕組み</dt><dd>ログと設定を含むファイルを作成します。あなたのアプリ一覧が含まれているので、共有する前に中身を確認してください。</dd></div></dl>
         </article>
         </div>
