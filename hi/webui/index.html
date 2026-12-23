@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="hi" dir="ltr" data-page-lang="hi" data-guide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WebUI गाइड: हर विकल्प की जानकारी — COPG Next</title>
+<meta name="description" content="हर विकल्प किस काम का है और कैसे काम करता है, उसी क्रम में जिसमें वे मॉड्यूल में दिखते हैं। जब तक अलग से न लिखा हो, सब कुछ सिर्फ़ आपके चुने हुए ऐप पर लागू होता है।">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:title" content="WebUI गाइड: हर विकल्प की जानकारी — COPG Next">
+<meta property="og:description" content="हर विकल्प किस काम का है और कैसे काम करता है, उसी क्रम में जिसमें वे मॉड्यूल में दिखते हैं। जब तक अलग से न लिखा हो, सब कुछ सिर्फ़ आपके चुने हुए ऐप पर लागू होता है।">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="COPG Next">
+<meta property="og:url" content="https://kevxngg.github.io/copg-next-site/hi/webui/">
+<meta property="og:image" content="https://kevxngg.github.io/copg-next-site/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kevxngg.github.io/copg-next-site/hi/webui/">
+<link rel="alternate" hreflang="en" href="https://kevxngg.github.io/copg-next-site/webui/">
+<link rel="alternate" hreflang="es" href="https://kevxngg.github.io/copg-next-site/es/webui/">
+<link rel="alternate" hreflang="pt" href="https://kevxngg.github.io/copg-next-site/pt/webui/">
+<link rel="alternate" hreflang="fr" href="https://kevxngg.github.io/copg-next-site/fr/webui/">
+<link rel="alternate" hreflang="de" href="https://kevxngg.github.io/copg-next-site/de/webui/">
+<link rel="alternate" hreflang="ru" href="https://kevxngg.github.io/copg-next-site/ru/webui/">
+<link rel="alternate" hreflang="ar" href="https://kevxngg.github.io/copg-next-site/ar/webui/">
+<link rel="alternate" hreflang="hi" href="https://kevxngg.github.io/copg-next-site/hi/webui/">
+<link rel="alternate" hreflang="id" href="https://kevxngg.github.io/copg-next-site/id/webui/">
+<link rel="alternate" hreflang="zh" href="https://kevxngg.github.io/copg-next-site/zh/webui/">
+<link rel="alternate" hreflang="ja" href="https://kevxngg.github.io/copg-next-site/ja/webui/">
+<link rel="alternate" hreflang="ko" href="https://kevxngg.github.io/copg-next-site/ko/webui/">
+<link rel="alternate" hreflang="x-default" href="https://kevxngg.github.io/copg-next-site/webui/">
+<link rel="icon" href="../../assets/logo.svg?v=3" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=5">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <video class="bg__video" src="../../assets/bg.mp4" autoplay muted loop playsinline preload="auto"></video>
+  <div class="bg__shade"></div>
+</div>
+
+<header class="nav">
+  <a class="nav__brand" href="../#top"><img src="../../assets/logo.svg?v=3" alt="" width="28" height="28">COPG Next</a>
+  <nav class="nav__links">
+    <a href="../#how" data-i18n="nav_how">यह कैसे काम करता है</a>
+    <a href="../#features" data-i18n="nav_features">फ़ीचर</a>
+    <a href="./" data-i18n="nav_tour">WebUI गाइड</a>
+    <a href="../#install" data-i18n="nav_install">इंस्टॉल</a>
+    <a href="../#faq" data-i18n="nav_faq">सवाल</a>
+  </nav>
+  <div class="lang">
+    <button class="lang__btn" id="lang" type="button" aria-haspopup="listbox" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span class="lang__cur"></span>
+      <svg class="lang__chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <ul class="lang__menu" hidden role="listbox" tabindex="-1" data-i18n-label="lang_label" aria-label="Language"></ul>
+  </div>
+  <a class="btn btn--small" href="https://github.com/kevxngg/COPG-Next/releases/latest" data-i18n="nav_download">डाउनलोड</a>
+</header>
+
+<main id="top">
+  <div class="guide__top">
+    <a class="guide__back" href="../">← होम पेज पर वापस जाएँ</a>
+    <h1>WebUI गाइड: हर विकल्प की जानकारी</h1>
+    <p class="lead">हर विकल्प किस काम का है और कैसे काम करता है, उसी क्रम में जिसमें वे मॉड्यूल में दिखते हैं। जब तक अलग से न लिखा हो, सब कुछ सिर्फ़ आपके चुने हुए ऐप पर लागू होता है।</p>
+    <nav aria-label="सेक्शन"><ul class="toc"><li><a href="#start">यहाँ से शुरू करें</a></li><li><a href="#hardware">हार्डवेयर</a></li><li><a href="#ids">पहचान</a></li><li><a href="#network">SIM, जगह और नेटवर्क</a></li><li><a href="#system">सिस्टम और ऐप</a></li><li><a href="#comfort">खेलते समय</a></li><li><a href="#actions">हर ऐप का ⋮ मेन्यू</a></li><li><a href="#report">स्पूफ़ रिपोर्ट</a></li><li><a href="#devices">डिवाइस</a></li><li><a href="#settings">सेटिंग</a></li></ul></nav>
+  </div>
+
+    <section class="gsec" id="start">
+      <div class="gsec__head"><h2>यहाँ से शुरू करें</h2><p class="lead">लाइब्रेरी → पैकेज → जोड़ें। आप जो भी सेट करते हैं, वह सिर्फ़ उसी ऐप पर लागू होता है।</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/packages.webp"><img src="../../assets/shots/packages.webp" alt="COPG Next WebUI: यहाँ से शुरू करें" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="start-1">
+          <h3>डिवाइस प्रोफ़ाइल <small lang="en" dir="ltr">Device profile</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>चुनें कि ऐप खुद को किस फ़ोन पर चलता हुआ माने। इसी से गेम वे विकल्प देता है जो उसने उस मॉडल के लिए रखे हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप आपके चुने फ़ोन का ब्रांड, मॉडल, कोड नेम, सिस्टम फ़िंगरप्रिंट और चिप पढ़ता है। अगर COPG Next में उस फ़ोन का CPU और GPU मौजूद है, तो वे अपने आप चालू हो जाते हैं।</dd></div></dl>
+        </article>
+        <article class="opt" id="start-2">
+          <h3>टाइप: डिवाइस <small lang="en" dir="ltr">Type: Device</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>सामान्य मोड, जिसमें हर विकल्प मिलता है।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप को एक डिवाइस प्रोफ़ाइल मिलती है, साथ में वह सब जो आप नीचे चालू करते हैं।</dd></div></dl>
+        </article>
+        <article class="opt" id="start-3">
+          <h3>टाइप: CPU स्पूफ़ <small lang="en" dir="ltr">Type: CPU Spoof</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>सिर्फ़ प्रोसेसर बदलें और फ़ोन का मॉडल वैसा ही रहने दें।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप एक अलग /proc/cpuinfo पढ़ता है; बाकी सब असली रहता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="start-4">
+          <h3>टाइप: CPU स्पूफ़ ब्लॉक <small lang="en" dir="ltr">Type: Block CPU Spoof</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>बैंक और संवेदनशील ऐप के लिए, जिन्हें आपका असली प्रोसेसर दिखना ज़रूरी है।</dd></div><div><dt>कैसे काम करता है</dt><dd>COPG Next पक्का करता है कि उस ऐप तक कोई नकली CPU न पहुँचे।</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="hardware">
+      <div class="gsec__head"><h2>हार्डवेयर</h2><p class="lead">ऐप आपके फ़ोन की ताकत के बारे में क्या मानता है। आपकी असली स्पीड नहीं बदलती।</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/hardware.webp"><img src="../../assets/shots/hardware.webp" alt="COPG Next WebUI: हार्डवेयर" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="hardware-1">
+          <h3>CPU स्पूफ़िंग के साथ <small lang="en" dir="ltr">With CPU Spoofing</small> <code dir="ltr">cpu=</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उन गेम के लिए जो प्रोसेसर देखकर ग्राफ़िक्स या FPS तय करते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप /proc/cpuinfo खोलता है और उसे आपकी चुनी चिप के कोर मिलते हैं, जो एक असली फ़ोन से कॉपी किए गए हैं। यह सिर्फ़ उसी ऐप को दिखता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-2">
+          <h3>GPU स्पूफ़ <small lang="en" dir="ltr">GPU Spoof</small> <code dir="ltr">gpu=</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उन गेम के लिए जो GPU की सूची देखकर सेटिंग चालू करते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>जब गेम OpenGL या Vulkan में ग्राफ़िक्स कार्ड पूछता है, तो उसे आपका चुना नाम, निर्माता और ड्राइवर वर्ज़न मिलता है। अगर ग्राफ़िक्स में गड़बड़ी दिखे तो इसे बंद कर दें: हो सकता है गेम ऐसे फ़ीचर इस्तेमाल कर रहा हो जो आपके असली GPU में नहीं हैं।</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-3">
+          <h3>सिस्टम फ़ाइलों में चिप (/sys) <small lang="en" dir="ltr">Chip in system files (/sys)</small> <code dir="ltr">sysfs</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उन गेम के लिए जो Android से पूछे बिना चिप की जानकारी सीधे फ़ोन की फ़ाइलों से पढ़ते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>ये फ़ाइलें (GPU मॉडल, चिप नंबर, कोर का प्रकार और अधिकतम स्पीड) आपके चुने CPU और GPU से मेल खाती हैं। पहले उन्हें चालू करें। यह डिफ़ॉल्ट रूप से बंद रहता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-4">
+          <h3>डिस्प्ले स्पूफ़ <small lang="en" dir="ltr">Display Spoof</small> <code dir="ltr">refresh= · dpi=</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उन गेम के लिए जो FPS को उतना ही रखते हैं जितना उनके हिसाब से आपकी स्क्रीन संभाल सकती है।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप आपका लिखा रिफ़्रेश रेट (Hz) और डेंसिटी (DPI) पढ़ता है। आपकी स्क्रीन का असली रेट वही रहता है। असली वैल्यू रखने के लिए फ़ील्ड खाली छोड़ दें।</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-5">
+          <h3>HDR डिस्प्ले स्पूफ़ <small lang="en" dir="ltr">HDR Display Spoof</small> <code dir="ltr">hdr</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>ताकि गेम अपना HDR विकल्प दिखाए।</dd></div><div><dt>कैसे काम करता है</dt><dd>स्क्रीन ऐप को बताती है कि वह HDR10, HLG और वाइड कलर सपोर्ट करती है। बिना HDR वाली स्क्रीन पर अतिरिक्त रेंज नहीं दिखेगी।</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-6">
+          <h3>RAM साइज़ स्पूफ़ <small lang="en" dir="ltr">RAM Size Spoof</small> <code dir="ltr">ram=</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उन गेम के लिए जो मेमोरी की मात्रा देखकर क्वालिटी का लेवल चुनते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप Android में और /proc/meminfo में आपकी चुनी कुल मेमोरी पढ़ता है, 4 से 32 GB तक। इससे मेमोरी बढ़ती नहीं: असली से बहुत ज़्यादा चुनने पर भारी गेम बंद हो सकता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-7">
+          <h3>थर्मल थ्रॉटलिंग छिपाएँ <small lang="en" dir="ltr">Hide Thermal Throttling</small> <code dir="ltr">nothermal</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>ताकि गर्मी महसूस होने पर गेम FPS या ग्राफ़िक्स कम न करे।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप को फ़ोन हमेशा ठंडा दिखता है। सिस्टम की अपनी सुरक्षा बनी रहती है, लेकिन फ़ोन ज़्यादा गर्म हो सकता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-8">
+          <h3>गेम मोड: परफ़ॉर्मेंस <small lang="en" dir="ltr">Game Mode: Performance</small> <code dir="ltr">gamemode</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उन गेम के लिए जो Android के परफ़ॉर्मेंस मोड में ज़्यादा विकल्प देते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>Android का गेम मोड उस ऐप को &quot;परफ़ॉर्मेंस&quot; जवाब देता है। इससे CPU या GPU की स्पीड नहीं बढ़ती।</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-9">
+          <h3>CPU ब्लॉक <small lang="en" dir="ltr">Block CPU</small> <code dir="ltr">blocked</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>इस ऐप के लिए असली प्रोसेसर ही रखें, जैसे किसी बैंक ऐप के लिए।</dd></div><div><dt>कैसे काम करता है</dt><dd>यह CPU स्पूफ़िंग का उल्टा है, इसलिए दोनों में से एक ही चालू रह सकता है।</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="ids">
+      <div class="gsec__head"><h2>पहचान</h2><p class="lead">वे नंबर जिनसे ऐप आपका फ़ोन पहचानते हैं।</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/editor.webp"><img src="../../assets/shots/editor.webp" alt="COPG Next WebUI: पहचान" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="ids-1">
+          <h3>Android ID स्पूफ़ <small lang="en" dir="ltr">Spoof Android ID</small> <code dir="ltr">aid</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>ताकि कोई ऐप Android ID से इस फ़ोन को न पहचाने।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप को दूसरी ID मिलती है, जो उसके लिए हमेशा एक जैसी रहती है और हर ऐप के लिए अलग होती है। आप अपनी पसंद की सटीक ID भी लिख सकते हैं।</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-2">
+          <h3>Boot ID स्पूफ़ <small lang="en" dir="ltr">Spoof Boot ID</small> <code dir="ltr">bootid</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>Android हर रीस्टार्ट पर एक नंबर बनाता है, और कुछ ऐप इससे आपको ट्रैक करते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>चुनें: स्थिर (हर ऐप के लिए एक), हर बार नया (जैसे फ़ोन अभी रीस्टार्ट हुआ हो) या तय (आपका अपना)।</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-3">
+          <h3>GSF ID स्पूफ़ <small lang="en" dir="ltr">GSF ID Spoof</small> <code dir="ltr">gsf</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>वह ID छिपाएँ जो Google सेवाएँ आपके फ़ोन को देती हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप कोई दूसरा नंबर पढ़ता है। कई नए ऐप इसे पढ़ ही नहीं सकते।</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-4">
+          <h3>विज्ञापन ID स्पूफ़ <small lang="en" dir="ltr">Spoof Advertising ID</small> <code dir="ltr">gaid</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>ताकि विज्ञापन इस ऐप को बाकी ऐप से न जोड़ सकें।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप को उसकी अपनी विज्ञापन ID मिलती है। अगर आपने Android में विज्ञापनों का पर्सनलाइज़ेशन बंद किया है, तो उसे अब भी सिर्फ़ शून्य दिखते हैं।</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-5">
+          <h3>Widevine स्पूफ़ <small lang="en" dir="ltr">Widevine Spoof</small> <code dir="ltr">drm</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उन ऐप के लिए जो वीडियो सुरक्षा का लेवल (L1, L2 या L3) या उसकी ID जाँचते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप आपका चुना लेवल और ID पढ़ता है। वीडियो सेवाएँ असली लेवल अपने सर्वर पर जाँचती हैं, इसलिए इससे HD नहीं खुलता।</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-6">
+          <h3>IMEI, IMSI और ICCID स्पूफ़ <small lang="en" dir="ltr">IMEI, IMSI &amp; ICCID Spoof</small> <code dir="ltr">imei= · imsi= · iccid=</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>अपने फ़ोन और SIM के नंबर छिपाएँ।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप को वे नंबर मिलते हैं जो आप लिखते या जनरेट करते हैं। Android 10 से सामान्य ऐप इन्हें नहीं पढ़ सकते, इसलिए यह सिर्फ़ खास अनुमति वाले ऐप के लिए मायने रखता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-7">
+          <h3>MAC पता स्पूफ़ <small lang="en" dir="ltr">MAC Address Spoof</small> <code dir="ltr">wifimac= · btmac=</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>अपने Wi‑Fi और Bluetooth का पता छिपाएँ।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप को वे पते दिखते हैं जो आप लिखते या जनरेट करते हैं। आपका असली कनेक्शन नहीं बदलता।</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="network">
+      <div class="gsec__head"><h2>SIM, जगह और नेटवर्क</h2><p class="lead">ऐप के हिसाब से आप कहाँ हैं और कैसे कनेक्ट होते हैं।</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="network-1">
+          <h3>SIM / ऑपरेटर <small lang="en" dir="ltr">SIM / carrier</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>ताकि ऐप को आपके असली ऑपरेटर और देश की जगह दूसरे दिखें।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप वह ऑपरेटर पढ़ता है जो आप सूची से चुनते हैं। अगर फ़ोन में SIM नहीं है, तो उसे एक वर्चुअल SIM दिख सकती है। इससे आपको सिग्नल या डेटा नहीं मिलता।</dd></div></dl>
+        </article>
+        <article class="opt" id="network-2">
+          <h3>लोकेशन <small lang="en" dir="ltr">Location</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>ताकि ऐप को आप किसी दूसरी जगह दिखें।</dd></div><div><dt>कैसे काम करता है</dt><dd>देश और शहर चुनें, या मैप पर कोई जगह। यह उन ऐप पर भी काम करता है जो Google Play सेवाओं से आपकी लोकेशन पता करते हैं। सर्वर को आपका IP पता फिर भी दिख सकता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="network-3">
+          <h3>क्षेत्र <small lang="en" dir="ltr">Region</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>किसी ऐप को दूसरी भाषा या दूसरे टाइम ज़ोन में खोलें।</dd></div><div><dt>कैसे काम करता है</dt><dd>सिर्फ़ वही ऐप आपकी चुनी भाषा और टाइम ज़ोन पढ़ता है। Android आपकी अपनी सेटिंग पर ही रहता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="network-4">
+          <h3>सेल टावर स्पूफ़ <small lang="en" dir="ltr">Cell Tower Spoof</small> <code dir="ltr">cell=</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उन ऐप के लिए जो मोबाइल टावर से आपकी जगह का अंदाज़ा लगाते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप टावर के वे नंबर पढ़ता है जो आप लिखते हैं। इसके लिए चालू SIM ज़रूरी है, क्योंकि यह सिर्फ़ पहले से मौजूद टावर की जानकारी बदलता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="network-5">
+          <h3>इस ऐप के लिए प्रॉक्सी <small lang="en" dir="ltr">Proxy for This App</small> <code dir="ltr">proxy=</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>बाकी ऐप को छुए बिना किसी एक ऐप को प्रॉक्सी से चलाएँ।</dd></div><div><dt>कैसे काम करता है</dt><dd>आप सर्वर:पोर्ट लिखते हैं। Android का सामान्य कनेक्शन इस्तेमाल करने वाले ऐप इसे मानते हैं; कई गेम अपना अलग नेटवर्क तरीका इस्तेमाल करते हैं और इसे अनदेखा कर देते हैं।</dd></div></dl>
+        </article>
+        <article class="opt" id="network-6">
+          <h3>VPN छिपाएँ <small lang="en" dir="ltr">Hide VPN</small> <code dir="ltr">hidevpn</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उन ऐप के लिए जो VPN के साथ चलने से मना करते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप को VPN नहीं दिखता, लेकिन उसका ट्रैफ़िक फिर भी VPN से ही जाता है।</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="system">
+      <div class="gsec__head"><h2>सिस्टम और ऐप</h2><p class="lead">वे बारीक बातें जिन्हें कुछ ऐप जाँचते हैं।</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="system-1">
+          <h3>COW प्रॉपर्टी स्पूफ़ <small lang="en" dir="ltr">COW Prop Spoof</small> <code dir="ltr">cow</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>नेटिव कोड में बने उन गेम के लिए जो फिर भी आपका असली फ़ोन पहचान लेते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>यह सिस्टम प्रॉपर्टी भी बदलता है, चिप प्लेटफ़ॉर्म समेत, सिर्फ़ उस ऐप की निजी कॉपी में। डिवाइस प्रोफ़ाइल के साथ यह सबसे अच्छा काम करता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="system-2">
+          <h3>डेवलपर विकल्प छिपाएँ <small lang="en" dir="ltr">Hide Developer Options</small> <code dir="ltr">hidedev</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उन ऐप के लिए जो USB डीबगिंग पर शिकायत करते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>उस ऐप को डेवलपर विकल्प और डीबगिंग बंद दिखते हैं। आपकी सेटिंग में वे चालू ही रहते हैं।</dd></div></dl>
+        </article>
+        <article class="opt" id="system-3">
+          <h3>नकली लोकेशन छिपाएँ <small lang="en" dir="ltr">Mock Location Hide</small> <code dir="ltr">mock</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>अगर आप नकली GPS वाला ऐप इस्तेमाल करते हैं और कोई दूसरा ऐप उसे पकड़ लेता है।</dd></div><div><dt>कैसे काम करता है</dt><dd>लोकेशन &quot;नकली&quot; वाले निशान के बिना पहुँचती है।</dd></div></dl>
+        </article>
+        <article class="opt" id="system-4">
+          <h3>Play से इंस्टॉल दिखाएँ <small lang="en" dir="ltr">Fake Play Install Source</small> <code dir="ltr">playsrc</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उन ऐप के लिए जो Play Store से ही इंस्टॉल होने की माँग करते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप को अपना इंस्टॉल स्रोत Play Store दिखता है। सर्वर पर होने वाली जाँच इससे पार नहीं होती।</dd></div></dl>
+        </article>
+        <article class="opt" id="system-5">
+          <h3>स्क्रीनशॉट की अनुमति दें <small lang="en" dir="ltr">Allow Screenshots</small> <code dir="ltr">allowss</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उन ऐप में स्क्रीनशॉट लेने या रिकॉर्ड करने के लिए जो इसे रोकते हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>स्क्रीनशॉट रोकने की ऐप की माँग अनदेखी कर दी जाती है। सुरक्षित वीडियो फिर भी काला आ सकता है।</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="comfort">
+      <div class="gsec__head"><h2>खेलते समय</h2><p class="lead">ये विकल्प पूरे फ़ोन पर असर डालते हैं, लेकिन सिर्फ़ तब तक जब तक गेम खुला है। बाहर निकलते ही आपकी सेटिंग वापस आ जाती हैं।</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="comfort-1">
+          <h3>डू नॉट डिस्टर्ब <small lang="en" dir="ltr">Do Not Disturb</small> <code dir="ltr">dnd</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>मैच के बीच में न कॉल, न नोटिफ़िकेशन।</dd></div><div><dt>कैसे काम करता है</dt><dd>गेम खुलने पर यह डू नॉट डिस्टर्ब चालू करता है और बाहर निकलने पर आपकी पुरानी सेटिंग लौटा देता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-2">
+          <h3>ऑटो-ब्राइटनेस बंद करें <small lang="en" dir="ltr">Disable Auto-Brightness</small> <code dir="ltr">dab</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>ताकि स्क्रीन अपने आप कम या ज़्यादा चमकीली न हो।</dd></div><div><dt>कैसे काम करता है</dt><dd>यह आपकी मौजूदा ब्राइटनेस बनाए रखता है और बाद में ऑटोमैटिक मोड वापस चालू कर देता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-3">
+          <h3>स्क्रीन चालू रखें <small lang="en" dir="ltr">Keep Screen On</small> <code dir="ltr">kso</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>ताकि स्क्रीन न छूने पर भी वह बंद न हो।</dd></div><div><dt>कैसे काम करता है</dt><dd>गेम खुला रहने तक स्क्रीन के अपने आप बंद होने का समय रुका रहता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-4">
+          <h3>लॉगिंग बंद करें <small lang="en" dir="ltr">Disable Logging</small> <code dir="ltr">nolog</code></h3>
+          <dl><div><dt>किस काम का है</dt><dd>खेलते समय CPU को थोड़ा खाली करें।</dd></div><div><dt>कैसे काम करता है</dt><dd>यह सिस्टम लॉग को रोकता है और बाहर निकलने पर फिर से शुरू करता है। स्पूफ़ रिपोर्ट इस्तेमाल करनी हो तो इसे बंद कर दें।</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="actions">
+      <div class="gsec__head"><h2>हर ऐप का ⋮ मेन्यू</h2><p class="lead">लाइब्रेरी → पैकेज → किसी भी ऐप पर ⋮।</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/actions.webp"><img src="../../assets/shots/actions.webp" alt="COPG Next WebUI: हर ऐप का ⋮ मेन्यू" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="actions-1">
+          <h3>प्रोफ़ाइल बदलें <small lang="en" dir="ltr">Edit profile</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>किसी ऐप का डिवाइस या विकल्प बदलें।</dd></div><div><dt>कैसे काम करता है</dt><dd>इससे एडिटर खुलता है। बदलाव ऐप के अगली बार शुरू होने पर लागू होते हैं।</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-2">
+          <h3>सेटिंग दूसरे ऐप में कॉपी करें <small lang="en" dir="ltr">Copy settings to another app</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>हर कदम दोहराए बिना कई गेम एक जैसे सेट करें।</dd></div><div><dt>कैसे काम करता है</dt><dd>दूसरा ऐप चुनें और उसे वही डिवाइस और विकल्प मिल जाते हैं। IMEI, MAC और सटीक ID कॉपी नहीं होते।</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-3">
+          <h3>स्पूफ़ रिपोर्ट <small lang="en" dir="ltr">Spoof report</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>जानें कि सब कुछ सच में काम कर रहा है या नहीं, और नहीं तो क्यों।</dd></div><div><dt>कैसे काम करता है</dt><dd>नीचे वाला सेक्शन देखें।</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-4">
+          <h3>प्रोफ़ाइल के साथ फिर से खोलें <small lang="en" dir="ltr">Relaunch with profile</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>अभी किए गए बदलाव लागू करें।</dd></div><div><dt>कैसे काम करता है</dt><dd>यह ऐप को पूरी तरह बंद करके फिर से खोलता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-5">
+          <h3>ज़बरदस्ती बंद करें <small lang="en" dir="ltr">Force stop</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>किसी ऐप को पूरी तरह बंद करें।</dd></div><div><dt>कैसे काम करता है</dt><dd>Android के अपने बटन जैसा ही।</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-6">
+          <h3>ऐप की जानकारी <small lang="en" dir="ltr">App info</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>Android में उस ऐप की सेटिंग पर जाएँ।</dd></div><div><dt>कैसे काम करता है</dt><dd>यह सिस्टम की स्क्रीन खोलता है: अनुमतियाँ, स्टोरेज, बैटरी।</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-7">
+          <h3>डेटा मिटाएँ <small lang="en" dir="ltr">Clear data</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>ऐप को बिल्कुल शुरू से चलाएँ, जैसे अगर उसने आपका असली GPU सेव कर लिया हो।</dd></div><div><dt>कैसे काम करता है</dt><dd>यह लॉगिन, फ़ोन में सेव गेम डेटा और कैश मिटा देता है। यह पहले पूछता है, और इसे वापस नहीं किया जा सकता।</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-8">
+          <h3>अनइंस्टॉल करें <small lang="en" dir="ltr">Uninstall</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>ऐप को फ़ोन से हटाएँ।</dd></div><div><dt>कैसे काम करता है</dt><dd>यह पहले पूछता है। ऐप की COPG प्रोफ़ाइल सूची में बनी रहती है।</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-9">
+          <h3>सूची से हटाएँ <small lang="en" dir="ltr">Remove from list</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>उस ऐप को फिर से सामान्य करें।</dd></div><div><dt>कैसे काम करता है</dt><dd>ऐप के अगली बार शुरू होने से COPG Next उसमें कुछ नहीं बदलता। ऐप इंस्टॉल रहता है।</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="report">
+      <div class="gsec__head"><h2>स्पूफ़ रिपोर्ट</h2><p class="lead">ऐप को कुछ सेकंड के लिए खोलती है और दिखाती है कि उसे क्या मिलता है।</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/report.webp"><img src="../../assets/shots/report.webp" alt="COPG Next WebUI: स्पूफ़ रिपोर्ट" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="report-1">
+          <h3>इस ऐप में COPG <small lang="en" dir="ltr">COPG in this app</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>जाँचें कि मॉड्यूल ऐप के अंदर पहुँचा या नहीं।</dd></div><div><dt>कैसे काम करता है</dt><dd>अगर यहाँ गड़बड़ी दिखे, तो वजह आम तौर पर Zygisk का बंद होना या कोई दूसरा मॉड्यूल होता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="report-2">
+          <h3>डिवाइस और चिप, CPU, GPU <small lang="en" dir="ltr">Device and chip, CPU, GPU</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>देखें कि ऐप आपकी चुनी वैल्यू पढ़ रहा है या नहीं।</dd></div><div><dt>कैसे काम करता है</dt><dd>हर हिस्सा लागू, आंशिक या लागू नहीं दिखाता है, और ऐप को दिखने वाली वैल्यू आपकी असली वैल्यू के साथ दी जाती है।</dd></div></dl>
+        </article>
+        <article class="opt" id="report-3">
+          <h3>सिस्टम फ़ाइलें <small lang="en" dir="ltr">System files</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>/sys और /proc/meminfo की जाँच करें।</dd></div><div><dt>कैसे काम करता है</dt><dd>यह गिनती है कि कितनी फ़ाइलें प्रोफ़ाइल से मेल खाती हैं।</dd></div></dl>
+        </article>
+        <article class="opt" id="report-4">
+          <h3>सेव की गई रिपोर्ट <small lang="en" dir="ltr">Saved reports</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>बदलाव से पहले और बाद की तुलना करें।</dd></div><div><dt>कैसे काम करता है</dt><dd>हर ऐप की पिछली पाँच रिपोर्ट सेव रहती हैं और आपको बताया जाता है कि क्या बदला।</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="devices">
+      <div class="gsec__head"><h2>डिवाइस</h2><p class="lead">लाइब्रेरी → डिवाइस: वे फ़ोन जिन्हें आप चुन सकते हैं।</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/devices.webp"><img src="../../assets/shots/devices.webp" alt="COPG Next WebUI: डिवाइस" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="devices-1">
+          <h3>जोड़ें <small lang="en" dir="ltr">Add</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>ऐसा फ़ोन बनाएँ जो सूची में नहीं है।</dd></div><div><dt>कैसे काम करता है</dt><dd>आप उसका मॉडल, निर्माता और फ़िंगरप्रिंट भरते हैं। जो खाली छोड़ते हैं, वह असली रहता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-2">
+          <h3>बदलें ✎ <small lang="en" dir="ltr">Edit ✎</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>किसी फ़ोन का डेटा ठीक करें।</dd></div><div><dt>कैसे काम करता है</dt><dd>बदलाव उन सभी ऐप तक पहुँचता है जो उस फ़ोन को इस्तेमाल करते हैं।</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-3">
+          <h3>शेयर और इंपोर्ट <small lang="en" dir="ltr">Share and Import</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>कोई फ़ोन प्रोफ़ाइल दोस्त को या अपने दूसरे मोबाइल पर भेजें।</dd></div><div><dt>कैसे काम करता है</dt><dd>यह सीरियल नंबर और Android ID के बिना एक फ़ाइल सेव करता है; इंपोर्ट उसे पढ़ लेता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-4">
+          <h3>नया कंटेंट <small lang="en" dir="ltr">New content</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>मॉड्यूल अपडेट किए बिना नए फ़ोन, गेम, CPU और GPU पाएँ।</dd></div><div><dt>कैसे काम करता है</dt><dd>WebUI हर नई चीज़ नाम के साथ दिखाता है और फ़ैसला आप करते हैं। अगर किसी फ़ोन का डेटा सुधारा गया है, तो वह आपको बदलाव अपनाने का विकल्प देता है।</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="settings">
+      <div class="gsec__head"><h2>सेटिंग</h2><p class="lead">खुद कंट्रोल पैनल की सेटिंग।</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/settings.webp"><img src="../../assets/shots/settings.webp" alt="COPG Next WebUI: सेटिंग" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="settings-1">
+          <h3>थीम और एक्सेंट रंग <small lang="en" dir="ltr">Theme and Accent</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>WebUI को अपनी पसंद का रूप दें।</dd></div><div><dt>कैसे काम करता है</dt><dd>लाइट, डार्क, AMOLED या ऑटोमैटिक, और 13 रंग, साथ में आपका अपना रंग।</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-2">
+          <h3>शुरुआती एनिमेशन <small lang="en" dir="ltr">Opening animation</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>3D लोगो चालू या बंद करें।</dd></div><div><dt>कैसे काम करता है</dt><dd>बंद होने पर WebUI सीधे खुलता है। एक टैप से भी इसे छोड़ सकते हैं।</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-3">
+          <h3>भाषा और फ़ुल स्क्रीन <small lang="en" dir="ltr">Language and Fullscreen</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>भाषा बदलें या सिस्टम बार छिपाएँ।</dd></div><div><dt>कैसे काम करता है</dt><dd>आठ भाषाएँ। तुरंत लागू होता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-4">
+          <h3>डीबग लॉग <small lang="en" dir="ltr">Debug Logs</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>कुछ गड़बड़ होने पर कंसोल में ज़्यादा जानकारी देखें।</dd></div><div><dt>कैसे काम करता है</dt><dd>सामान्य इस्तेमाल में इसे बंद रखें।</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-5">
+          <h3>नए कंटेंट की जाँच करें <small lang="en" dir="ltr">Check for new content</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>नए फ़ोन या गेम आने पर सूचना पाएँ।</dd></div><div><dt>कैसे काम करता है</dt><dd>WebUI खोलने पर यह समय-समय पर जाँच करता है। &quot;अभी जाँचें&quot; तुरंत जाँच करता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-6">
+          <h3>इंटीग्रेशन <small lang="en" dir="ltr">Integrations</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>जाँचें कि root, Zygisk और इंजन ठीक हैं।</dd></div><div><dt>कैसे काम करता है</dt><dd>यह हर एक की स्थिति और वर्ज़न दिखाता है।</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-7">
+          <h3>बैकअप और सिंक <small lang="en" dir="ltr">Backup &amp; Sync</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>अपनी प्रोफ़ाइलें खोने से बचाएँ।</dd></div><div><dt>कैसे काम करता है</dt><dd>अपनी कॉन्फ़िगरेशन एक्सपोर्ट और इंपोर्ट करें। पिछले दस वर्ज़न अपने आप भी सेव होते हैं।</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-8">
+          <h3>बग रिपोर्ट एक्सपोर्ट करें <small lang="en" dir="ltr">Export bug report</small></h3>
+          <dl><div><dt>किस काम का है</dt><dd>सारी ज़रूरी जानकारी के साथ मदद माँगें।</dd></div><div><dt>कैसे काम करता है</dt><dd>यह लॉग और कॉन्फ़िगरेशन वाली एक फ़ाइल बनाता है। शेयर करने से पहले उसे देख लें: उसमें आपके ऐप की सूची होती है।</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+  <p class="note">स्क्रीनशॉट Redmi Note 13 पर v0.1.0 के हैं। WebUI 8 भाषाओं में आता है, पर अभी हिंदी में नहीं; यहाँ विकल्पों के नाम अनुवाद करके दिए गए हैं।</p>
+</main>
+
+<footer class="foot">
+  <p><span data-i18n="foot">COPG Next, Alireza Parsi के COPG का फ़ोर्क है। सभी मूल फ़ीचर के लिए आधिकारिक COPG PRO लाइसेंस से उनका समर्थन करें।</span> <a href="https://github.com/AlirezaParsi/COPG">COPG</a> · <a href="https://vendors.copg.my">COPG PRO</a></p>
+  <p>Apache-2.0 · <a href="https://github.com/kevxngg/COPG-Next">github.com/kevxngg/COPG-Next</a></p>
+</footer>
+<script src="../../tour-i18n.js?v=1"></script>
+<script src="../../i18n.js?v=6"></script>
+<script src="../../main.js?v=4"></script>
+</body>
+</html>

@@ -6,4 +6,4 @@ Static HTML, CSS and JavaScript, served by GitHub Pages. The latest version show
 
 To preview locally: `python -m http.server` and open http://localhost:8000.
 
-After editing `index.html` or `i18n.js`, run `node build.js`: it regenerates the page for each language and `sitemap.xml`.
+After editing `index.html`, `i18n.js`, `guide-data.js` or `guide-i18n/`, run `node build.js`: it regenerates the page and the WebUI guide for each language, and `sitemap.xml`.

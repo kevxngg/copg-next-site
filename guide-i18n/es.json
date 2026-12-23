@@ -1,0 +1,16 @@
+{
+ "ui": {
+  "nav_tour": "Guía de la WebUI",
+  "tour_k": "WebUI",
+  "tour_h": "Un panel para todo, y una guía de cada opción.",
+  "tour_p": "Mira para qué sirve cada interruptor y cómo funciona, en palabras sencillas.",
+  "tour_cta": "Ver todas las opciones",
+  "g_title": "Guía de la WebUI: cada opción explicada",
+  "g_lead": "Para qué sirve cada opción y cómo funciona, en el mismo orden en que las ves en el módulo. Todo se aplica solo a la app que elijas, salvo que se diga lo contrario.",
+  "g_what": "Para qué sirve",
+  "g_how": "Cómo funciona",
+  "g_toc": "Apartados",
+  "g_back": "Volver a la portada",
+  "g_shots": "Capturas de la v0.1.0 en un Redmi Note 13. La WebUI está en 8 idiomas; las opciones aparecen con el nombre que tienen en el módulo."
+ }
+}

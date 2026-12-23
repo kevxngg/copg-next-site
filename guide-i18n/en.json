@@ -1,0 +1,16 @@
+{
+ "ui": {
+  "nav_tour": "WebUI guide",
+  "tour_k": "WebUI",
+  "tour_h": "One panel for everything, and a guide to every option.",
+  "tour_p": "See what each switch is for and how it works, in plain words.",
+  "tour_cta": "See every option",
+  "g_title": "WebUI guide: every option explained",
+  "g_lead": "What each option is for and how it works, in the same order you see them in the module. Everything applies only to the app you choose, unless it says otherwise.",
+  "g_what": "What it is for",
+  "g_how": "How it works",
+  "g_toc": "Sections",
+  "g_back": "Back to the home page",
+  "g_shots": "Screenshots of v0.1.0 on a Redmi Note 13. The WebUI comes in 8 languages; option names are shown as they appear in the module."
+ }
+}

@@ -203,3 +203,38 @@ h3 { margin: 0 0 8px; font-size: 18px; letter-spacing: -.01em; }
   .lang__opt { gap: 9px; padding: 9px 8px; }
   .lang__check { display: none; }
 }
+
+/* ── WebUI: screenshots on the home page and the option-by-option guide ── */
+.lead { margin: 14px 0 0; color: var(--muted); font-size: 17px; }
+.shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.shots img, .shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 22px; background: #111318; }
+.guide__top { padding: 72px 0 8px; max-width: 760px; }
+.guide__top h1 { margin: 0; font-size: clamp(34px, 5.4vw, 60px); line-height: 1.06; letter-spacing: -.035em; font-weight: 800; }
+.guide__back { display: inline-block; margin-bottom: 22px; font-size: 14px; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; padding: 0; list-style: none; }
+.toc a { display: block; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-size: 14px; }
+.toc a:hover { text-decoration: none; border-color: var(--accent); }
+.gsec { padding: 72px 0 0; scroll-margin-top: 24px; }
+.gsec__head { max-width: 720px; margin-bottom: 24px; }
+.gsec__body { display: grid; gap: 28px; align-items: start; }
+.gsec__body--shot { grid-template-columns: 270px minmax(0, 1fr); }
+.shot { position: sticky; top: 84px; margin: 0; }
+.opts { display: grid; gap: 12px; margin: 0; }
+.gsec__body:not(.gsec__body--shot) .opts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.opt { padding: 20px 22px; border: 1px solid var(--line); border-radius: 18px; background: rgba(16, 19, 27, .78); }
+.opt h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 12px; }
+.opt h3 small { color: var(--muted); font-size: 13px; font-weight: 500; }
+.opt h3 code { color: var(--accent-2); font-size: 12px; font-weight: 500; }
+.opt dl { display: grid; gap: 10px; margin: 0; }
+.opt dt { color: var(--accent-2); font-size: 13px; font-weight: 650; }
+.opt dd { margin: 2px 0 0; color: #c5cad8; font-size: 15px; overflow-wrap: anywhere; }
+@media (max-width: 860px) {
+  .gsec__body--shot, .gsec__body:not(.gsec__body--shot) .opts { grid-template-columns: minmax(0, 1fr); }
+  .shot { position: static; width: min(240px, 70%); margin: 0 auto; }
+}
+@media (max-width: 640px) {
+  .shots { grid-template-columns: repeat(4, 62%); overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding-bottom: 8px; }
+  .shots img { scroll-snap-align: center; }
+  .guide__top { padding-top: 40px; }
+  .gsec { padding-top: 56px; }
+}

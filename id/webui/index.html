@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="id" dir="ltr" data-page-lang="id" data-guide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Panduan WebUI: penjelasan setiap opsi — COPG Next</title>
+<meta name="description" content="Kegunaan tiap opsi dan cara kerjanya, dengan urutan yang sama seperti di modul. Semuanya hanya berlaku untuk aplikasi yang kamu pilih, kecuali disebutkan lain.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:title" content="Panduan WebUI: penjelasan setiap opsi — COPG Next">
+<meta property="og:description" content="Kegunaan tiap opsi dan cara kerjanya, dengan urutan yang sama seperti di modul. Semuanya hanya berlaku untuk aplikasi yang kamu pilih, kecuali disebutkan lain.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="COPG Next">
+<meta property="og:url" content="https://kevxngg.github.io/copg-next-site/id/webui/">
+<meta property="og:image" content="https://kevxngg.github.io/copg-next-site/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kevxngg.github.io/copg-next-site/id/webui/">
+<link rel="alternate" hreflang="en" href="https://kevxngg.github.io/copg-next-site/webui/">
+<link rel="alternate" hreflang="es" href="https://kevxngg.github.io/copg-next-site/es/webui/">
+<link rel="alternate" hreflang="pt" href="https://kevxngg.github.io/copg-next-site/pt/webui/">
+<link rel="alternate" hreflang="fr" href="https://kevxngg.github.io/copg-next-site/fr/webui/">
+<link rel="alternate" hreflang="de" href="https://kevxngg.github.io/copg-next-site/de/webui/">
+<link rel="alternate" hreflang="ru" href="https://kevxngg.github.io/copg-next-site/ru/webui/">
+<link rel="alternate" hreflang="ar" href="https://kevxngg.github.io/copg-next-site/ar/webui/">
+<link rel="alternate" hreflang="hi" href="https://kevxngg.github.io/copg-next-site/hi/webui/">
+<link rel="alternate" hreflang="id" href="https://kevxngg.github.io/copg-next-site/id/webui/">
+<link rel="alternate" hreflang="zh" href="https://kevxngg.github.io/copg-next-site/zh/webui/">
+<link rel="alternate" hreflang="ja" href="https://kevxngg.github.io/copg-next-site/ja/webui/">
+<link rel="alternate" hreflang="ko" href="https://kevxngg.github.io/copg-next-site/ko/webui/">
+<link rel="alternate" hreflang="x-default" href="https://kevxngg.github.io/copg-next-site/webui/">
+<link rel="icon" href="../../assets/logo.svg?v=3" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=5">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <video class="bg__video" src="../../assets/bg.mp4" autoplay muted loop playsinline preload="auto"></video>
+  <div class="bg__shade"></div>
+</div>
+
+<header class="nav">
+  <a class="nav__brand" href="../#top"><img src="../../assets/logo.svg?v=3" alt="" width="28" height="28">COPG Next</a>
+  <nav class="nav__links">
+    <a href="../#how" data-i18n="nav_how">Cara kerja</a>
+    <a href="../#features" data-i18n="nav_features">Fitur</a>
+    <a href="./" data-i18n="nav_tour">Panduan WebUI</a>
+    <a href="../#install" data-i18n="nav_install">Pasang</a>
+    <a href="../#faq" data-i18n="nav_faq">FAQ</a>
+  </nav>
+  <div class="lang">
+    <button class="lang__btn" id="lang" type="button" aria-haspopup="listbox" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span class="lang__cur"></span>
+      <svg class="lang__chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <ul class="lang__menu" hidden role="listbox" tabindex="-1" data-i18n-label="lang_label" aria-label="Language"></ul>
+  </div>
+  <a class="btn btn--small" href="https://github.com/kevxngg/COPG-Next/releases/latest" data-i18n="nav_download">Unduh</a>
+</header>
+
+<main id="top">
+  <div class="guide__top">
+    <a class="guide__back" href="../">← Kembali ke beranda</a>
+    <h1>Panduan WebUI: penjelasan setiap opsi</h1>
+    <p class="lead">Kegunaan tiap opsi dan cara kerjanya, dengan urutan yang sama seperti di modul. Semuanya hanya berlaku untuk aplikasi yang kamu pilih, kecuali disebutkan lain.</p>
+    <nav aria-label="Bagian"><ul class="toc"><li><a href="#start">Mulai di sini</a></li><li><a href="#hardware">Perangkat keras</a></li><li><a href="#ids">Pengenal</a></li><li><a href="#network">SIM, tempat, dan jaringan</a></li><li><a href="#system">Sistem dan aplikasi</a></li><li><a href="#comfort">Saat kamu bermain</a></li><li><a href="#actions">Menu ⋮ tiap aplikasi</a></li><li><a href="#report">Laporan spoof</a></li><li><a href="#devices">Perangkat</a></li><li><a href="#settings">Pengaturan</a></li></ul></nav>
+  </div>
+
+    <section class="gsec" id="start">
+      <div class="gsec__head"><h2>Mulai di sini</h2><p class="lead">Pustaka → Paket → Tambah. Semua yang kamu atur hanya berlaku untuk aplikasi itu.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/packages.webp"><img src="../../assets/shots/packages.webp" alt="COPG Next WebUI: Mulai di sini" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="start-1">
+          <h3>Profil perangkat</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Pilih di ponsel mana aplikasi mengira sedang berjalan. Inilah yang membuat game menawarkan opsi yang disimpannya untuk model itu.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi membaca merek, model, nama kode, fingerprint sistem, dan chip ponsel yang kamu pilih. Jika COPG Next menyertakan CPU dan GPU ponsel itu, keduanya aktif sendiri.</dd></div></dl>
+        </article>
+        <article class="opt" id="start-2">
+          <h3>Tipe: Perangkat</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Mode normal, dengan semua opsi tersedia.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi mendapat profil perangkat ditambah semua yang kamu aktifkan di bawahnya.</dd></div></dl>
+        </article>
+        <article class="opt" id="start-3">
+          <h3>Tipe: Spoof CPU</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Hanya mengubah prosesor dan membiarkan model ponsel apa adanya.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi membaca /proc/cpuinfo yang berbeda; selebihnya tetap asli.</dd></div></dl>
+        </article>
+        <article class="opt" id="start-4">
+          <h3>Tipe: Blokir Spoof CPU</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk aplikasi bank dan aplikasi sensitif yang harus melihat prosesor aslimu.</dd></div><div><dt>Cara kerja</dt><dd>COPG Next memastikan tidak ada CPU palsu yang sampai ke aplikasi itu.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="hardware">
+      <div class="gsec__head"><h2>Perangkat keras</h2><p class="lead">Apa yang dikira aplikasi tentang kemampuan ponselmu. Kecepatan aslinya tidak berubah.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/hardware.webp"><img src="../../assets/shots/hardware.webp" alt="COPG Next WebUI: Perangkat keras" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="hardware-1">
+          <h3>Dengan Pemalsuan CPU <code dir="ltr">cpu=</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk game yang menentukan grafis atau FPS dari prosesor.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi membuka /proc/cpuinfo dan menemukan inti dari chip yang kamu pilih, disalin dari ponsel asli. Hanya aplikasi itu yang melihatnya.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-2">
+          <h3>Palsukan GPU (GPU Spoof) <code dir="ltr">gpu=</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk game yang membuka pengaturan berdasarkan daftar GPU.</dd></div><div><dt>Cara kerja</dt><dd>Saat game menanyakan kartu grafis di OpenGL atau Vulkan, game mendapat nama, pembuat, dan versi driver yang kamu pilih. Jika muncul gangguan grafis, matikan: game mungkin memakai fitur yang tidak dimiliki GPU aslimu.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-3">
+          <h3>Chip di berkas sistem (/sys) <code dir="ltr">sysfs</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk game yang tidak bertanya ke Android, tetapi membaca chip langsung dari berkas ponsel.</dd></div><div><dt>Cara kerja</dt><dd>Berkas itu (model GPU, nomor chip, jenis inti, dan kecepatan tertinggi) cocok dengan CPU dan GPU yang kamu pilih. Aktifkan keduanya lebih dulu. Secara bawaan opsi ini mati.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-4">
+          <h3>Palsukan Layar (Display Spoof) <code dir="ltr">refresh= · dpi=</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk game yang membatasi FPS sesuai perkiraan kemampuan layarmu.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi membaca refresh rate (Hz) dan densitas (DPI) yang kamu ketik. Panel layarmu tetap memakai refresh rate aslinya. Kosongkan kolom untuk mempertahankan nilai asli.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-5">
+          <h3>Palsukan Layar HDR <code dir="ltr">hdr</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Agar game menampilkan opsi HDR-nya.</dd></div><div><dt>Cara kerja</dt><dd>Layar memberi tahu aplikasi bahwa ia mendukung HDR10, HLG, dan warna luas. Panel tanpa HDR tidak akan menampilkan rentang tambahannya.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-6">
+          <h3>Palsukan Ukuran RAM <code dir="ltr">ram=</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk game yang memilih tingkat kualitas dari jumlah memori.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi membaca total yang kamu pilih, dari 4 sampai 32 GB, di Android dan di /proc/meminfo. Memorimu tidak bertambah: memilih jauh lebih banyak dari yang kamu punya bisa membuat game berat tertutup.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-7">
+          <h3>Sembunyikan Throttling Termal <code dir="ltr">nothermal</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Agar game tidak menurunkan FPS atau grafis saat mendeteksi panas.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi selalu melihat ponsel yang dingin. Sistem tetap punya perlindungannya sendiri, tetapi ponsel bisa menjadi lebih panas.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-8">
+          <h3>Mode Game: Performa <code dir="ltr">gamemode</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk game yang menawarkan lebih banyak saat Android dalam mode performa.</dd></div><div><dt>Cara kerja</dt><dd>Mode game Android menjawab “performa” ke aplikasi itu. Kecepatan CPU atau GPU tidak naik.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-9">
+          <h3>Blokir CPU <code dir="ltr">blocked</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Mempertahankan prosesor asli untuk aplikasi ini, misalnya aplikasi bank.</dd></div><div><dt>Cara kerja</dt><dd>Ini kebalikan dari pemalsuan CPU, jadi hanya salah satu yang bisa aktif.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="ids">
+      <div class="gsec__head"><h2>Pengenal</h2><p class="lead">Nomor yang dipakai aplikasi untuk mengenali ponselmu.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/editor.webp"><img src="../../assets/shots/editor.webp" alt="COPG Next WebUI: Pengenal" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="ids-1">
+          <h3>Palsukan Android ID <code dir="ltr">aid</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Agar aplikasi tidak mengenali ponsel ini dari Android ID-nya.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi mendapat ID lain yang selalu sama untuknya dan berbeda untuk tiap aplikasi. Kamu juga bisa mengetik ID tertentu.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-2">
+          <h3>Palsukan Boot ID (Spoof Boot ID) <code dir="ltr">bootid</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Android membuat sebuah nomor setiap kali ponsel dimulai ulang, dan sebagian aplikasi memakainya untuk melacakmu.</dd></div><div><dt>Cara kerja</dt><dd>Pilih Stabil (satu per aplikasi), Baru setiap dibuka (seolah ponsel baru dimulai ulang), atau Tetap (buatanmu sendiri).</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-3">
+          <h3>Palsukan GSF ID (GSF ID Spoof) <code dir="ltr">gsf</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Menyembunyikan ID yang diberikan Layanan Google ke ponselmu.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi membaca nomor lain. Banyak aplikasi modern sama sekali tidak bisa membacanya.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-4">
+          <h3>Palsukan ID Iklan (Spoof Advertising ID) <code dir="ltr">gaid</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Agar iklan tidak bisa menghubungkan aplikasi ini dengan yang lain.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi mendapat ID iklannya sendiri. Jika kamu mematikan personalisasi iklan di Android, aplikasi tetap melihat angka nol.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-5">
+          <h3>Palsukan Widevine (Widevine Spoof) <code dir="ltr">drm</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk aplikasi yang memeriksa level perlindungan video (L1, L2, atau L3) atau ID-nya.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi membaca level dan ID yang kamu pilih. Layanan video memeriksa level asli di servernya, jadi ini tidak membuka HD.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-6">
+          <h3>Palsukan IMEI, IMSI, dan ICCID (IMEI, IMSI &amp; ICCID Spoof) <code dir="ltr">imei= · imsi= · iccid=</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Menyembunyikan nomor ponsel dan SIM-mu.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi menerima nomor yang kamu ketik atau buat otomatis. Sejak Android 10 aplikasi biasa tidak bisa membacanya, jadi ini hanya penting untuk aplikasi dengan izin khusus.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-7">
+          <h3>Palsukan Alamat MAC (MAC Address Spoof) <code dir="ltr">wifimac= · btmac=</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Menyembunyikan alamat Wi‑Fi dan Bluetooth-mu.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi melihat alamat yang kamu ketik atau buat otomatis. Koneksi aslimu tidak berubah.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="network">
+      <div class="gsec__head"><h2>SIM, tempat, dan jaringan</h2><p class="lead">Di mana kamu berada menurut aplikasi dan bagaimana kamu terhubung.</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="network-1">
+          <h3>SIM / operator</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Agar aplikasi melihat operator dan negara yang berbeda dari milikmu.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi membaca operator yang kamu pilih dari daftar. Jika kamu tidak punya SIM, aplikasi bisa melihat SIM virtual. Ini tidak memberimu sinyal atau data.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-2">
+          <h3>Lokasi</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Agar aplikasi melihatmu di tempat lain.</dd></div><div><dt>Cara kerja</dt><dd>Pilih negara dan kota atau satu titik di peta. Ini juga mencakup aplikasi yang mencari lokasimu lewat layanan Google Play. Server tetap bisa melihat alamat IP-mu.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-3">
+          <h3>Wilayah</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Membuka aplikasi dalam bahasa lain atau dengan zona waktu lain.</dd></div><div><dt>Cara kerja</dt><dd>Hanya aplikasi itu yang membaca bahasa dan zona waktu pilihanmu. Android tetap memakai milikmu.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-4">
+          <h3>Palsukan Menara Seluler (Cell Tower Spoof) <code dir="ltr">cell=</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk aplikasi yang memperkirakan lokasimu dari menara seluler.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi membaca nomor menara yang kamu ketik. Perlu SIM yang berfungsi, karena opsi ini hanya mengubah menara yang memang sudah ada.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-5">
+          <h3>Proxy untuk Aplikasi Ini (Proxy for This App) <code dir="ltr">proxy=</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Mengalirkan satu aplikasi lewat proxy tanpa menyentuh yang lain.</dd></div><div><dt>Cara kerja</dt><dd>Kamu mengetik server:port. Aplikasi yang memakai koneksi normal Android akan mematuhinya; banyak game memakai jaringannya sendiri dan mengabaikannya.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-6">
+          <h3>Sembunyikan VPN (Hide VPN) <code dir="ltr">hidevpn</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk aplikasi yang tidak mau berjalan dengan VPN.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi tidak melihat VPN, tetapi lalu lintas datanya tetap melewatinya.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="system">
+      <div class="gsec__head"><h2>Sistem dan aplikasi</h2><p class="lead">Detail lebih halus yang diperiksa sebagian aplikasi.</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="system-1">
+          <h3>Spoof Prop COW <code dir="ltr">cow</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk game berkode native yang masih mengenali ponsel aslimu.</dd></div><div><dt>Cara kerja</dt><dd>Opsi ini juga mengubah properti sistem, termasuk platform chip, dalam salinan pribadi untuk aplikasi itu. Ini pendamping terbaik untuk profil perangkat.</dd></div></dl>
+        </article>
+        <article class="opt" id="system-2">
+          <h3>Sembunyikan Opsi Pengembang (Hide Developer Options) <code dir="ltr">hidedev</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk aplikasi yang mempermasalahkan debugging USB.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi itu melihat opsi pengembang dan debugging dalam keadaan mati. Di pengaturanmu keduanya tetap aktif.</dd></div></dl>
+        </article>
+        <article class="opt" id="system-3">
+          <h3>Sembunyikan Lokasi Palsu (Mock Location Hide) <code dir="ltr">mock</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Jika kamu memakai aplikasi GPS palsu dan aplikasi lain mendeteksinya.</dd></div><div><dt>Cara kerja</dt><dd>Lokasi diterima tanpa tanda “simulasi”.</dd></div></dl>
+        </article>
+        <article class="opt" id="system-4">
+          <h3>Palsukan Sumber Instal Play Store (Fake Play Install Source) <code dir="ltr">playsrc</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk aplikasi yang meminta dipasang dari Play Store.</dd></div><div><dt>Cara kerja</dt><dd>Aplikasi membaca Play Store sebagai pemasangnya. Ini tidak melewati pemeriksaan yang dilakukan di server.</dd></div></dl>
+        </article>
+        <article class="opt" id="system-5">
+          <h3>Izinkan Tangkapan Layar (Allow Screenshots) <code dir="ltr">allowss</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Untuk mengambil tangkapan layar atau merekam di aplikasi yang memblokirnya.</dd></div><div><dt>Cara kerja</dt><dd>Permintaan aplikasi untuk memblokir tangkapan diabaikan. Video yang dilindungi masih bisa tampak hitam.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="comfort">
+      <div class="gsec__head"><h2>Saat kamu bermain</h2><p class="lead">Opsi ini memang memengaruhi seluruh ponsel, tetapi hanya selama game terbuka. Pengaturanmu kembali saat kamu keluar.</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="comfort-1">
+          <h3>Jangan Ganggu <code dir="ltr">dnd</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Tanpa panggilan atau notifikasi di tengah pertandingan.</dd></div><div><dt>Cara kerja</dt><dd>Mengaktifkan Jangan Ganggu saat game dibuka dan mengembalikan pengaturanmu saat kamu keluar.</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-2">
+          <h3>Matikan Kecerahan Otomatis <code dir="ltr">dab</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Agar layar tidak meredup atau menjadi terang sendiri.</dd></div><div><dt>Cara kerja</dt><dd>Mempertahankan kecerahan yang sedang kamu pakai, lalu mengembalikan mode otomatis setelahnya.</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-3">
+          <h3>Biarkan Layar Menyala <code dir="ltr">kso</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Agar layar tidak mati saat kamu tidak menyentuhnya.</dd></div><div><dt>Cara kerja</dt><dd>Batas waktu layar dijeda selama game terbuka.</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-4">
+          <h3>Matikan Logging <code dir="ltr">nolog</code></h3>
+          <dl><div><dt>Kegunaan</dt><dd>Membebaskan sedikit CPU saat kamu bermain.</dd></div><div><dt>Cara kerja</dt><dd>Menjeda log sistem dan menjalankannya lagi saat kamu keluar. Matikan opsi ini jika kamu ingin memakai laporan spoof.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="actions">
+      <div class="gsec__head"><h2>Menu ⋮ tiap aplikasi</h2><p class="lead">Pustaka → Paket → ⋮ di aplikasi mana pun.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/actions.webp"><img src="../../assets/shots/actions.webp" alt="COPG Next WebUI: Menu ⋮ tiap aplikasi" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="actions-1">
+          <h3>Edit profil (Edit profile)</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Mengubah perangkat atau opsi sebuah aplikasi.</dd></div><div><dt>Cara kerja</dt><dd>Membuka editor. Perubahan berlaku saat aplikasi dimulai berikutnya.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-2">
+          <h3>Salin pengaturan ke aplikasi lain</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Mengatur beberapa game dengan cara yang sama tanpa mengulang setiap langkah.</dd></div><div><dt>Cara kerja</dt><dd>Pilih aplikasi lain dan aplikasi itu mendapat perangkat serta opsi yang sama. IMEI, MAC, dan ID yang ditentukan persis tidak ikut disalin.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-3">
+          <h3>Laporan spoof</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Mencari tahu apakah semuanya benar-benar bekerja, dan alasannya jika tidak.</dd></div><div><dt>Cara kerja</dt><dd>Lihat bagian di bawah.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-4">
+          <h3>Buka ulang dengan profil (Relaunch with profile)</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Menerapkan yang baru saja kamu ubah.</dd></div><div><dt>Cara kerja</dt><dd>Menutup aplikasi sepenuhnya lalu membukanya lagi.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-5">
+          <h3>Paksa berhenti (Force stop)</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Menutup aplikasi sepenuhnya.</dd></div><div><dt>Cara kerja</dt><dd>Sama seperti tombol bawaan Android.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-6">
+          <h3>Info aplikasi (App info)</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Menuju pengaturan aplikasi di Android.</dd></div><div><dt>Cara kerja</dt><dd>Membuka layar sistem: izin, penyimpanan, baterai.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-7">
+          <h3>Hapus data (Clear data)</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Membuat aplikasi mulai dari nol, misalnya jika aplikasi menyimpan GPU aslimu.</dd></div><div><dt>Cara kerja</dt><dd>Menghapus login, simpanan lokal, dan cache. Ada konfirmasi lebih dulu dan tindakan ini tidak bisa dibatalkan.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-8">
+          <h3>Copot pemasangan (Uninstall)</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Menghapus aplikasi dari ponsel.</dd></div><div><dt>Cara kerja</dt><dd>Ada konfirmasi lebih dulu. Profil COPG-nya tetap ada di daftar.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-9">
+          <h3>Hapus dari daftar (Remove from list)</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Mengembalikan aplikasi itu ke keadaan normal.</dd></div><div><dt>Cara kerja</dt><dd>COPG Next berhenti menyentuhnya saat aplikasi dimulai berikutnya. Aplikasi tetap terpasang.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="report">
+      <div class="gsec__head"><h2>Laporan spoof</h2><p class="lead">Membuka aplikasi selama beberapa detik dan menunjukkan apa yang diterimanya.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/report.webp"><img src="../../assets/shots/report.webp" alt="COPG Next WebUI: Laporan spoof" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="report-1">
+          <h3>COPG di aplikasi ini</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Memeriksa apakah modul berhasil masuk ke aplikasi.</dd></div><div><dt>Cara kerja</dt><dd>Jika gagal di sini, penyebabnya biasanya Zygisk yang mati atau modul lain.</dd></div></dl>
+        </article>
+        <article class="opt" id="report-2">
+          <h3>Perangkat dan chip, CPU, GPU</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Melihat apakah aplikasi membaca nilai yang kamu pilih.</dd></div><div><dt>Cara kerja</dt><dd>Tiap bagian menunjukkan Berlaku, Sebagian, atau Tidak berlaku, dengan nilai yang dilihat aplikasi di samping nilai aslimu.</dd></div></dl>
+        </article>
+        <article class="opt" id="report-3">
+          <h3>Berkas sistem</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Memeriksa /sys dan /proc/meminfo.</dd></div><div><dt>Cara kerja</dt><dd>Menghitung berapa banyak berkas yang cocok dengan profil.</dd></div></dl>
+        </article>
+        <article class="opt" id="report-4">
+          <h3>Laporan tersimpan</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Membandingkan sebelum dan sesudah perubahan.</dd></div><div><dt>Cara kerja</dt><dd>Lima laporan terakhir tiap aplikasi disimpan, dan kamu diberi tahu apa yang berubah.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="devices">
+      <div class="gsec__head"><h2>Perangkat</h2><p class="lead">Pustaka → Perangkat: ponsel yang bisa kamu pilih.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/devices.webp"><img src="../../assets/shots/devices.webp" alt="COPG Next WebUI: Perangkat" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="devices-1">
+          <h3>Tambah</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Membuat ponsel yang tidak ada di daftar.</dd></div><div><dt>Cara kerja</dt><dd>Kamu mengisi model, pembuat, dan fingerprint-nya. Yang kamu kosongkan tetap asli.</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-2">
+          <h3>Edit ✎</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Menyesuaikan data sebuah ponsel.</dd></div><div><dt>Cara kerja</dt><dd>Perubahan berlaku di semua aplikasi yang memakainya.</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-3">
+          <h3>Bagikan dan Impor</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Mengirim profil ponsel ke teman atau ke ponselmu yang lain.</dd></div><div><dt>Cara kerja</dt><dd>Menyimpan berkas tanpa nomor seri atau Android ID; Impor membacanya.</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-4">
+          <h3>Konten baru</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Mendapatkan ponsel, game, CPU, dan GPU baru tanpa memperbarui modul.</dd></div><div><dt>Cara kerja</dt><dd>WebUI menampilkan tiap item baru dengan namanya dan kamu yang memutuskan. Jika data sebuah ponsel diperbaiki, WebUI menawarkan perubahannya kepadamu.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="settings">
+      <div class="gsec__head"><h2>Pengaturan</h2><p class="lead">Panel kontrol itu sendiri.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/settings.webp"><img src="../../assets/shots/settings.webp" alt="COPG Next WebUI: Pengaturan" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="settings-1">
+          <h3>Tema dan Warna Aksen</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Membuat tampilan WebUI sesuai seleramu.</dd></div><div><dt>Cara kerja</dt><dd>Terang, gelap, AMOLED, atau otomatis, dan 13 warna ditambah warnamu sendiri.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-2">
+          <h3>Animasi pembuka</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Mengaktifkan atau mematikan logo 3D.</dd></div><div><dt>Cara kerja</dt><dd>Jika mati, WebUI langsung terbuka. Satu ketukan juga melewatinya.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-3">
+          <h3>Bahasa dan Layar Penuh</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Mengganti bahasa atau menyembunyikan bilah sistem.</dd></div><div><dt>Cara kerja</dt><dd>Delapan bahasa. Langsung berlaku.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-4">
+          <h3>Log Debug</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Melihat lebih banyak detail di konsol saat ada yang gagal.</dd></div><div><dt>Cara kerja</dt><dd>Biarkan mati untuk pemakaian normal.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-5">
+          <h3>Cek konten baru</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Diberi tahu saat ada ponsel atau game baru.</dd></div><div><dt>Cara kerja</dt><dd>Memeriksa sesekali saat kamu membuka WebUI. “Cek sekarang” langsung memeriksanya.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-6">
+          <h3>Integrasi</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Memeriksa apakah root, Zygisk, dan mesinnya baik-baik saja.</dd></div><div><dt>Cara kerja</dt><dd>Menampilkan status dan versi masing-masing.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-7">
+          <h3>Cadangkan &amp; Sinkron</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Agar profilmu tidak hilang.</dd></div><div><dt>Cara kerja</dt><dd>Ekspor dan impor konfigurasimu. Sepuluh versi terakhir juga disimpan otomatis.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-8">
+          <h3>Ekspor laporan bug</h3>
+          <dl><div><dt>Kegunaan</dt><dd>Meminta bantuan dengan semua yang diperlukan.</dd></div><div><dt>Cara kerja</dt><dd>Membuat berkas berisi log dan konfigurasi. Periksa sebelum membagikannya: di dalamnya ada daftar aplikasimu.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+  <p class="note">Tangkapan layar v0.1.0 di Redmi Note 13. WebUI tersedia dalam 8 bahasa; nama opsi ditulis seperti yang tampil di modul.</p>
+</main>
+
+<footer class="foot">
+  <p><span data-i18n="foot">COPG Next adalah fork dari COPG karya Alireza Parsi. Untuk semua fitur aslinya, dukung dia dengan lisensi resmi COPG PRO.</span> <a href="https://github.com/AlirezaParsi/COPG">COPG</a> · <a href="https://vendors.copg.my">COPG PRO</a></p>
+  <p>Apache-2.0 · <a href="https://github.com/kevxngg/COPG-Next">github.com/kevxngg/COPG-Next</a></p>
+</footer>
+<script src="../../tour-i18n.js?v=1"></script>
+<script src="../../i18n.js?v=6"></script>
+<script src="../../main.js?v=4"></script>
+</body>
+</html>

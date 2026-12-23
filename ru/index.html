@@ -59,10 +59,10 @@
  }
 }
 </script>
-<link rel="icon" href="../assets/logo.svg?v=2" type="image/svg+xml">
-<link rel="icon" href="../assets/favicon-32.png?v=2" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="../assets/logo.svg?v=2">
-<link rel="stylesheet" href="../style.css?v=4">
+<link rel="icon" href="../assets/logo.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png?v=3" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/logo.svg?v=3">
+<link rel="stylesheet" href="../style.css?v=5">
 </head>
 <body>
 <div class="bg" aria-hidden="true">
@@ -71,10 +71,11 @@
 </div>
 
 <header class="nav">
-  <a class="nav__brand" href="#top"><img src="../assets/logo.svg?v=2" alt="" width="28" height="28">COPG Next</a>
+  <a class="nav__brand" href="#top"><img src="../assets/logo.svg?v=3" alt="" width="28" height="28">COPG Next</a>
   <nav class="nav__links">
     <a href="#how" data-i18n="nav_how">Как работает</a>
     <a href="#features" data-i18n="nav_features">Возможности</a>
+    <a href="webui/" data-i18n="nav_tour">Гид по WebUI</a>
     <a href="#install" data-i18n="nav_install">Установка</a>
     <a href="#faq" data-i18n="nav_faq">Вопросы</a>
   </nav>
@@ -106,7 +107,7 @@
       <li><strong data-i18n="f1">Открытый код</strong><span>Apache-2.0</span></li>
       <li><strong data-i18n="f2">Для каждого приложения</strong><span data-i18n="f2d">ничего в масштабе системы</span></li>
       <li><strong data-i18n="f3">Без перезагрузки</strong><span data-i18n="f3d">при следующем запуске</span></li>
-      <li><strong>Android 10+</strong><span>arm64</span></li>
+      <li><strong>Android 10+</strong><span>arm64 · armeabi-v7a</span></li>
     </ul>
   </section>
 
@@ -154,6 +155,21 @@
     <p class="note reveal" data-i18n="feat_note">Подмена GPU меняет то, что читает приложение. Настоящий GPU, его расширения и производительность не меняются. Дополнительные FPS и графика зависят от игры и её серверов.</p>
   </section>
 
+  <section class="section" id="webui">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="tour_k">WebUI</p>
+      <h2 data-i18n="tour_h">Одна панель для всего и гид по каждой опции.</h2>
+      <p class="lead" data-i18n="tour_p">Узнайте простыми словами, зачем нужен каждый переключатель и как он работает.</p>
+    </div>
+    <a class="shots reveal" href="webui/" tabindex="-1" aria-hidden="true">
+      <img src="../assets/shots/home.webp" alt="" width="540" height="1200" loading="lazy">
+      <img src="../assets/shots/devices.webp" alt="" width="540" height="1200" loading="lazy">
+      <img src="../assets/shots/hardware.webp" alt="" width="540" height="1200" loading="lazy">
+      <img src="../assets/shots/report.webp" alt="" width="540" height="1200" loading="lazy">
+    </a>
+    <div class="hero__cta reveal"><a class="btn" href="webui/" data-i18n="tour_cta">Посмотреть все опции</a></div>
+  </section>
+
   <section class="section" id="install">
     <div class="section__head reveal">
       <p class="kicker" data-i18n="inst_k">Установка</p>
@@ -164,9 +180,9 @@
         <h3 data-i18n="need">Нужно</h3>
         <dl class="req">
           <div><dt>Android</dt><dd data-i18n="r1">10 или новее · идентификаторам и региону нужна 12+</dd></div>
-          <div><dt data-i18n="r2t">Архитектура</dt><dd>ARM64 (arm64-v8a)</dd></div>
+          <div><dt data-i18n="r2t">Архитектура</dt><dd>ARM64 (arm64-v8a) · ARM (armeabi-v7a)</dd></div>
           <div><dt>Root</dt><dd data-i18n="r3">KernelSU, APatch или Magisk — только что-то одно</dd></div>
-          <div><dt>Zygisk</dt><dd data-i18n="r4">Zygisk Next или ReZygisk (встроенный Zygisk в Magisk выключен)</dd></div>
+          <div><dt>Zygisk</dt><dd data-i18n="r4">Zygisk Next · ReZygisk · NeoZygisk · Magisk</dd></div>
         </dl>
       </div>
       <ol class="card reveal list">
@@ -207,7 +223,8 @@
   <p><span data-i18n="foot">COPG Next — форк COPG от Alireza Parsi. Чтобы получить все оригинальные функции, поддержите автора официальной лицензией COPG PRO.</span> <a href="https://github.com/AlirezaParsi/COPG">COPG</a> · <a href="https://vendors.copg.my">COPG PRO</a></p>
   <p>Apache-2.0 · <a href="https://github.com/kevxngg/COPG-Next">github.com/kevxngg/COPG-Next</a></p>
 </footer>
-<script src="../i18n.js?v=5"></script>
+<script src="../tour-i18n.js?v=1"></script>
+<script src="../i18n.js?v=6"></script>
 <script src="../main.js?v=4"></script>
 </body>
 </html>

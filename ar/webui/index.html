@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-page-lang="ar" data-guide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دليل WebUI: شرح كل خيار — COPG Next</title>
+<meta name="description" content="فائدة كل خيار وطريقة عمله، بالترتيب نفسه الذي تراه في الوحدة. كل شيء يسري على التطبيق الذي تختاره فقط، ما لم يُذكر غير ذلك.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:title" content="دليل WebUI: شرح كل خيار — COPG Next">
+<meta property="og:description" content="فائدة كل خيار وطريقة عمله، بالترتيب نفسه الذي تراه في الوحدة. كل شيء يسري على التطبيق الذي تختاره فقط، ما لم يُذكر غير ذلك.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="COPG Next">
+<meta property="og:url" content="https://kevxngg.github.io/copg-next-site/ar/webui/">
+<meta property="og:image" content="https://kevxngg.github.io/copg-next-site/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kevxngg.github.io/copg-next-site/ar/webui/">
+<link rel="alternate" hreflang="en" href="https://kevxngg.github.io/copg-next-site/webui/">
+<link rel="alternate" hreflang="es" href="https://kevxngg.github.io/copg-next-site/es/webui/">
+<link rel="alternate" hreflang="pt" href="https://kevxngg.github.io/copg-next-site/pt/webui/">
+<link rel="alternate" hreflang="fr" href="https://kevxngg.github.io/copg-next-site/fr/webui/">
+<link rel="alternate" hreflang="de" href="https://kevxngg.github.io/copg-next-site/de/webui/">
+<link rel="alternate" hreflang="ru" href="https://kevxngg.github.io/copg-next-site/ru/webui/">
+<link rel="alternate" hreflang="ar" href="https://kevxngg.github.io/copg-next-site/ar/webui/">
+<link rel="alternate" hreflang="hi" href="https://kevxngg.github.io/copg-next-site/hi/webui/">
+<link rel="alternate" hreflang="id" href="https://kevxngg.github.io/copg-next-site/id/webui/">
+<link rel="alternate" hreflang="zh" href="https://kevxngg.github.io/copg-next-site/zh/webui/">
+<link rel="alternate" hreflang="ja" href="https://kevxngg.github.io/copg-next-site/ja/webui/">
+<link rel="alternate" hreflang="ko" href="https://kevxngg.github.io/copg-next-site/ko/webui/">
+<link rel="alternate" hreflang="x-default" href="https://kevxngg.github.io/copg-next-site/webui/">
+<link rel="icon" href="../../assets/logo.svg?v=3" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=5">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <video class="bg__video" src="../../assets/bg.mp4" autoplay muted loop playsinline preload="auto"></video>
+  <div class="bg__shade"></div>
+</div>
+
+<header class="nav">
+  <a class="nav__brand" href="../#top"><img src="../../assets/logo.svg?v=3" alt="" width="28" height="28">COPG Next</a>
+  <nav class="nav__links">
+    <a href="../#how" data-i18n="nav_how">طريقة العمل</a>
+    <a href="../#features" data-i18n="nav_features">الميزات</a>
+    <a href="./" data-i18n="nav_tour">دليل WebUI</a>
+    <a href="../#install" data-i18n="nav_install">التثبيت</a>
+    <a href="../#faq" data-i18n="nav_faq">الأسئلة</a>
+  </nav>
+  <div class="lang">
+    <button class="lang__btn" id="lang" type="button" aria-haspopup="listbox" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span class="lang__cur"></span>
+      <svg class="lang__chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <ul class="lang__menu" hidden role="listbox" tabindex="-1" data-i18n-label="lang_label" aria-label="Language"></ul>
+  </div>
+  <a class="btn btn--small" href="https://github.com/kevxngg/COPG-Next/releases/latest" data-i18n="nav_download">تنزيل</a>
+</header>
+
+<main id="top">
+  <div class="guide__top">
+    <a class="guide__back" href="../">→ العودة إلى الصفحة الرئيسية</a>
+    <h1>دليل WebUI: شرح كل خيار</h1>
+    <p class="lead">فائدة كل خيار وطريقة عمله، بالترتيب نفسه الذي تراه في الوحدة. كل شيء يسري على التطبيق الذي تختاره فقط، ما لم يُذكر غير ذلك.</p>
+    <nav aria-label="الأقسام"><ul class="toc"><li><a href="#start">ابدأ من هنا</a></li><li><a href="#hardware">العتاد</a></li><li><a href="#ids">المعرّفات</a></li><li><a href="#network">شريحة SIM والمكان والشبكة</a></li><li><a href="#system">النظام والتطبيق</a></li><li><a href="#comfort">أثناء اللعب</a></li><li><a href="#actions">قائمة ⋮ لكل تطبيق</a></li><li><a href="#report">تقرير التزييف</a></li><li><a href="#devices">الأجهزة</a></li><li><a href="#settings">الإعدادات</a></li></ul></nav>
+  </div>
+
+    <section class="gsec" id="start">
+      <div class="gsec__head"><h2>ابدأ من هنا</h2><p class="lead">المكتبة ← الحزم ← إضافة. كل ما تضبطه يسري على ذلك التطبيق فقط.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/packages.webp"><img src="../../assets/shots/packages.webp" alt="COPG Next WebUI: ابدأ من هنا" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="start-1">
+          <h3>ملف الجهاز</h3>
+          <dl><div><dt>ما فائدته</dt><dd>اختر الهاتف الذي يعتقد التطبيق أنه يعمل عليه. هذا ما يجعل اللعبة تعرض الخيارات التي تخصّصها لذلك الطراز.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق العلامة والطراز والاسم الرمزي وبصمة النظام وشريحة الهاتف الذي تختاره. وإذا كان COPG Next يتضمن CPU وGPU لذلك الهاتف، فسيتفعّلان تلقائيًا.</dd></div></dl>
+        </article>
+        <article class="opt" id="start-2">
+          <h3>النوع: جهاز</h3>
+          <dl><div><dt>ما فائدته</dt><dd>الوضع العادي، وفيه كل الخيارات متاحة.</dd></div><div><dt>كيف يعمل</dt><dd>يحصل التطبيق على ملف جهاز إضافةً إلى كل ما تفعّله أدناه.</dd></div></dl>
+        </article>
+        <article class="opt" id="start-3">
+          <h3>النوع: تزييف CPU</h3>
+          <dl><div><dt>ما فائدته</dt><dd>تغيير المعالج فقط وترك طراز الهاتف كما هو.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق ملف ‎/proc/cpuinfo‎ مختلفًا، ويبقى كل شيء آخر حقيقيًا.</dd></div></dl>
+        </article>
+        <article class="opt" id="start-4">
+          <h3>النوع: حظر تزييف CPU</h3>
+          <dl><div><dt>ما فائدته</dt><dd>للبنوك والتطبيقات الحساسة التي يجب أن ترى معالجك الحقيقي.</dd></div><div><dt>كيف يعمل</dt><dd>يحرص COPG Next على ألّا يصل أي CPU مزيّف إلى ذلك التطبيق.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="hardware">
+      <div class="gsec__head"><h2>العتاد</h2><p class="lead">ما يعتقده التطبيق عن قوة هاتفك. سرعتك الحقيقية لا تتغير.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/hardware.webp"><img src="../../assets/shots/hardware.webp" alt="COPG Next WebUI: العتاد" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="hardware-1">
+          <h3>انتحال المعالج <code dir="ltr">cpu=</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>للألعاب التي تنظر إلى المعالج لتحديد الرسومات أو FPS.</dd></div><div><dt>كيف يعمل</dt><dd>يفتح التطبيق ‎/proc/cpuinfo‎ فيجد أنوية الشريحة التي اخترتها، منسوخة من هاتف حقيقي. لا يراها إلا ذلك التطبيق.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-2">
+          <h3>تزييف GPU ‏(GPU Spoof) <code dir="ltr">gpu=</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>للألعاب التي تفعّل الإعدادات وفق قائمة من معالجات GPU.</dd></div><div><dt>كيف يعمل</dt><dd>عندما تسأل اللعبة عن معالج الرسوم عبر OpenGL أو Vulkan، تحصل على الاسم والشركة المصنّعة وإصدار التعريف التي اخترتها. إذا لاحظت تشوهات في الرسومات فأوقف الخيار: ربما تستخدم اللعبة ميزات لا يملكها GPU الحقيقي لديك.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-3">
+          <h3>الشريحة في ملفات النظام (/sys) <code dir="ltr">sysfs</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>للألعاب التي لا تسأل Android، بل تقرأ الشريحة مباشرةً من ملفات الهاتف.</dd></div><div><dt>كيف يعمل</dt><dd>تتطابق هذه الملفات (طراز GPU ورقم الشريحة ونوع الأنوية وسرعتها القصوى) مع CPU وGPU اللذين اخترتهما. فعّلهما أولًا. هذا الخيار متوقف افتراضيًا.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-4">
+          <h3>تزييف الشاشة (Display Spoof) <code dir="ltr">refresh= · dpi=</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>للألعاب التي تحدّ FPS وفق ما تظن أن شاشتك قادرة عليه.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق معدل التحديث (Hz) والكثافة (DPI) اللذين تكتبهما. تحتفظ شاشتك بمعدلها الحقيقي. اترك الحقل فارغًا للإبقاء على القيمة الحقيقية.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-5">
+          <h3>تزييف شاشة HDR <code dir="ltr">hdr</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>لجعل اللعبة تُظهر خيار HDR.</dd></div><div><dt>كيف يعمل</dt><dd>تخبر الشاشة التطبيق أنها تدعم HDR10 وHLG والألوان الواسعة. الشاشة التي لا تدعم HDR لن تعرض المدى الإضافي.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-6">
+          <h3>تزييف حجم الذاكرة <code dir="ltr">ram=</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>للألعاب التي تختار مستوى الجودة حسب حجم الذاكرة.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق الحجم الذي تختاره، من 4 إلى 32 غيغابايت، في Android وفي ‎/proc/meminfo‎. لن تكسب ذاكرة إضافية: اختيار حجم أكبر بكثير مما لديك قد يؤدي إلى إغلاق لعبة ثقيلة.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-7">
+          <h3>إخفاء الخنق الحراري <code dir="ltr">nothermal</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>لمنع اللعبة من خفض FPS أو الرسومات عندما تلاحظ ارتفاع الحرارة.</dd></div><div><dt>كيف يعمل</dt><dd>يرى التطبيق هاتفًا باردًا دائمًا. يحتفظ النظام بحمايته الخاصة، لكن قد ترتفع حرارة الهاتف أكثر.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-8">
+          <h3>وضع الألعاب: الأداء <code dir="ltr">gamemode</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>للألعاب التي تقدّم المزيد عندما يكون Android في وضع الأداء.</dd></div><div><dt>كيف يعمل</dt><dd>يجيب وضع الألعاب في Android ذلك التطبيق بأنه في وضع «الأداء». لا يرفع ذلك سرعة CPU أو GPU.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-9">
+          <h3>حظر CPU <code dir="ltr">blocked</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>الإبقاء على المعالج الحقيقي لهذا التطبيق، كتطبيق بنك مثلًا.</dd></div><div><dt>كيف يعمل</dt><dd>هو عكس تزييف CPU، لذا لا يمكن تفعيل سوى واحد منهما.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="ids">
+      <div class="gsec__head"><h2>المعرّفات</h2><p class="lead">أرقام تستخدمها التطبيقات للتعرّف على هاتفك.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/editor.webp"><img src="../../assets/shots/editor.webp" alt="COPG Next WebUI: المعرّفات" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="ids-1">
+          <h3>تزييف Android ID <code dir="ltr">aid</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>كي لا يتعرّف التطبيق على هذا الهاتف من خلال Android ID.</dd></div><div><dt>كيف يعمل</dt><dd>يحصل التطبيق على معرّف آخر ثابت له دائمًا ومختلف من تطبيق إلى آخر. يمكنك أيضًا كتابة معرّف محدد.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-2">
+          <h3>تزييف Boot ID ‏(Spoof Boot ID) <code dir="ltr">bootid</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>ينشئ Android رقمًا عند كل إعادة تشغيل، وتستخدمه بعض التطبيقات لتتبّعك.</dd></div><div><dt>كيف يعمل</dt><dd>اختر ثابت (Stable) لرقم خاص بكل تطبيق، أو جديد عند كل تشغيل (New each start) كأن الهاتف أُعيد تشغيله، أو محدد (Fixed) لرقم من اختيارك.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-3">
+          <h3>تزييف GSF ID ‏(GSF ID Spoof) <code dir="ltr">gsf</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>إخفاء المعرّف الذي تمنحه خدمات Google لهاتفك.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق رقمًا آخر. كثير من التطبيقات الحديثة لا يمكنها قراءته أصلًا.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-4">
+          <h3>تزييف معرّف الإعلانات (Spoof Advertising ID) <code dir="ltr">gaid</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>كي لا تتمكن الإعلانات من ربط هذا التطبيق بغيره.</dd></div><div><dt>كيف يعمل</dt><dd>يحصل التطبيق على معرّف إعلانات خاص به. إذا أوقفت تخصيص الإعلانات في Android، فسيظل يرى أصفارًا.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-5">
+          <h3>تزييف Widevine ‏(Widevine Spoof) <code dir="ltr">drm</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>للتطبيقات التي تفحص مستوى حماية الفيديو (L1 أو L2 أو L3) أو معرّفه.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق المستوى والمعرّفات التي تختارها. تتحقق خدمات الفيديو من المستوى الحقيقي على خوادمها، لذا لا يفتح هذا الخيار جودة HD.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-6">
+          <h3>تزييف IMEI وIMSI وICCID ‏(IMEI, IMSI &amp; ICCID Spoof) <code dir="ltr">imei= · imsi= · iccid=</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>إخفاء أرقام هاتفك وشريحة SIM.</dd></div><div><dt>كيف يعمل</dt><dd>يتلقى التطبيق الأرقام التي تكتبها أو تولّدها. منذ Android 10 لا تستطيع التطبيقات العادية قراءتها، لذا لا يهم هذا الخيار إلا مع التطبيقات ذات الأذونات الخاصة.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-7">
+          <h3>تزييف عنوان MAC ‏(MAC Address Spoof) <code dir="ltr">wifimac= · btmac=</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>إخفاء عنوان Wi‑Fi وBluetooth في هاتفك.</dd></div><div><dt>كيف يعمل</dt><dd>يرى التطبيق العناوين التي تكتبها أو تولّدها. اتصالك الحقيقي لا يتغير.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="network">
+      <div class="gsec__head"><h2>شريحة SIM والمكان والشبكة</h2><p class="lead">أين يعتقد التطبيق أنك موجود وكيف تتصل.</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="network-1">
+          <h3>شريحة SIM / المشغّل</h3>
+          <dl><div><dt>ما فائدته</dt><dd>كي يرى التطبيق مشغّلًا وبلدًا غير مشغّلك وبلدك.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق المشغّل الذي تختاره من القائمة. وإن لم تكن لديك شريحة SIM فيمكنه رؤية شريحة افتراضية. لا يمنحك ذلك إشارة ولا بيانات.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-2">
+          <h3>الموقع</h3>
+          <dl><div><dt>ما فائدته</dt><dd>كي يراك التطبيق في مكان آخر.</dd></div><div><dt>كيف يعمل</dt><dd>اختر بلدًا ومدينة أو نقطة على الخريطة. يشمل ذلك أيضًا التطبيقات التي تحدد موقعك عبر خدمات Google Play. يبقى بإمكان الخادم رؤية عنوان IP الخاص بك.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-3">
+          <h3>المنطقة</h3>
+          <dl><div><dt>ما فائدته</dt><dd>فتح تطبيق بلغة أخرى أو بمنطقة زمنية أخرى.</dd></div><div><dt>كيف يعمل</dt><dd>ذلك التطبيق وحده يقرأ اللغة والمنطقة الزمنية اللتين تختارهما. يبقى Android على إعداداتك.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-4">
+          <h3>تزييف برج الاتصال (Cell Tower Spoof) <code dir="ltr">cell=</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>للتطبيقات التي تستنتج مكانك من برج الهاتف.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق أرقام البرج التي تكتبها. يحتاج إلى شريحة SIM تعمل، لأنه يغيّر فقط برجًا موجودًا بالفعل.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-5">
+          <h3>وكيل لهذا التطبيق (Proxy for This App) <code dir="ltr">proxy=</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>تمرير تطبيق واحد عبر وكيل دون المساس بالبقية.</dd></div><div><dt>كيف يعمل</dt><dd>اكتب الخادم:المنفذ. التطبيقات التي تستخدم اتصال Android العادي تلتزم به، لكن كثيرًا من الألعاب تستخدم شبكتها الخاصة وتتجاهله.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-6">
+          <h3>إخفاء VPN ‏(Hide VPN) <code dir="ltr">hidevpn</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>للتطبيقات التي ترفض العمل مع VPN.</dd></div><div><dt>كيف يعمل</dt><dd>لا يرى التطبيق VPN، لكن بياناته تظل تمر عبره.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="system">
+      <div class="gsec__head"><h2>النظام والتطبيق</h2><p class="lead">تفاصيل أدق تفحصها بعض التطبيقات.</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="system-1">
+          <h3>تزييف خصائص COW <code dir="ltr">cow</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>للألعاب المكتوبة بشيفرة أصلية (native) والتي ما زالت تتعرّف على هاتفك الحقيقي.</dd></div><div><dt>كيف يعمل</dt><dd>يغيّر أيضًا خصائص النظام، بما فيها منصة الشريحة، في نسخة خاصة بذلك التطبيق. وهو أفضل مكمّل لملف الجهاز.</dd></div></dl>
+        </article>
+        <article class="opt" id="system-2">
+          <h3>إخفاء خيارات المطوّر (Hide Developer Options) <code dir="ltr">hidedev</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>للتطبيقات التي تعترض على تصحيح أخطاء USB.</dd></div><div><dt>كيف يعمل</dt><dd>يرى ذلك التطبيق خيارات المطوّر وتصحيح الأخطاء متوقفة. وتبقى مفعّلة في إعداداتك.</dd></div></dl>
+        </article>
+        <article class="opt" id="system-3">
+          <h3>إخفاء الموقع الوهمي (Mock Location Hide) <code dir="ltr">mock</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>إذا كنت تستخدم تطبيق GPS وهميًا ويكتشفه تطبيق آخر.</dd></div><div><dt>كيف يعمل</dt><dd>تصل المواقع دون علامة «وهمي».</dd></div></dl>
+        </article>
+        <article class="opt" id="system-4">
+          <h3>تزييف مصدر التثبيت من Play ‏(Fake Play Install Source) <code dir="ltr">playsrc</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>للتطبيقات التي تشترط تثبيتها من متجر Play.</dd></div><div><dt>كيف يعمل</dt><dd>يقرأ التطبيق أن متجر Play هو الذي ثبّته. لا يتجاوز ذلك عمليات التحقق التي تتم على خادم.</dd></div></dl>
+        </article>
+        <article class="opt" id="system-5">
+          <h3>السماح بلقطات الشاشة (Allow Screenshots) <code dir="ltr">allowss</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>لالتقاط صور الشاشة أو تسجيلها في التطبيقات التي تمنع ذلك.</dd></div><div><dt>كيف يعمل</dt><dd>يُتجاهل طلب التطبيق منع الالتقاط. قد يظهر الفيديو المحمي أسود رغم ذلك.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="comfort">
+      <div class="gsec__head"><h2>أثناء اللعب</h2><p class="lead">هذه الخيارات تؤثر على الهاتف كله، لكن فقط ما دامت اللعبة مفتوحة. تعود إعداداتك عند الخروج.</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="comfort-1">
+          <h3>عدم الإزعاج <code dir="ltr">dnd</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>لا مكالمات ولا إشعارات في منتصف المباراة.</dd></div><div><dt>كيف يعمل</dt><dd>يفعّل وضع عدم الإزعاج عند فتح اللعبة ويعيد وضعك السابق عند الخروج.</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-2">
+          <h3>تعطيل السطوع التلقائي <code dir="ltr">dab</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>كي لا تخفت الشاشة أو تسطع من تلقاء نفسها.</dd></div><div><dt>كيف يعمل</dt><dd>يبقي السطوع الحالي ثم يعيد الوضع التلقائي بعد ذلك.</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-3">
+          <h3>إبقاء الشاشة مضاءة <code dir="ltr">kso</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>كي لا تنطفئ الشاشة إذا لم تلمسها.</dd></div><div><dt>كيف يعمل</dt><dd>تتوقف مهلة إطفاء الشاشة مؤقتًا ما دامت اللعبة مفتوحة.</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-4">
+          <h3>تعطيل التسجيل <code dir="ltr">nolog</code></h3>
+          <dl><div><dt>ما فائدته</dt><dd>تخفيف العبء قليلًا عن CPU أثناء اللعب.</dd></div><div><dt>كيف يعمل</dt><dd>يوقف سجل النظام مؤقتًا ويعيد تشغيله عند الخروج. أوقف هذا الخيار إذا أردت استخدام تقرير التزييف.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="actions">
+      <div class="gsec__head"><h2>قائمة ⋮ لكل تطبيق</h2><p class="lead">المكتبة ← الحزم ← ⋮ في أي تطبيق.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/actions.webp"><img src="../../assets/shots/actions.webp" alt="COPG Next WebUI: قائمة ⋮ لكل تطبيق" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="actions-1">
+          <h3>تعديل الملف الشخصي (Edit profile)</h3>
+          <dl><div><dt>ما فائدته</dt><dd>تغيير جهاز التطبيق أو خياراته.</dd></div><div><dt>كيف يعمل</dt><dd>يفتح المحرّر. تُطبَّق التغييرات عند تشغيل التطبيق في المرة التالية.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-2">
+          <h3>نسخ الإعدادات إلى تطبيق آخر</h3>
+          <dl><div><dt>ما فائدته</dt><dd>ضبط عدة ألعاب بالطريقة نفسها دون تكرار كل خطوة.</dd></div><div><dt>كيف يعمل</dt><dd>اختر التطبيق الآخر فيحصل على الجهاز والخيارات نفسها. لا يُنسخ IMEI ولا عناوين MAC ولا المعرّفات المحددة.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-3">
+          <h3>تقرير التزييف</h3>
+          <dl><div><dt>ما فائدته</dt><dd>معرفة ما إذا كان كل شيء يعمل فعلًا، والسبب إن لم يكن كذلك.</dd></div><div><dt>كيف يعمل</dt><dd>راجع القسم أدناه.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-4">
+          <h3>إعادة التشغيل بالملف الشخصي (Relaunch with profile)</h3>
+          <dl><div><dt>ما فائدته</dt><dd>تطبيق ما غيّرته للتو.</dd></div><div><dt>كيف يعمل</dt><dd>يغلق التطبيق تمامًا ثم يفتحه من جديد.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-5">
+          <h3>إيقاف إجباري (Force stop)</h3>
+          <dl><div><dt>ما فائدته</dt><dd>إغلاق التطبيق تمامًا.</dd></div><div><dt>كيف يعمل</dt><dd>مثل زر Android نفسه.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-6">
+          <h3>معلومات التطبيق (App info)</h3>
+          <dl><div><dt>ما فائدته</dt><dd>الانتقال إلى إعدادات التطبيق في Android.</dd></div><div><dt>كيف يعمل</dt><dd>يفتح شاشة النظام: الأذونات والتخزين والبطارية.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-7">
+          <h3>مسح البيانات (Clear data)</h3>
+          <dl><div><dt>ما فائدته</dt><dd>جعل التطبيق يبدأ من الصفر، مثلًا إذا كان قد حفظ GPU الحقيقي لديك.</dd></div><div><dt>كيف يعمل</dt><dd>يحذف تسجيلات الدخول والبيانات المحفوظة محليًا وذاكرة التخزين المؤقت. يطلب التأكيد أولًا، ولا يمكن التراجع عنه.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-8">
+          <h3>إلغاء التثبيت (Uninstall)</h3>
+          <dl><div><dt>ما فائدته</dt><dd>إزالة التطبيق من الهاتف.</dd></div><div><dt>كيف يعمل</dt><dd>يطلب التأكيد أولًا. يبقى ملف COPG الخاص به في القائمة.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-9">
+          <h3>إزالة من القائمة (Remove from list)</h3>
+          <dl><div><dt>ما فائدته</dt><dd>العودة إلى الوضع الطبيعي في ذلك التطبيق.</dd></div><div><dt>كيف يعمل</dt><dd>يتوقف COPG Next عن التدخل فيه بدءًا من تشغيله التالي. ويبقى التطبيق مثبّتًا.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="report">
+      <div class="gsec__head"><h2>تقرير التزييف</h2><p class="lead">يفتح التطبيق لبضع ثوانٍ ويعرض ما يتلقاه.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/report.webp"><img src="../../assets/shots/report.webp" alt="COPG Next WebUI: تقرير التزييف" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="report-1">
+          <h3>COPG في هذا التطبيق</h3>
+          <dl><div><dt>ما فائدته</dt><dd>التأكد من أن الوحدة دخلت إلى التطبيق.</dd></div><div><dt>كيف يعمل</dt><dd>إذا فشل هذا الجزء، فالسبب عادةً أن Zygisk متوقف أو أن وحدة أخرى تتدخل.</dd></div></dl>
+        </article>
+        <article class="opt" id="report-2">
+          <h3>الجهاز والشريحة وCPU وGPU</h3>
+          <dl><div><dt>ما فائدته</dt><dd>معرفة ما إذا كان التطبيق يقرأ القيم التي اخترتها.</dd></div><div><dt>كيف يعمل</dt><dd>يظهر كل جزء: مطبّق أو جزئيًا أو غير مطبّق، مع القيمة التي يراها التطبيق بجانب قيمتك الحقيقية.</dd></div></dl>
+        </article>
+        <article class="opt" id="report-3">
+          <h3>ملفات النظام</h3>
+          <dl><div><dt>ما فائدته</dt><dd>فحص ‎/sys‎ و‎/proc/meminfo‎.</dd></div><div><dt>كيف يعمل</dt><dd>يحصي عدد الملفات التي تطابق الملف الشخصي.</dd></div></dl>
+        </article>
+        <article class="opt" id="report-4">
+          <h3>التقارير المحفوظة</h3>
+          <dl><div><dt>ما فائدته</dt><dd>المقارنة بين ما قبل التغيير وما بعده.</dd></div><div><dt>كيف يعمل</dt><dd>تُحفظ آخر خمسة تقارير لكل تطبيق، ويخبرك بما تغيّر.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="devices">
+      <div class="gsec__head"><h2>الأجهزة</h2><p class="lead">المكتبة ← الأجهزة: الهواتف التي يمكنك الاختيار منها.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/devices.webp"><img src="../../assets/shots/devices.webp" alt="COPG Next WebUI: الأجهزة" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="devices-1">
+          <h3>إضافة</h3>
+          <dl><div><dt>ما فائدته</dt><dd>إنشاء هاتف غير موجود في القائمة.</dd></div><div><dt>كيف يعمل</dt><dd>تملأ الطراز والشركة المصنّعة والبصمة. وما تتركه فارغًا يبقى حقيقيًا.</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-2">
+          <h3>تعديل ✎</h3>
+          <dl><div><dt>ما فائدته</dt><dd>تعديل بيانات هاتف.</dd></div><div><dt>كيف يعمل</dt><dd>يصل التغيير إلى كل تطبيق يستخدمه.</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-3">
+          <h3>المشاركة والاستيراد</h3>
+          <dl><div><dt>ما فائدته</dt><dd>إرسال هاتف إلى صديق أو إلى هاتفك الآخر.</dd></div><div><dt>كيف يعمل</dt><dd>يحفظ ملفًا دون أرقام تسلسلية ولا Android ID، ويقرؤه خيار الاستيراد.</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-4">
+          <h3>محتوى جديد</h3>
+          <dl><div><dt>ما فائدته</dt><dd>الحصول على هواتف وألعاب وCPU وGPU جديدة دون تحديث الوحدة.</dd></div><div><dt>كيف يعمل</dt><dd>تعرض WebUI كل عنصر جديد باسمه، والقرار لك. وإذا صُحّحت بيانات هاتف، فستعرض عليك التغيير.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="settings">
+      <div class="gsec__head"><h2>الإعدادات</h2><p class="lead">لوحة التحكم نفسها.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/settings.webp"><img src="../../assets/shots/settings.webp" alt="COPG Next WebUI: الإعدادات" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="settings-1">
+          <h3>المظهر ولون التمييز</h3>
+          <dl><div><dt>ما فائدته</dt><dd>جعل WebUI بالشكل الذي يعجبك.</dd></div><div><dt>كيف يعمل</dt><dd>فاتح أو داكن أو AMOLED أو تلقائي، مع 13 لونًا إضافةً إلى لونك الخاص.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-2">
+          <h3>حركة الافتتاح</h3>
+          <dl><div><dt>ما فائدته</dt><dd>تشغيل الشعار ثلاثي الأبعاد أو إيقافه.</dd></div><div><dt>كيف يعمل</dt><dd>عند إيقافها تُفتح WebUI مباشرةً. ويمكن أيضًا تخطيها بلمسة.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-3">
+          <h3>اللغة وملء الشاشة</h3>
+          <dl><div><dt>ما فائدته</dt><dd>تغيير اللغة أو إخفاء أشرطة النظام.</dd></div><div><dt>كيف يعمل</dt><dd>ثماني لغات. يُطبَّق فورًا.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-4">
+          <h3>سجلات التصحيح</h3>
+          <dl><div><dt>ما فائدته</dt><dd>رؤية تفاصيل أكثر في وحدة التحكم (console) عندما يفشل شيء ما.</dd></div><div><dt>كيف يعمل</dt><dd>اتركه متوقفًا في الاستخدام العادي.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-5">
+          <h3>البحث عن محتوى جديد</h3>
+          <dl><div><dt>ما فائدته</dt><dd>إعلامك عند توفر هواتف أو ألعاب جديدة.</dd></div><div><dt>كيف يعمل</dt><dd>يبحث من وقت لآخر عندما تفتح WebUI. أما «تحقّق الآن» فيبحث فورًا.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-6">
+          <h3>عمليات التكامل (Integrations)</h3>
+          <dl><div><dt>ما فائدته</dt><dd>التأكد من أن root وZygisk والمحرك تعمل جيدًا.</dd></div><div><dt>كيف يعمل</dt><dd>يعرض حالة كل منها وإصداره.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-7">
+          <h3>النسخ الاحتياطي والمزامنة</h3>
+          <dl><div><dt>ما فائدته</dt><dd>كي لا تفقد ملفاتك الشخصية.</dd></div><div><dt>كيف يعمل</dt><dd>صدّر إعداداتك واستوردها. كما تُحفظ آخر عشر نسخ تلقائيًا.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-8">
+          <h3>تصدير تقرير الأخطاء (Export bug report)</h3>
+          <dl><div><dt>ما فائدته</dt><dd>طلب المساعدة مع كل ما يلزم.</dd></div><div><dt>كيف يعمل</dt><dd>ينشئ ملفًا يضم السجلات والإعدادات. راجعه قبل مشاركته، فهو يحتوي على قائمة تطبيقاتك.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+  <p class="note">لقطات شاشة من v0.1.0 على هاتف Redmi Note 13. تتوفر WebUI بـ8 لغات، وتظهر أسماء الخيارات هنا كما هي في الوحدة.</p>
+</main>
+
+<footer class="foot">
+  <p><span data-i18n="foot">‏COPG Next نسخة متفرعة من COPG لـ Alireza Parsi. للحصول على كل الميزات الأصلية، ادعمه بترخيص COPG PRO الرسمي.</span> <a href="https://github.com/AlirezaParsi/COPG">COPG</a> · <a href="https://vendors.copg.my">COPG PRO</a></p>
+  <p>Apache-2.0 · <a href="https://github.com/kevxngg/COPG-Next">github.com/kevxngg/COPG-Next</a></p>
+</footer>
+<script src="../../tour-i18n.js?v=1"></script>
+<script src="../../i18n.js?v=6"></script>
+<script src="../../main.js?v=4"></script>
+</body>
+</html>

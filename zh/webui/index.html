@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="zh" dir="ltr" data-page-lang="zh" data-guide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WebUI 指南：逐项说明每个选项 — COPG Next</title>
+<meta name="description" content="每个选项的用途和工作方式，顺序与模块中一致。除非另有说明，所有设置都只对你选择的应用生效。">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:title" content="WebUI 指南：逐项说明每个选项 — COPG Next">
+<meta property="og:description" content="每个选项的用途和工作方式，顺序与模块中一致。除非另有说明，所有设置都只对你选择的应用生效。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="COPG Next">
+<meta property="og:url" content="https://kevxngg.github.io/copg-next-site/zh/webui/">
+<meta property="og:image" content="https://kevxngg.github.io/copg-next-site/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kevxngg.github.io/copg-next-site/zh/webui/">
+<link rel="alternate" hreflang="en" href="https://kevxngg.github.io/copg-next-site/webui/">
+<link rel="alternate" hreflang="es" href="https://kevxngg.github.io/copg-next-site/es/webui/">
+<link rel="alternate" hreflang="pt" href="https://kevxngg.github.io/copg-next-site/pt/webui/">
+<link rel="alternate" hreflang="fr" href="https://kevxngg.github.io/copg-next-site/fr/webui/">
+<link rel="alternate" hreflang="de" href="https://kevxngg.github.io/copg-next-site/de/webui/">
+<link rel="alternate" hreflang="ru" href="https://kevxngg.github.io/copg-next-site/ru/webui/">
+<link rel="alternate" hreflang="ar" href="https://kevxngg.github.io/copg-next-site/ar/webui/">
+<link rel="alternate" hreflang="hi" href="https://kevxngg.github.io/copg-next-site/hi/webui/">
+<link rel="alternate" hreflang="id" href="https://kevxngg.github.io/copg-next-site/id/webui/">
+<link rel="alternate" hreflang="zh" href="https://kevxngg.github.io/copg-next-site/zh/webui/">
+<link rel="alternate" hreflang="ja" href="https://kevxngg.github.io/copg-next-site/ja/webui/">
+<link rel="alternate" hreflang="ko" href="https://kevxngg.github.io/copg-next-site/ko/webui/">
+<link rel="alternate" hreflang="x-default" href="https://kevxngg.github.io/copg-next-site/webui/">
+<link rel="icon" href="../../assets/logo.svg?v=3" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=5">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <video class="bg__video" src="../../assets/bg.mp4" autoplay muted loop playsinline preload="auto"></video>
+  <div class="bg__shade"></div>
+</div>
+
+<header class="nav">
+  <a class="nav__brand" href="../#top"><img src="../../assets/logo.svg?v=3" alt="" width="28" height="28">COPG Next</a>
+  <nav class="nav__links">
+    <a href="../#how" data-i18n="nav_how">工作原理</a>
+    <a href="../#features" data-i18n="nav_features">功能</a>
+    <a href="./" data-i18n="nav_tour">WebUI 指南</a>
+    <a href="../#install" data-i18n="nav_install">安装</a>
+    <a href="../#faq" data-i18n="nav_faq">常见问题</a>
+  </nav>
+  <div class="lang">
+    <button class="lang__btn" id="lang" type="button" aria-haspopup="listbox" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span class="lang__cur"></span>
+      <svg class="lang__chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <ul class="lang__menu" hidden role="listbox" tabindex="-1" data-i18n-label="lang_label" aria-label="Language"></ul>
+  </div>
+  <a class="btn btn--small" href="https://github.com/kevxngg/COPG-Next/releases/latest" data-i18n="nav_download">下载</a>
+</header>
+
+<main id="top">
+  <div class="guide__top">
+    <a class="guide__back" href="../">← 返回主页</a>
+    <h1>WebUI 指南：逐项说明每个选项</h1>
+    <p class="lead">每个选项的用途和工作方式，顺序与模块中一致。除非另有说明，所有设置都只对你选择的应用生效。</p>
+    <nav aria-label="目录"><ul class="toc"><li><a href="#start">从这里开始</a></li><li><a href="#hardware">硬件</a></li><li><a href="#ids">标识符</a></li><li><a href="#network">SIM 卡、位置与网络</a></li><li><a href="#system">系统与应用</a></li><li><a href="#comfort">游戏时</a></li><li><a href="#actions">每个应用的 ⋮ 菜单</a></li><li><a href="#report">伪装报告</a></li><li><a href="#devices">设备</a></li><li><a href="#settings">设置</a></li></ul></nav>
+  </div>
+
+    <section class="gsec" id="start">
+      <div class="gsec__head"><h2>从这里开始</h2><p class="lead">库 → 应用包 → 添加。你的所有设置都只对该应用生效。</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/packages.webp"><img src="../../assets/shots/packages.webp" alt="COPG Next WebUI: 从这里开始" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="start-1">
+          <h3>设备配置</h3>
+          <dl><div><dt>有什么用</dt><dd>选择让应用以为自己运行在哪款手机上。游戏正是因此才会提供它为该机型保留的选项。</dd></div><div><dt>如何工作</dt><dd>应用读取到的是你所选手机的品牌、型号、代号、系统指纹和芯片。如果 COPG Next 自带该手机的 CPU 和 GPU，它们会自动启用。</dd></div></dl>
+        </article>
+        <article class="opt" id="start-2">
+          <h3>类型：设备</h3>
+          <dl><div><dt>有什么用</dt><dd>普通模式，所有选项都可用。</dd></div><div><dt>如何工作</dt><dd>应用会获得一个设备配置，以及你在下方开启的所有选项。</dd></div></dl>
+        </article>
+        <article class="opt" id="start-3">
+          <h3>类型：CPU 伪装</h3>
+          <dl><div><dt>有什么用</dt><dd>只更换处理器，手机型号保持不变。</dd></div><div><dt>如何工作</dt><dd>应用读取到的是另一份 /proc/cpuinfo，其他一切都是真实的。</dd></div></dl>
+        </article>
+        <article class="opt" id="start-4">
+          <h3>类型：屏蔽 CPU 伪装</h3>
+          <dl><div><dt>有什么用</dt><dd>适用于必须看到真实处理器的银行类和敏感应用。</dd></div><div><dt>如何工作</dt><dd>COPG Next 会确保该应用不会收到任何伪造的 CPU 信息。</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="hardware">
+      <div class="gsec__head"><h2>硬件</h2><p class="lead">应用所认为的手机性能。手机的真实速度不会改变。</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/hardware.webp"><img src="../../assets/shots/hardware.webp" alt="COPG Next WebUI: 硬件" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="hardware-1">
+          <h3>伪装 CPU <code dir="ltr">cpu=</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于根据处理器决定画质或 FPS 的游戏。</dd></div><div><dt>如何工作</dt><dd>应用打开 /proc/cpuinfo 时，看到的是你所选芯片的核心信息，这些信息复制自真实手机。只有该应用能看到。</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-2">
+          <h3>GPU 伪装 (GPU Spoof) <code dir="ltr">gpu=</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于按 GPU 名单开放设置的游戏。</dd></div><div><dt>如何工作</dt><dd>游戏通过 OpenGL 或 Vulkan 查询显卡时，得到的是你选择的名称、厂商和驱动版本。如果出现画面异常，请关闭此项：游戏可能正在使用你的真实 GPU 不具备的功能。</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-3">
+          <h3>系统文件中的芯片 (/sys) <code dir="ltr">sysfs</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于不询问 Android，而是直接从手机文件中读取芯片信息的游戏。</dd></div><div><dt>如何工作</dt><dd>这些文件（GPU 型号、芯片编号、核心类型和最高频率）会与你选择的 CPU 和 GPU 保持一致。请先开启 CPU 和 GPU 伪装。此项默认关闭。</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-4">
+          <h3>屏幕伪装 (Display Spoof) <code dir="ltr">refresh= · dpi=</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于按照自己认定的屏幕能力来限制 FPS 的游戏。</dd></div><div><dt>如何工作</dt><dd>应用读取到的是你填写的刷新率（Hz）和密度（DPI）。屏幕的真实刷新率不变。某一项留空则保留真实值。</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-5">
+          <h3>伪装 HDR 屏幕 <code dir="ltr">hdr</code></h3>
+          <dl><div><dt>有什么用</dt><dd>让游戏显示 HDR 选项。</dd></div><div><dt>如何工作</dt><dd>屏幕会告诉应用自己支持 HDR10、HLG 和广色域。没有 HDR 的屏幕无法呈现额外的亮度和色彩范围。</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-6">
+          <h3>伪装内存大小 <code dir="ltr">ram=</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于根据内存大小选择画质档位的游戏。</dd></div><div><dt>如何工作</dt><dd>应用在 Android 和 /proc/meminfo 中读取到的都是你选择的总容量，范围为 4 到 32 GB。内存并不会真的增加：如果选择的容量远超实际，大型游戏可能会闪退。</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-7">
+          <h3>隐藏温控降频 <code dir="ltr">nothermal</code></h3>
+          <dl><div><dt>有什么用</dt><dd>避免游戏在察觉发热时降低 FPS 或画质。</dd></div><div><dt>如何工作</dt><dd>应用看到的手机始终是凉的。系统自身的保护仍然有效，但手机可能会更热。</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-8">
+          <h3>游戏模式：性能 <code dir="ltr">gamemode</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于在 Android 性能模式下会提供更多选项的游戏。</dd></div><div><dt>如何工作</dt><dd>Android 的游戏模式会向该应用回答“性能”。它不会提高 CPU 或 GPU 的速度。</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-9">
+          <h3>屏蔽 CPU <code dir="ltr">blocked</code></h3>
+          <dl><div><dt>有什么用</dt><dd>让该应用看到真实的处理器，例如银行应用。</dd></div><div><dt>如何工作</dt><dd>它与 CPU 伪装正好相反，因此两者只能开启一个。</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="ids">
+      <div class="gsec__head"><h2>标识符</h2><p class="lead">应用用来识别你手机的各种号码。</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/editor.webp"><img src="../../assets/shots/editor.webp" alt="COPG Next WebUI: 标识符" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="ids-1">
+          <h3>伪装 Android ID <code dir="ltr">aid</code></h3>
+          <dl><div><dt>有什么用</dt><dd>避免应用通过 Android ID 认出这部手机。</dd></div><div><dt>如何工作</dt><dd>应用会得到另一个 ID：对同一应用始终不变，不同应用则各不相同。你也可以填写指定的 ID。</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-2">
+          <h3>伪装 Boot ID (Spoof Boot ID) <code dir="ltr">bootid</code></h3>
+          <dl><div><dt>有什么用</dt><dd>Android 每次重启都会生成一个号码，有些应用会用它来跟踪你。</dd></div><div><dt>如何工作</dt><dd>可选择“固定不变”（Stable，每个应用一个）、“每次启动更换”（New each start，就像手机刚重启过）或“自定义”（Fixed，使用你自己填写的值）。</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-3">
+          <h3>GSF ID 伪装 (GSF ID Spoof) <code dir="ltr">gsf</code></h3>
+          <dl><div><dt>有什么用</dt><dd>隐藏 Google 服务分配给你手机的 ID。</dd></div><div><dt>如何工作</dt><dd>应用读取到的是另一个号码。许多新应用根本无法读取它。</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-4">
+          <h3>伪装广告 ID (Spoof Advertising ID) <code dir="ltr">gaid</code></h3>
+          <dl><div><dt>有什么用</dt><dd>避免广告把这个应用与其他应用关联起来。</dd></div><div><dt>如何工作</dt><dd>该应用会得到自己专属的广告 ID。如果你在 Android 中关闭了广告个性化，它看到的仍然全是零。</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-5">
+          <h3>Widevine 伪装 (Widevine Spoof) <code dir="ltr">drm</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于会检查视频保护级别（L1、L2 或 L3）或其 ID 的应用。</dd></div><div><dt>如何工作</dt><dd>应用读取到的是你选择的级别和 ID。视频服务会在自己的服务器上验证真实级别，因此它无法解锁高清画质。</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-6">
+          <h3>IMEI、IMSI 和 ICCID 伪装 (IMEI, IMSI &amp; ICCID Spoof) <code dir="ltr">imei= · imsi= · iccid=</code></h3>
+          <dl><div><dt>有什么用</dt><dd>隐藏你的手机和 SIM 卡的号码。</dd></div><div><dt>如何工作</dt><dd>应用收到的是你填写或生成的号码。从 Android 10 起，普通应用已无法读取这些号码，因此它只对拥有特殊权限的应用有意义。</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-7">
+          <h3>MAC 地址伪装 (MAC Address Spoof) <code dir="ltr">wifimac= · btmac=</code></h3>
+          <dl><div><dt>有什么用</dt><dd>隐藏你的 Wi‑Fi 和 Bluetooth 地址。</dd></div><div><dt>如何工作</dt><dd>应用看到的是你填写或生成的地址。你的真实连接不会改变。</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="network">
+      <div class="gsec__head"><h2>SIM 卡、位置与网络</h2><p class="lead">应用认为你在哪里、以什么方式联网。</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="network-1">
+          <h3>SIM 卡 / 运营商</h3>
+          <dl><div><dt>有什么用</dt><dd>让应用看到与你实际不同的运营商和国家。</dd></div><div><dt>如何工作</dt><dd>应用读取到的是你从列表中选择的运营商。如果没有插 SIM 卡，它可以看到一张虚拟卡。这不会给你带来信号或流量。</dd></div></dl>
+        </article>
+        <article class="opt" id="network-2">
+          <h3>位置</h3>
+          <dl><div><dt>有什么用</dt><dd>让应用以为你在另一个地方。</dd></div><div><dt>如何工作</dt><dd>选择国家和城市，或在地图上选一个点。通过 Google Play 服务定位你的应用同样适用。服务器仍然可以看到你的 IP 地址。</dd></div></dl>
+        </article>
+        <article class="opt" id="network-3">
+          <h3>地区</h3>
+          <dl><div><dt>有什么用</dt><dd>用另一种语言或另一个时区打开应用。</dd></div><div><dt>如何工作</dt><dd>只有该应用会读取你选择的语言和时区。Android 系统仍使用你自己的设置。</dd></div></dl>
+        </article>
+        <article class="opt" id="network-4">
+          <h3>基站伪装 (Cell Tower Spoof) <code dir="ltr">cell=</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于通过手机基站推断你位置的应用。</dd></div><div><dt>如何工作</dt><dd>应用读取到的是你填写的基站编号。需要有一张可正常使用的 SIM 卡，因为它只能修改已经存在的基站信息。</dd></div></dl>
+        </article>
+        <article class="opt" id="network-5">
+          <h3>此应用的代理 (Proxy for This App) <code dir="ltr">proxy=</code></h3>
+          <dl><div><dt>有什么用</dt><dd>让某个应用走代理，而不影响其他应用。</dd></div><div><dt>如何工作</dt><dd>按“服务器:端口”的格式填写。使用 Android 常规连接的应用会遵守此设置；许多游戏使用自己的网络实现，会忽略它。</dd></div></dl>
+        </article>
+        <article class="opt" id="network-6">
+          <h3>隐藏 VPN (Hide VPN) <code dir="ltr">hidevpn</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于在使用 VPN 时拒绝工作的应用。</dd></div><div><dt>如何工作</dt><dd>应用看不到 VPN，但它的流量仍然经过 VPN。</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="system">
+      <div class="gsec__head"><h2>系统与应用</h2><p class="lead">部分应用会检查的细节。</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="system-1">
+          <h3>COW 属性伪装 <code dir="ltr">cow</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于用原生代码编写、仍能认出你真实手机的游戏。</dd></div><div><dt>如何工作</dt><dd>它还会在该应用专属的私有副本中修改系统属性，包括芯片平台。它是设备配置的最佳搭档。</dd></div></dl>
+        </article>
+        <article class="opt" id="system-2">
+          <h3>隐藏开发者选项 (Hide Developer Options) <code dir="ltr">hidedev</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于因 USB 调试而报错或提示的应用。</dd></div><div><dt>如何工作</dt><dd>该应用看到的开发者选项和调试都是关闭的。在你的系统设置中，它们仍然开启。</dd></div></dl>
+        </article>
+        <article class="opt" id="system-3">
+          <h3>隐藏模拟位置 (Mock Location Hide) <code dir="ltr">mock</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于你使用虚拟 GPS 应用，却被其他应用检测到的情况。</dd></div><div><dt>如何工作</dt><dd>应用收到的位置不再带有“模拟”标记。</dd></div></dl>
+        </article>
+        <article class="opt" id="system-4">
+          <h3>伪装 Play 安装来源 (Fake Play Install Source) <code dir="ltr">playsrc</code></h3>
+          <dl><div><dt>有什么用</dt><dd>适用于要求必须从 Play 商店安装的应用。</dd></div><div><dt>如何工作</dt><dd>应用读取到的安装来源是 Play 商店。它无法通过在服务器上进行的检查。</dd></div></dl>
+        </article>
+        <article class="opt" id="system-5">
+          <h3>允许截屏 (Allow Screenshots) <code dir="ltr">allowss</code></h3>
+          <dl><div><dt>有什么用</dt><dd>在禁止截屏的应用中截屏或录屏。</dd></div><div><dt>如何工作</dt><dd>应用禁止截屏的请求会被忽略。受保护的视频仍可能显示为黑屏。</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="comfort">
+      <div class="gsec__head"><h2>游戏时</h2><p class="lead">这些选项会影响整部手机，但仅在游戏打开期间。退出游戏后，你原来的设置会恢复。</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="comfort-1">
+          <h3>勿扰模式 <code dir="ltr">dnd</code></h3>
+          <dl><div><dt>有什么用</dt><dd>对局途中没有来电和通知打扰。</dd></div><div><dt>如何工作</dt><dd>游戏打开时开启勿扰模式，退出后恢复你原来的设置。</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-2">
+          <h3>关闭自动亮度 <code dir="ltr">dab</code></h3>
+          <dl><div><dt>有什么用</dt><dd>避免屏幕自己变暗或变亮。</dd></div><div><dt>如何工作</dt><dd>保持你当前的亮度，之后再恢复自动模式。</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-3">
+          <h3>保持屏幕常亮 <code dir="ltr">kso</code></h3>
+          <dl><div><dt>有什么用</dt><dd>避免屏幕在你没有触摸时熄灭。</dd></div><div><dt>如何工作</dt><dd>游戏打开期间，自动息屏会暂停。</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-4">
+          <h3>关闭日志记录 <code dir="ltr">nolog</code></h3>
+          <dl><div><dt>有什么用</dt><dd>游戏时释放少量 CPU 资源。</dd></div><div><dt>如何工作</dt><dd>它会暂停系统日志，退出后再重新启动。如果要使用伪装报告，请关闭此项。</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="actions">
+      <div class="gsec__head"><h2>每个应用的 ⋮ 菜单</h2><p class="lead">库 → 应用包 → 任意应用上的 ⋮。</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/actions.webp"><img src="../../assets/shots/actions.webp" alt="COPG Next WebUI: 每个应用的 ⋮ 菜单" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="actions-1">
+          <h3>编辑配置 (Edit profile)</h3>
+          <dl><div><dt>有什么用</dt><dd>更改某个应用的设备或选项。</dd></div><div><dt>如何工作</dt><dd>它会打开编辑器。更改在应用下次启动时生效。</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-2">
+          <h3>将设置复制到其他应用</h3>
+          <dl><div><dt>有什么用</dt><dd>以相同方式设置多个游戏，无需重复每一步。</dd></div><div><dt>如何工作</dt><dd>选择另一个应用，它就会获得相同的设备和选项。IMEI、MAC 和指定的 ID 不会被复制。</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-3">
+          <h3>伪装报告</h3>
+          <dl><div><dt>有什么用</dt><dd>了解一切是否真的生效，以及未生效的原因。</dd></div><div><dt>如何工作</dt><dd>请参阅下方的对应部分。</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-4">
+          <h3>使用配置重新启动 (Relaunch with profile)</h3>
+          <dl><div><dt>有什么用</dt><dd>让你刚做的更改生效。</dd></div><div><dt>如何工作</dt><dd>它会完全关闭应用，然后重新打开。</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-5">
+          <h3>强行停止 (Force stop)</h3>
+          <dl><div><dt>有什么用</dt><dd>完全关闭一个应用。</dd></div><div><dt>如何工作</dt><dd>与 Android 自带的按钮作用相同。</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-6">
+          <h3>应用信息 (App info)</h3>
+          <dl><div><dt>有什么用</dt><dd>前往该应用在 Android 中的设置。</dd></div><div><dt>如何工作</dt><dd>它会打开系统页面：权限、存储、电池。</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-7">
+          <h3>清除数据 (Clear data)</h3>
+          <dl><div><dt>有什么用</dt><dd>让应用从头开始，例如它已经保存了你的真实 GPU 信息时。</dd></div><div><dt>如何工作</dt><dd>它会删除登录状态、本地存档和缓存。操作前会先询问，且无法撤销。</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-8">
+          <h3>卸载 (Uninstall)</h3>
+          <dl><div><dt>有什么用</dt><dd>从手机中移除该应用。</dd></div><div><dt>如何工作</dt><dd>操作前会先询问。它的 COPG 配置会保留在列表中。</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-9">
+          <h3>从列表中移除 (Remove from list)</h3>
+          <dl><div><dt>有什么用</dt><dd>让该应用恢复正常。</dd></div><div><dt>如何工作</dt><dd>从应用下次启动起，COPG Next 不再对它做任何改动。应用仍保持安装。</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="report">
+      <div class="gsec__head"><h2>伪装报告</h2><p class="lead">打开应用几秒钟，并显示它实际收到的内容。</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/report.webp"><img src="../../assets/shots/report.webp" alt="COPG Next WebUI: 伪装报告" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="report-1">
+          <h3>此应用中的 COPG</h3>
+          <dl><div><dt>有什么用</dt><dd>检查模块是否已进入该应用。</dd></div><div><dt>如何工作</dt><dd>如果这里失败，原因通常是 Zygisk 未开启，或受到其他模块的影响。</dd></div></dl>
+        </article>
+        <article class="opt" id="report-2">
+          <h3>设备与芯片、CPU、GPU</h3>
+          <dl><div><dt>有什么用</dt><dd>查看应用读取到的是否是你选择的值。</dd></div><div><dt>如何工作</dt><dd>每一项都会显示已生效、部分生效或未生效，并将应用看到的值与你的真实值并列显示。</dd></div></dl>
+        </article>
+        <article class="opt" id="report-3">
+          <h3>系统文件</h3>
+          <dl><div><dt>有什么用</dt><dd>检查 /sys 和 /proc/meminfo。</dd></div><div><dt>如何工作</dt><dd>它会统计有多少个文件与配置一致。</dd></div></dl>
+        </article>
+        <article class="opt" id="report-4">
+          <h3>已保存的报告</h3>
+          <dl><div><dt>有什么用</dt><dd>对比更改前后的情况。</dd></div><div><dt>如何工作</dt><dd>每个应用会保存最近五份报告，并告诉你有什么变化。</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="devices">
+      <div class="gsec__head"><h2>设备</h2><p class="lead">库 → 设备：可供选择的手机。</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/devices.webp"><img src="../../assets/shots/devices.webp" alt="COPG Next WebUI: 设备" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="devices-1">
+          <h3>添加</h3>
+          <dl><div><dt>有什么用</dt><dd>创建一款列表中没有的手机。</dd></div><div><dt>如何工作</dt><dd>填写它的型号、制造商和指纹。留空的项目保持真实值。</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-2">
+          <h3>编辑 ✎</h3>
+          <dl><div><dt>有什么用</dt><dd>调整某款手机的数据。</dd></div><div><dt>如何工作</dt><dd>更改会作用于所有使用它的应用。</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-3">
+          <h3>分享与导入</h3>
+          <dl><div><dt>有什么用</dt><dd>把一款手机传给朋友或你的另一部手机。</dd></div><div><dt>如何工作</dt><dd>它会保存一个不含序列号和 Android ID 的文件；用“导入”即可读取。</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-4">
+          <h3>新内容</h3>
+          <dl><div><dt>有什么用</dt><dd>无需更新模块，即可获取新的手机、游戏、CPU 和 GPU。</dd></div><div><dt>如何工作</dt><dd>WebUI 会按名称列出每个新项目，由你决定是否添加。如果某款手机的数据有更正，它会询问你是否应用更改。</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="settings">
+      <div class="gsec__head"><h2>设置</h2><p class="lead">控制面板本身的设置。</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/settings.webp"><img src="../../assets/shots/settings.webp" alt="COPG Next WebUI: 设置" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="settings-1">
+          <h3>主题与强调色</h3>
+          <dl><div><dt>有什么用</dt><dd>让 WebUI 变成你喜欢的样子。</dd></div><div><dt>如何工作</dt><dd>浅色、深色、AMOLED 或自动，另有 13 种颜色和自定义颜色。</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-2">
+          <h3>开场动画</h3>
+          <dl><div><dt>有什么用</dt><dd>开启或关闭 3D 徽标。</dd></div><div><dt>如何工作</dt><dd>关闭后，WebUI 会直接打开。点一下屏幕也可以跳过动画。</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-3">
+          <h3>语言与全屏</h3>
+          <dl><div><dt>有什么用</dt><dd>更改语言或隐藏系统栏。</dd></div><div><dt>如何工作</dt><dd>共八种语言。立即生效。</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-4">
+          <h3>调试日志</h3>
+          <dl><div><dt>有什么用</dt><dd>出现问题时，在控制台中查看更多细节。</dd></div><div><dt>如何工作</dt><dd>平时使用请保持关闭。</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-5">
+          <h3>检查新内容</h3>
+          <dl><div><dt>有什么用</dt><dd>有新手机或新游戏时收到提醒。</dd></div><div><dt>如何工作</dt><dd>打开 WebUI 时，它会不时检查一次。“立即检查”则会马上检查。</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-6">
+          <h3>集成 (Integrations)</h3>
+          <dl><div><dt>有什么用</dt><dd>检查 root、Zygisk 和引擎是否正常。</dd></div><div><dt>如何工作</dt><dd>它会显示每一项的状态和版本。</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-7">
+          <h3>备份与同步</h3>
+          <dl><div><dt>有什么用</dt><dd>避免丢失你的配置。</dd></div><div><dt>如何工作</dt><dd>导出和导入你的配置。最近的十个版本也会自动保存。</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-8">
+          <h3>导出错误报告 (Export bug report)</h3>
+          <dl><div><dt>有什么用</dt><dd>求助时一次提供所有需要的信息。</dd></div><div><dt>如何工作</dt><dd>它会生成一个包含日志和配置的文件。分享前请先查看内容：其中包含你的应用列表。</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+  <p class="note">截图来自 Redmi Note 13 上的 v0.1.0。WebUI 提供 8 种语言；选项名称与模块中显示的一致。</p>
+</main>
+
+<footer class="foot">
+  <p><span data-i18n="foot">COPG Next 是 Alireza Parsi 所作 COPG 的分支。如需原版全部功能，请购买官方 COPG PRO 许可支持作者。</span> <a href="https://github.com/AlirezaParsi/COPG">COPG</a> · <a href="https://vendors.copg.my">COPG PRO</a></p>
+  <p>Apache-2.0 · <a href="https://github.com/kevxngg/COPG-Next">github.com/kevxngg/COPG-Next</a></p>
+</footer>
+<script src="../../tour-i18n.js?v=1"></script>
+<script src="../../i18n.js?v=6"></script>
+<script src="../../main.js?v=4"></script>
+</body>
+</html>

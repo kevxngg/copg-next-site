@@ -31,15 +31,15 @@ c4:"Tasa de refresco y densidad",c4p:"Los Hz y DPI que lee la app, para juegos q
 c5:"Identificadores y DRM",c5p:"Android ID, boot ID, GSF e ID de publicidad, nivel de Widevine, IMEI, IMSI, ICCID y direcciones MAC — derivados o exactos.",
 c6:"SIM, región y ubicación",c6p:"Operador y país, idioma y zona horaria, ciudad o punto en el mapa, antena celular, proxy por app y ocultar la VPN.",
 c7:"Comportamiento de la app",c7p:"Oculta las opciones de desarrollador y la ubicación simulada, indica Play Store como origen de instalación y ajustes de comodidad mientras juegas.",
-c8:"Informe de spoof",c8p:"Mira lo que una app recibe de verdad, parte por parte, con el motivo cuando algo no se aplica y los módulos que estorban.",
+c8:"Registro de spoof",c8p:"Mira lo que una app recibe de verdad, parte por parte, con el motivo cuando algo no se aplica y los módulos que estorban.",
 feat_note:"El spoof de GPU cambia lo que la app lee. Tu GPU real, sus extensiones y su rendimiento siguen igual. Los FPS u opciones gráficas extra dependen de cada juego y de sus servidores.",
-inst_k:"Instalar",inst_h:"Cuatro requisitos, cinco pasos.",need:"Necesitas",r1:"10 o superior · identificadores y región requieren 12+",r2t:"Arquitectura",r3:"KernelSU, APatch o Magisk — solo uno instalado",r4:"Zygisk Next o ReZygisk (Zygisk integrado de Magisk apagado)",
-i1:"Descarga el ZIP de la última versión.",i2:"Instálalo desde tu gestor root → Módulos → Instalar desde el almacenamiento.",i3:"Reinicia una vez.",i4:"Abre la WebUI → Biblioteca → Paquetes → Añadir, elige la app y asígnale un dispositivo.",i5:"Toca ⋮ → Relanzar con perfil. Listo.",
+inst_k:"Instalar",inst_h:"Cuatro requisitos, cinco pasos.",need:"Necesitas",r1:"10 o superior · identificadores y región requieren 12+",r2t:"Arquitectura",r3:"KernelSU, APatch o Magisk — solo uno instalado",r4:"Zygisk Next · ReZygisk · NeoZygisk · Magisk",
+i1:"Descarga el ZIP de la última versión.",i2:"Instálalo desde tu gestor root → Módulos → Instalar desde el almacenamiento.",i3:"Reinicia una vez.",i4:"Abre la WebUI → Biblioteca → Paquetes → Añadir, elige la app y asígnale un dispositivo.",i5:"Toca ⋮ → Relanzar con el perfil. Listo.",
 inst_note:"Las actualizaciones llegan por tu gestor root como cualquier módulo y conservan tu configuración. El ID del módulo es COPG, así que reemplaza al COPG original en lugar de instalarse a su lado.",
 faq_k:"Preguntas",faq_h:"Conviene saber.",
 q1:"¿Un juego siempre desbloqueará 120 FPS?",a1:"No. COPG Next cambia lo que el juego lee de tu dispositivo. Qué opciones ofrece para ese dispositivo lo decide el juego y, a menudo, sus servidores.",
 q2:"¿Afecta a otras apps o al sistema?",a2:"No. Los perfiles viven dentro del proceso de cada app que añadas. El sistema y las demás apps siguen viendo tu teléfono real.",
-q3:"Algo no se aplica. ¿Por dónde empiezo?",a3:"Abre ⋮ → Informe de spoof en la app. Muestra cada parte como aplicada, en parte o sin aplicar, y por qué — por ejemplo otro módulo de LSPosed/Vector con la misma app en su ámbito.",
+q3:"Algo no se aplica. ¿Por dónde empiezo?",a3:"Abre ⋮ → Registro de spoof en la app. Muestra cada parte como aplicada, en parte o sin aplicar, y por qué — por ejemplo otro módulo de LSPosed/Vector con la misma app en su ámbito.",
 q4:"¿Es el COPG original?",a4:"No. COPG Next es un fork de código abierto de COPG de Alireza Parsi, con un motor nativo reescrito y funciones nuevas. No incluye, copia ni desbloquea los binarios cerrados ni las funciones PRO del original.",
 final_h:"¿Listo para darle a tus juegos un gama alta?",final_p:"Gratis, de código abierto y se actualiza desde tu gestor root.",cta_bug:"Reportar un error",
 foot:"COPG Next es un fork de COPG de Alireza Parsi. Para tener todas las funciones originales, apóyalo con una licencia oficial de COPG PRO.",v_latest:"Última versión",v_avail:"{v} disponible"},
@@ -69,7 +69,7 @@ c6:"SIM, região e localização",c6p:"Operadora e país, idioma e fuso horário
 c7:"Comportamento do app",c7p:"Oculte as opções de desenvolvedor e a localização simulada, informe a Play Store como origem e ajustes de conforto durante o jogo.",
 c8:"Relatório de spoof",c8p:"Veja o que um app realmente recebe, parte por parte, com o motivo quando algo não se aplica e os módulos que atrapalham.",
 feat_note:"O spoof de GPU muda o que o app lê. Sua GPU real, suas extensões e seu desempenho continuam iguais. FPS ou opções gráficas extras dependem de cada jogo e dos servidores dele.",
-inst_k:"Instalar",inst_h:"Quatro requisitos, cinco passos.",need:"Você precisa",r1:"10 ou mais recente · identificadores e região exigem 12+",r2t:"Arquitetura",r3:"KernelSU, APatch ou Magisk — apenas um instalado",r4:"Zygisk Next ou ReZygisk (Zygisk embutido do Magisk desligado)",
+inst_k:"Instalar",inst_h:"Quatro requisitos, cinco passos.",need:"Você precisa",r1:"10 ou mais recente · identificadores e região exigem 12+",r2t:"Arquitetura",r3:"KernelSU, APatch ou Magisk — apenas um instalado",r4:"Zygisk Next · ReZygisk · NeoZygisk · Magisk",
 i1:"Baixe o ZIP da versão mais recente.",i2:"Instale pelo gerenciador root → Módulos → Instalar do armazenamento.",i3:"Reinicie uma vez.",i4:"Abra a WebUI → Biblioteca → Pacotes → Adicionar, escolha o app e atribua um aparelho.",i5:"Toque em ⋮ → Reabrir com perfil. Pronto.",
 inst_note:"As atualizações chegam pelo gerenciador root como qualquer módulo e mantêm sua configuração. O ID do módulo é COPG, então ele substitui o COPG original em vez de ser instalado ao lado.",
 faq_k:"Perguntas",faq_h:"Bom saber.",
@@ -105,7 +105,7 @@ c6:"SIM, région et position",c6p:"Opérateur et pays, langue et fuseau horaire,
 c7:"Comportement de l’app",c7p:"Masquez les options développeur et la position fictive, indiquez le Play Store comme source et des réglages de confort en jeu.",
 c8:"Rapport de spoof",c8p:"Voyez ce qu’une app reçoit vraiment, partie par partie, avec la raison quand quelque chose n’est pas appliqué et les modules qui gênent.",
 feat_note:"Le spoof GPU change ce que l’app lit. Votre vrai GPU, ses extensions et ses performances restent les mêmes. Les FPS ou options graphiques en plus dépendent de chaque jeu et de ses serveurs.",
-inst_k:"Installer",inst_h:"Quatre prérequis, cinq étapes.",need:"Il vous faut",r1:"10 ou plus récent · identifiants et région exigent 12+",r2t:"Architecture",r3:"KernelSU, APatch ou Magisk — un seul installé",r4:"Zygisk Next ou ReZygisk (Zygisk intégré de Magisk désactivé)",
+inst_k:"Installer",inst_h:"Quatre prérequis, cinq étapes.",need:"Il vous faut",r1:"10 ou plus récent · identifiants et région exigent 12+",r2t:"Architecture",r3:"KernelSU, APatch ou Magisk — un seul installé",r4:"Zygisk Next · ReZygisk · NeoZygisk · Magisk",
 i1:"Téléchargez le ZIP de la dernière version.",i2:"Installez-le depuis votre gestionnaire root → Modules → Installer depuis le stockage.",i3:"Redémarrez une fois.",i4:"Ouvrez la WebUI → Bibliothèque → Paquets → Ajouter, choisissez l’app et attribuez un appareil.",i5:"Touchez ⋮ → Relancer avec le profil. Terminé.",
 inst_note:"Les mises à jour arrivent par votre gestionnaire root comme tout module et gardent votre configuration. L’ID du module est COPG : il remplace le COPG original au lieu de s’installer à côté.",
 faq_k:"FAQ",faq_h:"Bon à savoir.",
@@ -141,7 +141,7 @@ c6:"SIM, Region und Standort",c6p:"Anbieter und Land, Sprache und Zeitzone, Stad
 c7:"App-Verhalten",c7p:"Entwickleroptionen und simulierten Standort verbergen, Play Store als Installationsquelle melden und Komfort-Einstellungen beim Spielen.",
 c8:"Spoof-Bericht",c8p:"Sieh, was eine App wirklich bekommt, Teil für Teil, mit dem Grund, wenn etwas nicht greift, und den Modulen, die stören.",
 feat_note:"Der GPU-Spoof ändert, was die App liest. Deine echte GPU, ihre Erweiterungen und ihre Leistung bleiben gleich. Zusätzliche FPS oder Grafikoptionen hängen vom Spiel und seinen Servern ab.",
-inst_k:"Installation",inst_h:"Vier Voraussetzungen, fünf Schritte.",need:"Du brauchst",r1:"10 oder neuer · Kennungen und Region brauchen 12+",r2t:"Architektur",r3:"KernelSU, APatch oder Magisk — nur eines installiert",r4:"Zygisk Next oder ReZygisk (Magisks eingebautes Zygisk aus)",
+inst_k:"Installation",inst_h:"Vier Voraussetzungen, fünf Schritte.",need:"Du brauchst",r1:"10 oder neuer · Kennungen und Region brauchen 12+",r2t:"Architektur",r3:"KernelSU, APatch oder Magisk — nur eines installiert",r4:"Zygisk Next · ReZygisk · NeoZygisk · Magisk",
 i1:"Lade das ZIP der neuesten Version herunter.",i2:"Installiere es im Root-Manager → Module → Aus Speicher installieren.",i3:"Einmal neu starten.",i4:"WebUI öffnen → Bibliothek → Pakete → Hinzufügen, App wählen und Gerät zuweisen.",i5:"Tippe auf ⋮ → Mit Profil neu starten. Fertig.",
 inst_note:"Updates kommen wie bei jedem Modul über den Root-Manager und behalten deine Konfiguration. Die Modul-ID ist COPG, es ersetzt also das originale COPG statt daneben installiert zu werden.",
 faq_k:"FAQ",faq_h:"Gut zu wissen.",
@@ -177,7 +177,7 @@ c6:"SIM, регион и местоположение",c6p:"Оператор и 
 c7:"Поведение приложения",c7p:"Скрытие параметров разработчика и фиктивного местоположения, источник установки Play Store и удобные настройки во время игры.",
 c8:"Отчёт о подмене",c8p:"Посмотрите, что приложение получает на самом деле, по частям, с причиной, если что-то не применилось, и модулями, которые мешают.",
 feat_note:"Подмена GPU меняет то, что читает приложение. Настоящий GPU, его расширения и производительность не меняются. Дополнительные FPS и графика зависят от игры и её серверов.",
-inst_k:"Установка",inst_h:"Четыре требования, пять шагов.",need:"Нужно",r1:"10 или новее · идентификаторам и региону нужна 12+",r2t:"Архитектура",r3:"KernelSU, APatch или Magisk — только что-то одно",r4:"Zygisk Next или ReZygisk (встроенный Zygisk в Magisk выключен)",
+inst_k:"Установка",inst_h:"Четыре требования, пять шагов.",need:"Нужно",r1:"10 или новее · идентификаторам и региону нужна 12+",r2t:"Архитектура",r3:"KernelSU, APatch или Magisk — только что-то одно",r4:"Zygisk Next · ReZygisk · NeoZygisk · Magisk",
 i1:"Скачайте ZIP последней версии.",i2:"Установите его в root-менеджере → Модули → Установить из хранилища.",i3:"Перезагрузитесь один раз.",i4:"Откройте WebUI → Библиотека → Пакеты → Добавить, выберите приложение и назначьте устройство.",i5:"Нажмите ⋮ → Перезапустить с профилем. Готово.",
 inst_note:"Обновления приходят через root-менеджер, как у любого модуля, и сохраняют настройки. ID модуля — COPG, поэтому он заменяет оригинальный COPG, а не ставится рядом.",
 faq_k:"Вопросы",faq_h:"Полезно знать.",
@@ -213,7 +213,7 @@ c6:"الشريحة والمنطقة والموقع",c6p:"المشغّل والب
 c7:"سلوك التطبيق",c7p:"إخفاء خيارات المطوّر والموقع الوهمي، وإظهار متجر Play مصدرًا للتثبيت، وإعدادات راحة أثناء اللعب.",
 c8:"تقرير التزييف",c8p:"شاهد ما يتلقاه التطبيق فعلًا، جزءًا بجزء، مع السبب عندما لا يُطبَّق شيء، والوحدات التي تعترض الطريق.",
 feat_note:"تزييف معالج الرسوم يغيّر ما يقرأه التطبيق فقط. يبقى معالجك الحقيقي وامتداداته وأداؤه كما هي. الإطارات أو الخيارات الإضافية تعتمد على كل لعبة وخوادمها.",
-inst_k:"التثبيت",inst_h:"أربعة متطلبات، خمس خطوات.",need:"تحتاج إلى",r1:"‏10 أو أحدث · المعرّفات والمنطقة تحتاج 12+",r2t:"البنية",r3:"KernelSU أو APatch أو Magisk — واحد فقط مثبّت",r4:"Zygisk Next أو ReZygisk (مع إيقاف Zygisk المدمج في Magisk)",
+inst_k:"التثبيت",inst_h:"أربعة متطلبات، خمس خطوات.",need:"تحتاج إلى",r1:"‏10 أو أحدث · المعرّفات والمنطقة تحتاج 12+",r2t:"البنية",r3:"KernelSU أو APatch أو Magisk — واحد فقط مثبّت",r4:"Zygisk Next · ReZygisk · NeoZygisk · Magisk",
 i1:"نزّل ملف ZIP من أحدث إصدار.",i2:"ثبّته من مدير الروت ← الوحدات ← التثبيت من التخزين.",i3:"أعد التشغيل مرة واحدة.",i4:"افتح WebUI ← المكتبة ← الحزم ← إضافة، واختر التطبيق وعيّن له جهازًا.",i5:"اضغط ⋮ ← إعادة التشغيل بالملف الشخصي. انتهى.",
 inst_note:"تصل التحديثات عبر مدير الروت مثل أي وحدة وتحتفظ بإعداداتك. معرّف الوحدة هو COPG، لذا تحل محل COPG الأصلي بدل أن تُثبَّت بجانبه.",
 faq_k:"الأسئلة",faq_h:"من المفيد معرفته.",
@@ -249,7 +249,7 @@ c6:"SIM, क्षेत्र और लोकेशन",c6p:"ऑपरेट�
 c7:"ऐप का व्यवहार",c7p:"डेवलपर विकल्प और नकली लोकेशन छिपाएँ, Play Store को इंस्टॉल स्रोत बताएँ, और गेम के दौरान आराम वाली सेटिंग।",
 c8:"स्पूफ़ रिपोर्ट",c8p:"देखें कि ऐप को सच में क्या मिलता है, हिस्सा-दर-हिस्सा, कुछ लागू न होने का कारण और रुकावट डालने वाले मॉड्यूल।",
 feat_note:"GPU स्पूफ़ सिर्फ़ वही बदलता है जो ऐप पढ़ता है। आपका असली GPU, उसके एक्सटेंशन और परफ़ॉर्मेंस वैसे ही रहते हैं। अतिरिक्त FPS या ग्राफ़िक्स हर गेम और उसके सर्वर पर निर्भर हैं।",
-inst_k:"इंस्टॉल",inst_h:"चार ज़रूरतें, पाँच कदम।",need:"आपको चाहिए",r1:"10 या नया · पहचान और क्षेत्र के लिए 12+",r2t:"आर्किटेक्चर",r3:"KernelSU, APatch या Magisk — सिर्फ़ एक",r4:"Zygisk Next या ReZygisk (Magisk का बिल्ट-इन Zygisk बंद)",
+inst_k:"इंस्टॉल",inst_h:"चार ज़रूरतें, पाँच कदम।",need:"आपको चाहिए",r1:"10 या नया · पहचान और क्षेत्र के लिए 12+",r2t:"आर्किटेक्चर",r3:"KernelSU, APatch या Magisk — सिर्फ़ एक",r4:"Zygisk Next · ReZygisk · NeoZygisk · Magisk",
 i1:"नए वर्ज़न का ZIP डाउनलोड करें।",i2:"रूट मैनेजर → मॉड्यूल → स्टोरेज से इंस्टॉल करें।",i3:"एक बार रीबूट करें।",i4:"WebUI खोलें → लाइब्रेरी → पैकेज → जोड़ें, ऐप चुनें और डिवाइस दें।",i5:"⋮ → प्रोफ़ाइल के साथ फिर से खोलें। हो गया।",
 inst_note:"अपडेट किसी भी मॉड्यूल की तरह रूट मैनेजर से आते हैं और आपकी सेटिंग बनी रहती है। मॉड्यूल ID COPG है, इसलिए यह मूल COPG की जगह लेता है।",
 faq_k:"सवाल",faq_h:"जानना ज़रूरी है।",
@@ -285,7 +285,7 @@ c6:"SIM, wilayah, dan lokasi",c6p:"Operator dan negara, bahasa dan zona waktu, k
 c7:"Perilaku aplikasi",c7p:"Sembunyikan opsi pengembang dan lokasi palsu, laporkan Play Store sebagai sumber instal, dan pengaturan nyaman saat bermain.",
 c8:"Laporan spoof",c8p:"Lihat apa yang benar-benar diterima aplikasi, bagian demi bagian, dengan alasan bila ada yang tidak berlaku dan modul yang mengganggu.",
 feat_note:"Spoof GPU mengubah apa yang dibaca aplikasi. GPU aslimu, ekstensinya, dan performanya tetap sama. FPS atau opsi grafis tambahan tergantung tiap game dan servernya.",
-inst_k:"Pasang",inst_h:"Empat syarat, lima langkah.",need:"Kamu butuh",r1:"10 atau lebih baru · pengenal dan wilayah butuh 12+",r2t:"Arsitektur",r3:"KernelSU, APatch, atau Magisk — hanya satu",r4:"Zygisk Next atau ReZygisk (Zygisk bawaan Magisk dimatikan)",
+inst_k:"Pasang",inst_h:"Empat syarat, lima langkah.",need:"Kamu butuh",r1:"10 atau lebih baru · pengenal dan wilayah butuh 12+",r2t:"Arsitektur",r3:"KernelSU, APatch, atau Magisk — hanya satu",r4:"Zygisk Next · ReZygisk · NeoZygisk · Magisk",
 i1:"Unduh ZIP dari versi terbaru.",i2:"Pasang dari manajer root → Modul → Pasang dari penyimpanan.",i3:"Reboot sekali.",i4:"Buka WebUI → Pustaka → Paket → Tambah, pilih aplikasi dan tetapkan perangkat.",i5:"Ketuk ⋮ → Buka ulang dengan profil. Selesai.",
 inst_note:"Pembaruan datang lewat manajer root seperti modul lain dan menyimpan konfigurasimu. ID modulnya COPG, jadi menggantikan COPG asli, bukan dipasang di sebelahnya.",
 faq_k:"FAQ",faq_h:"Perlu diketahui.",
@@ -321,7 +321,7 @@ c6:"SIM、地区与位置",c6p:"运营商和国家、语言和时区、城市或
 c7:"应用行为",c7p:"隐藏开发者选项和模拟位置，报告 Play 商店为安装来源，并在游戏时提供舒适设置。",
 c8:"伪装报告",c8p:"逐项查看应用实际收到的内容，未生效时给出原因，并列出造成干扰的模块。",
 feat_note:"GPU 伪装只改变应用读取到的信息。你的真实 GPU、扩展和性能保持不变。额外的帧率或画质选项取决于各个游戏及其服务器。",
-inst_k:"安装",inst_h:"四个条件，五个步骤。",need:"你需要",r1:"10 或更高 · 标识符和地区需要 12+",r2t:"架构",r3:"KernelSU、APatch 或 Magisk——只能安装一个",r4:"Zygisk Next 或 ReZygisk（关闭 Magisk 内置 Zygisk）",
+inst_k:"安装",inst_h:"四个条件，五个步骤。",need:"你需要",r1:"10 或更高 · 标识符和地区需要 12+",r2t:"架构",r3:"KernelSU、APatch 或 Magisk——只能安装一个",r4:"Zygisk Next · ReZygisk · NeoZygisk · Magisk",
 i1:"从最新版本下载 ZIP。",i2:"在 root 管理器中 → 模块 → 从存储安装。",i3:"重启一次。",i4:"打开 WebUI → 库 → 应用包 → 添加，选择应用并分配设备。",i5:"点击 ⋮ → 使用配置重新启动。完成。",
 inst_note:"更新会像其他模块一样通过 root 管理器推送，并保留你的配置。模块 ID 为 COPG，因此会替换原版 COPG，而不是并存安装。",
 faq_k:"常见问题",faq_h:"值得了解。",
@@ -357,7 +357,7 @@ c6:"SIM・地域・位置情報",c6p:"キャリアと国、言語とタイムゾ
 c7:"アプリの動作",c7p:"開発者オプションと仮の位置情報を隠し、インストール元を Play ストアに。プレイ中の快適設定も。",
 c8:"偽装レポート",c8p:"アプリが実際に受け取っている内容を項目ごとに確認。適用されない理由や、邪魔しているモジュールも表示します。",
 feat_note:"GPU の偽装は、アプリが読み取る情報だけを変えます。実際の GPU、拡張機能、性能は変わりません。追加のフレームレートや画質設定は、各ゲームとそのサーバー次第です。",
-inst_k:"インストール",inst_h:"4 つの条件と 5 つのステップ。",need:"必要なもの",r1:"10 以降 · 識別子と地域は 12 以降",r2t:"アーキテクチャ",r3:"KernelSU、APatch、Magisk のいずれかひとつ",r4:"Zygisk Next または ReZygisk（Magisk 内蔵の Zygisk はオフ）",
+inst_k:"インストール",inst_h:"4 つの条件と 5 つのステップ。",need:"必要なもの",r1:"10 以降 · 識別子と地域は 12 以降",r2t:"アーキテクチャ",r3:"KernelSU、APatch、Magisk のいずれかひとつ",r4:"Zygisk Next · ReZygisk · NeoZygisk · Magisk",
 i1:"最新版の ZIP をダウンロード。",i2:"root マネージャー → モジュール → ストレージからインストール。",i3:"一度だけ再起動。",i4:"WebUI → ライブラリ → パッケージ → 追加 で、アプリを選んで端末を割り当て。",i5:"⋮ → プロファイルで再起動 をタップ。完了です。",
 inst_note:"アップデートはほかのモジュールと同じく root マネージャーから届き、設定は保持されます。モジュール ID は COPG なので、元の COPG と並べずに置き換えます。",
 faq_k:"よくある質問",faq_h:"知っておきたいこと。",
@@ -393,7 +393,7 @@ c6:"SIM, 지역, 위치",c6p:"통신사와 국가, 언어와 시간대, 도시�
 c7:"앱 동작",c7p:"개발자 옵션과 가상 위치를 숨기고, 설치 출처를 Play 스토어로 보고하며, 게임 중 편의 설정을 제공합니다.",
 c8:"위장 보고서",c8p:"앱이 실제로 받는 내용을 항목별로 확인하고, 적용되지 않은 이유와 방해하는 모듈을 보여 줍니다.",
 feat_note:"GPU 위장은 앱이 읽는 정보만 바꿉니다. 실제 GPU, 확장 기능, 성능은 그대로입니다. 추가 FPS나 그래픽 옵션은 게임과 서버에 따라 다릅니다.",
-inst_k:"설치",inst_h:"네 가지 조건, 다섯 단계.",need:"필요한 것",r1:"10 이상 · 식별자와 지역은 12 이상",r2t:"아키텍처",r3:"KernelSU, APatch, Magisk 중 하나만",r4:"Zygisk Next 또는 ReZygisk (Magisk 내장 Zygisk 끄기)",
+inst_k:"설치",inst_h:"네 가지 조건, 다섯 단계.",need:"필요한 것",r1:"10 이상 · 식별자와 지역은 12 이상",r2t:"아키텍처",r3:"KernelSU, APatch, Magisk 중 하나만",r4:"Zygisk Next · ReZygisk · NeoZygisk · Magisk",
 i1:"최신 버전의 ZIP을 다운로드하세요.",i2:"루트 관리자 → 모듈 → 저장소에서 설치.",i3:"한 번 재부팅하세요.",i4:"WebUI → 라이브러리 → 패키지 → 추가에서 앱을 고르고 기기를 지정하세요.",i5:"⋮ → 프로필로 다시 실행을 누르면 끝.",
 inst_note:"업데이트는 다른 모듈처럼 루트 관리자로 오며 설정이 유지됩니다. 모듈 ID가 COPG이므로 원래 COPG 옆에 설치되지 않고 대체합니다.",
 faq_k:"FAQ",faq_h:"알아 두면 좋은 점.",
@@ -405,6 +405,9 @@ final_h:"게임에 플래그십을 선물할 준비되셨나요?",final_p:"무�
 foot:"COPG Next는 Alireza Parsi의 COPG 포크입니다. 원본의 모든 기능을 원하시면 공식 COPG PRO 라이선스로 개발자를 응원해 주세요.",v_latest:"최신 버전",v_avail:"{v} 출시"}
   };
 
+  // Texts of the WebUI section and guide (guide-i18n/*.json, bundled by build.js).
+  for (const [l, v] of Object.entries(window.SITE_TOUR || {})) if (T[l]) Object.assign(T[l], v);
+
   const nodes = [...document.querySelectorAll('[data-i18n]')];
   const EN = {};
   for (const el of nodes) if (!(el.dataset.i18n in EN)) EN[el.dataset.i18n] = el.textContent;
@@ -413,6 +416,7 @@ foot:"COPG Next는 Alireza Parsi의 COPG 포크입니다. 원본의 모든 기�
 
   // Static per-language pages (es/, ru/…) are fixed to their language; see build.js.
   const PAGE = document.documentElement.dataset.pageLang;
+  const GUIDE = 'guide' in document.documentElement.dataset;   // webui/ pages: static in every language
 
   function detect() {
     if (PAGE) return PAGE;
@@ -435,7 +439,7 @@ foot:"COPG Next는 Alireza Parsi의 COPG 포크입니다. 원본의 모든 기�
     if (cur) cur.textContent = NAMES[lang];
     document.querySelectorAll('.lang__opt').forEach(o => o.setAttribute('aria-selected', String(o.dataset.lang === lang)));
     const menu = document.querySelector('.lang__menu'); if (menu) menu.setAttribute('aria-label', t('lang_label'));
-    document.title = 'COPG Next — ' + t('hero_eyebrow') + ' · ' + t('hero_tag');
+    if (!GUIDE) document.title = 'COPG Next — ' + t('hero_eyebrow') + ' · ' + t('hero_tag');
   }
 
   // Custom menu: the native <select> list can't be styled.
@@ -458,7 +462,7 @@ foot:"COPG Next는 Alireza Parsi의 COPG 포크입니다. 원본의 모든 기�
     let hideTimer;
     const open = () => { clearTimeout(hideTimer); menu.hidden = false; void menu.offsetWidth; box.classList.add('is-open'); btn.setAttribute('aria-expanded', 'true'); setActive(opts.findIndex(o => o.dataset.lang === lang)); menu.focus({ preventScroll: true }); };
     const close = (focusBtn) => { if (!box.classList.contains('is-open')) return; box.classList.remove('is-open'); clearTimeout(hideTimer); hideTimer = setTimeout(() => { menu.hidden = true; }, 160); btn.setAttribute('aria-expanded', 'false'); opts.forEach(o => o.classList.remove('is-active')); if (focusBtn) btn.focus(); };
-    const choose = code => { lang = code; try { localStorage.setItem(KEY, lang); } catch (_) {} if (PAGE && lang !== PAGE) { location.href = '../' + (lang === 'en' ? '' : lang + '/'); return; } apply(); close(true); };
+    const choose = code => { lang = code; try { localStorage.setItem(KEY, lang); } catch (_) {} if (GUIDE) { if (lang !== PAGE) location.href = (PAGE === 'en' ? '../' : '../../') + (lang === 'en' ? '' : lang + '/') + 'webui/' + location.hash; else close(true); return; } if (PAGE && lang !== PAGE) { location.href = '../' + (lang === 'en' ? '' : lang + '/'); return; } apply(); close(true); };
     btn.addEventListener('click', () => (box.classList.contains('is-open') ? close() : open()));
     btn.addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); open(); } });
     menu.addEventListener('click', e => { const o = e.target.closest('.lang__opt'); if (o) choose(o.dataset.lang); });

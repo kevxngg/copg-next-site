@@ -59,10 +59,10 @@
  }
 }
 </script>
-<link rel="icon" href="../assets/logo.svg?v=2" type="image/svg+xml">
-<link rel="icon" href="../assets/favicon-32.png?v=2" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="../assets/logo.svg?v=2">
-<link rel="stylesheet" href="../style.css?v=4">
+<link rel="icon" href="../assets/logo.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png?v=3" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/logo.svg?v=3">
+<link rel="stylesheet" href="../style.css?v=5">
 </head>
 <body>
 <div class="bg" aria-hidden="true">
@@ -71,10 +71,11 @@
 </div>
 
 <header class="nav">
-  <a class="nav__brand" href="#top"><img src="../assets/logo.svg?v=2" alt="" width="28" height="28">COPG Next</a>
+  <a class="nav__brand" href="#top"><img src="../assets/logo.svg?v=3" alt="" width="28" height="28">COPG Next</a>
   <nav class="nav__links">
     <a href="#how" data-i18n="nav_how">工作原理</a>
     <a href="#features" data-i18n="nav_features">功能</a>
+    <a href="webui/" data-i18n="nav_tour">WebUI 指南</a>
     <a href="#install" data-i18n="nav_install">安装</a>
     <a href="#faq" data-i18n="nav_faq">常见问题</a>
   </nav>
@@ -106,7 +107,7 @@
       <li><strong data-i18n="f1">开源</strong><span>Apache-2.0</span></li>
       <li><strong data-i18n="f2">按应用</strong><span data-i18n="f2d">不影响整个系统</span></li>
       <li><strong data-i18n="f3">无需重启</strong><span data-i18n="f3d">下次启动时生效</span></li>
-      <li><strong>Android 10+</strong><span>arm64</span></li>
+      <li><strong>Android 10+</strong><span>arm64 · armeabi-v7a</span></li>
     </ul>
   </section>
 
@@ -154,6 +155,21 @@
     <p class="note reveal" data-i18n="feat_note">GPU 伪装只改变应用读取到的信息。你的真实 GPU、扩展和性能保持不变。额外的帧率或画质选项取决于各个游戏及其服务器。</p>
   </section>
 
+  <section class="section" id="webui">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="tour_k">WebUI</p>
+      <h2 data-i18n="tour_h">一个面板管理一切，每个选项都有说明。</h2>
+      <p class="lead" data-i18n="tour_p">用简单的话告诉你每个开关有什么用、怎么工作。</p>
+    </div>
+    <a class="shots reveal" href="webui/" tabindex="-1" aria-hidden="true">
+      <img src="../assets/shots/home.webp" alt="" width="540" height="1200" loading="lazy">
+      <img src="../assets/shots/devices.webp" alt="" width="540" height="1200" loading="lazy">
+      <img src="../assets/shots/hardware.webp" alt="" width="540" height="1200" loading="lazy">
+      <img src="../assets/shots/report.webp" alt="" width="540" height="1200" loading="lazy">
+    </a>
+    <div class="hero__cta reveal"><a class="btn" href="webui/" data-i18n="tour_cta">查看所有选项</a></div>
+  </section>
+
   <section class="section" id="install">
     <div class="section__head reveal">
       <p class="kicker" data-i18n="inst_k">安装</p>
@@ -164,9 +180,9 @@
         <h3 data-i18n="need">你需要</h3>
         <dl class="req">
           <div><dt>Android</dt><dd data-i18n="r1">10 或更高 · 标识符和地区需要 12+</dd></div>
-          <div><dt data-i18n="r2t">架构</dt><dd>ARM64 (arm64-v8a)</dd></div>
+          <div><dt data-i18n="r2t">架构</dt><dd>ARM64 (arm64-v8a) · ARM (armeabi-v7a)</dd></div>
           <div><dt>Root</dt><dd data-i18n="r3">KernelSU、APatch 或 Magisk——只能安装一个</dd></div>
-          <div><dt>Zygisk</dt><dd data-i18n="r4">Zygisk Next 或 ReZygisk（关闭 Magisk 内置 Zygisk）</dd></div>
+          <div><dt>Zygisk</dt><dd data-i18n="r4">Zygisk Next · ReZygisk · NeoZygisk · Magisk</dd></div>
         </dl>
       </div>
       <ol class="card reveal list">
@@ -207,7 +223,8 @@
   <p><span data-i18n="foot">COPG Next 是 Alireza Parsi 所作 COPG 的分支。如需原版全部功能，请购买官方 COPG PRO 许可支持作者。</span> <a href="https://github.com/AlirezaParsi/COPG">COPG</a> · <a href="https://vendors.copg.my">COPG PRO</a></p>
   <p>Apache-2.0 · <a href="https://github.com/kevxngg/COPG-Next">github.com/kevxngg/COPG-Next</a></p>
 </footer>
-<script src="../i18n.js?v=5"></script>
+<script src="../tour-i18n.js?v=1"></script>
+<script src="../i18n.js?v=6"></script>
 <script src="../main.js?v=4"></script>
 </body>
 </html>

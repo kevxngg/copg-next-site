@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="pt" dir="ltr" data-page-lang="pt" data-guide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guia da WebUI: cada opção explicada — COPG Next</title>
+<meta name="description" content="Para que serve cada opção e como ela funciona, na mesma ordem em que aparecem no módulo. Tudo vale só para o app que você escolher, a menos que se diga o contrário.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:title" content="Guia da WebUI: cada opção explicada — COPG Next">
+<meta property="og:description" content="Para que serve cada opção e como ela funciona, na mesma ordem em que aparecem no módulo. Tudo vale só para o app que você escolher, a menos que se diga o contrário.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="COPG Next">
+<meta property="og:url" content="https://kevxngg.github.io/copg-next-site/pt/webui/">
+<meta property="og:image" content="https://kevxngg.github.io/copg-next-site/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kevxngg.github.io/copg-next-site/pt/webui/">
+<link rel="alternate" hreflang="en" href="https://kevxngg.github.io/copg-next-site/webui/">
+<link rel="alternate" hreflang="es" href="https://kevxngg.github.io/copg-next-site/es/webui/">
+<link rel="alternate" hreflang="pt" href="https://kevxngg.github.io/copg-next-site/pt/webui/">
+<link rel="alternate" hreflang="fr" href="https://kevxngg.github.io/copg-next-site/fr/webui/">
+<link rel="alternate" hreflang="de" href="https://kevxngg.github.io/copg-next-site/de/webui/">
+<link rel="alternate" hreflang="ru" href="https://kevxngg.github.io/copg-next-site/ru/webui/">
+<link rel="alternate" hreflang="ar" href="https://kevxngg.github.io/copg-next-site/ar/webui/">
+<link rel="alternate" hreflang="hi" href="https://kevxngg.github.io/copg-next-site/hi/webui/">
+<link rel="alternate" hreflang="id" href="https://kevxngg.github.io/copg-next-site/id/webui/">
+<link rel="alternate" hreflang="zh" href="https://kevxngg.github.io/copg-next-site/zh/webui/">
+<link rel="alternate" hreflang="ja" href="https://kevxngg.github.io/copg-next-site/ja/webui/">
+<link rel="alternate" hreflang="ko" href="https://kevxngg.github.io/copg-next-site/ko/webui/">
+<link rel="alternate" hreflang="x-default" href="https://kevxngg.github.io/copg-next-site/webui/">
+<link rel="icon" href="../../assets/logo.svg?v=3" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=5">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <video class="bg__video" src="../../assets/bg.mp4" autoplay muted loop playsinline preload="auto"></video>
+  <div class="bg__shade"></div>
+</div>
+
+<header class="nav">
+  <a class="nav__brand" href="../#top"><img src="../../assets/logo.svg?v=3" alt="" width="28" height="28">COPG Next</a>
+  <nav class="nav__links">
+    <a href="../#how" data-i18n="nav_how">Como funciona</a>
+    <a href="../#features" data-i18n="nav_features">Recursos</a>
+    <a href="./" data-i18n="nav_tour">Guia da WebUI</a>
+    <a href="../#install" data-i18n="nav_install">Instalar</a>
+    <a href="../#faq" data-i18n="nav_faq">Perguntas</a>
+  </nav>
+  <div class="lang">
+    <button class="lang__btn" id="lang" type="button" aria-haspopup="listbox" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span class="lang__cur"></span>
+      <svg class="lang__chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <ul class="lang__menu" hidden role="listbox" tabindex="-1" data-i18n-label="lang_label" aria-label="Language"></ul>
+  </div>
+  <a class="btn btn--small" href="https://github.com/kevxngg/COPG-Next/releases/latest" data-i18n="nav_download">Baixar</a>
+</header>
+
+<main id="top">
+  <div class="guide__top">
+    <a class="guide__back" href="../">← Voltar à página inicial</a>
+    <h1>Guia da WebUI: cada opção explicada</h1>
+    <p class="lead">Para que serve cada opção e como ela funciona, na mesma ordem em que aparecem no módulo. Tudo vale só para o app que você escolher, a menos que se diga o contrário.</p>
+    <nav aria-label="Seções"><ul class="toc"><li><a href="#start">Comece aqui</a></li><li><a href="#hardware">Hardware</a></li><li><a href="#ids">Identificadores</a></li><li><a href="#network">SIM, local e rede</a></li><li><a href="#system">Sistema e app</a></li><li><a href="#comfort">Enquanto você joga</a></li><li><a href="#actions">O menu ⋮ de cada app</a></li><li><a href="#report">Relatório de spoof</a></li><li><a href="#devices">Aparelhos</a></li><li><a href="#settings">Configurações</a></li></ul></nav>
+  </div>
+
+    <section class="gsec" id="start">
+      <div class="gsec__head"><h2>Comece aqui</h2><p class="lead">Biblioteca → Pacotes → Adicionar. Tudo o que você configurar vale só para esse app.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/packages.webp"><img src="../../assets/shots/packages.webp" alt="COPG Next WebUI: Comece aqui" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="start-1">
+          <h3>Perfil de aparelho <small lang="en" dir="ltr">Device profile</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Escolher em qual celular o app acredita que está rodando. É isso que faz um jogo oferecer as opções que reserva para esse modelo.</dd></div><div><dt>Como funciona</dt><dd>O app lê a marca, o modelo, o codinome, o fingerprint do sistema e o chip do celular que você escolher. Se o COPG Next incluir a CPU e a GPU desse celular, elas são ativadas sozinhas.</dd></div></dl>
+        </article>
+        <article class="opt" id="start-2">
+          <h3>Tipo: Aparelho <small lang="en" dir="ltr">Type: Device</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>O modo normal, com todas as opções disponíveis.</dd></div><div><dt>Como funciona</dt><dd>O app recebe um perfil de aparelho e mais o que você ativar abaixo.</dd></div></dl>
+        </article>
+        <article class="opt" id="start-3">
+          <h3>Tipo: Spoof de CPU <small lang="en" dir="ltr">Type: CPU Spoof</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Mudar só o processador e deixar o modelo do celular como está.</dd></div><div><dt>Como funciona</dt><dd>O app lê um /proc/cpuinfo diferente; todo o resto continua real.</dd></div></dl>
+        </article>
+        <article class="opt" id="start-4">
+          <h3>Tipo: Bloquear spoof de CPU <small lang="en" dir="ltr">Type: Block CPU Spoof</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para bancos e apps sensíveis que precisam ver o seu processador real.</dd></div><div><dt>Como funciona</dt><dd>O COPG Next garante que nenhuma CPU falsa chegue a esse app.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="hardware">
+      <div class="gsec__head"><h2>Hardware</h2><p class="lead">O que o app acredita sobre a potência do seu celular. A velocidade real não muda.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/hardware.webp"><img src="../../assets/shots/hardware.webp" alt="COPG Next WebUI: Hardware" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="hardware-1">
+          <h3>Com spoof de CPU <small lang="en" dir="ltr">With CPU Spoofing</small> <code dir="ltr">cpu=</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para jogos que olham o processador para decidir os gráficos ou os FPS.</dd></div><div><dt>Como funciona</dt><dd>O app abre /proc/cpuinfo e encontra os núcleos do chip que você escolheu, copiados de um celular real. Só esse app vê isso.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-2">
+          <h3>Spoof de GPU <small lang="en" dir="ltr">GPU Spoof</small> <code dir="ltr">gpu=</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para jogos que liberam opções com base em uma lista de GPUs.</dd></div><div><dt>Como funciona</dt><dd>Quando o jogo pergunta pela placa gráfica em OpenGL ou Vulkan, recebe o nome, o fabricante e a versão do driver que você escolheu. Se aparecerem falhas gráficas, desative: o jogo pode estar usando recursos que a sua GPU real não tem.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-3">
+          <h3>Chip nos arquivos do sistema (/sys) <small lang="en" dir="ltr">Chip in system files (/sys)</small> <code dir="ltr">sysfs</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para jogos que não perguntam ao Android e leem o chip direto dos arquivos do celular.</dd></div><div><dt>Como funciona</dt><dd>Esses arquivos (modelo da GPU, número do chip, tipo dos núcleos e velocidade máxima) passam a combinar com a CPU e a GPU que você escolheu. Ative essas duas primeiro. Vem desativado por padrão.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-4">
+          <h3>Spoof de tela <small lang="en" dir="ltr">Display Spoof</small> <code dir="ltr">refresh= · dpi=</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para jogos que limitam os FPS pelo que acham que a sua tela suporta.</dd></div><div><dt>Como funciona</dt><dd>O app lê a taxa de atualização (Hz) e a densidade (DPI) que você digitar. A tela mantém a taxa real. Deixe um campo vazio para manter o valor real.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-5">
+          <h3>Spoof de tela HDR <small lang="en" dir="ltr">HDR Display Spoof</small> <code dir="ltr">hdr</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para fazer um jogo mostrar a opção de HDR.</dd></div><div><dt>Como funciona</dt><dd>A tela informa ao app que suporta HDR10, HLG e cores amplas. Uma tela sem HDR não vai mostrar essa faixa extra.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-6">
+          <h3>Spoof do tamanho da RAM <small lang="en" dir="ltr">RAM Size Spoof</small> <code dir="ltr">ram=</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para jogos que escolhem o nível de qualidade pela quantidade de memória.</dd></div><div><dt>Como funciona</dt><dd>O app lê o total que você escolher, de 4 a 32 GB, no Android e em /proc/meminfo. Você não ganha memória: escolher muito mais do que tem pode fazer um jogo pesado fechar.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-7">
+          <h3>Ocultar a limitação por temperatura <small lang="en" dir="ltr">Hide Thermal Throttling</small> <code dir="ltr">nothermal</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para evitar que um jogo reduza os FPS ou os gráficos quando percebe calor.</dd></div><div><dt>Como funciona</dt><dd>O app sempre vê um celular frio. O sistema mantém a própria proteção, mas o celular pode esquentar mais.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-8">
+          <h3>Modo de jogo: Desempenho <small lang="en" dir="ltr">Game Mode: Performance</small> <code dir="ltr">gamemode</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para jogos que oferecem mais quando o Android está no modo de desempenho.</dd></div><div><dt>Como funciona</dt><dd>O modo de jogo do Android responde &quot;desempenho&quot; a esse app. Isso não aumenta a velocidade da CPU nem da GPU.</dd></div></dl>
+        </article>
+        <article class="opt" id="hardware-9">
+          <h3>Bloquear CPU <small lang="en" dir="ltr">Block CPU</small> <code dir="ltr">blocked</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Manter o processador real para este app, por exemplo um banco.</dd></div><div><dt>Como funciona</dt><dd>É o contrário do spoof de CPU, então só um dos dois pode ficar ativado.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="ids">
+      <div class="gsec__head"><h2>Identificadores</h2><p class="lead">Números que os apps usam para reconhecer o seu celular.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/editor.webp"><img src="../../assets/shots/editor.webp" alt="COPG Next WebUI: Identificadores" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="ids-1">
+          <h3>Spoof do Android ID <small lang="en" dir="ltr">Spoof Android ID</small> <code dir="ltr">aid</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para que um app não reconheça este celular pelo Android ID.</dd></div><div><dt>Como funciona</dt><dd>O app recebe outro ID, sempre o mesmo para ele e diferente para cada app. Você também pode digitar um exato.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-2">
+          <h3>Spoof do Boot ID <small lang="en" dir="ltr">Spoof Boot ID</small> <code dir="ltr">bootid</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>O Android cria um número a cada reinício, e alguns apps o usam para rastrear você.</dd></div><div><dt>Como funciona</dt><dd>Escolha Estável (um por app), Novo a cada abertura (como se o celular tivesse reiniciado) ou Fixo (o seu próprio).</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-3">
+          <h3>Spoof do GSF ID <small lang="en" dir="ltr">GSF ID Spoof</small> <code dir="ltr">gsf</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Ocultar o ID que os serviços do Google dão ao seu celular.</dd></div><div><dt>Como funciona</dt><dd>O app lê outro número. Muitos apps modernos nem conseguem lê-lo.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-4">
+          <h3>Spoof do ID de publicidade <small lang="en" dir="ltr">Spoof Advertising ID</small> <code dir="ltr">gaid</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para que os anúncios não consigam ligar este app aos outros.</dd></div><div><dt>Como funciona</dt><dd>O app recebe um ID de publicidade só dele. Se você desativou a personalização de anúncios no Android, ele continua vendo zeros.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-5">
+          <h3>Spoof do Widevine <small lang="en" dir="ltr">Widevine Spoof</small> <code dir="ltr">drm</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para apps que verificam o nível de proteção de vídeo (L1, L2 ou L3) ou o ID dele.</dd></div><div><dt>Como funciona</dt><dd>O app lê o nível e os IDs que você escolher. Os serviços de vídeo conferem o nível real nos servidores deles, então isso não libera HD.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-6">
+          <h3>Spoof de IMEI, IMSI e ICCID <small lang="en" dir="ltr">IMEI, IMSI &amp; ICCID Spoof</small> <code dir="ltr">imei= · imsi= · iccid=</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Ocultar os números do seu celular e do seu SIM.</dd></div><div><dt>Como funciona</dt><dd>O app recebe os que você digitar ou gerar. Desde o Android 10, apps comuns não conseguem lê-los, então isso só importa para apps com permissões especiais.</dd></div></dl>
+        </article>
+        <article class="opt" id="ids-7">
+          <h3>Spoof do endereço MAC <small lang="en" dir="ltr">MAC Address Spoof</small> <code dir="ltr">wifimac= · btmac=</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Ocultar o endereço do seu Wi‑Fi e Bluetooth.</dd></div><div><dt>Como funciona</dt><dd>O app vê os endereços que você digitar ou gerar. Sua conexão real não muda.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="network">
+      <div class="gsec__head"><h2>SIM, local e rede</h2><p class="lead">Onde o app acredita que você está e como você se conecta.</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="network-1">
+          <h3>SIM / operadora <small lang="en" dir="ltr">SIM / carrier</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para que um app veja uma operadora e um país diferentes dos seus.</dd></div><div><dt>Como funciona</dt><dd>Ele lê a operadora que você escolher na lista. Se você não tiver SIM, ele pode ver um virtual. Isso não dá sinal nem dados móveis.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-2">
+          <h3>Localização <small lang="en" dir="ltr">Location</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para que um app veja você em outro lugar.</dd></div><div><dt>Como funciona</dt><dd>Escolha um país e uma cidade ou um ponto no mapa. Também funciona com apps que localizam você pelos serviços do Google Play. Um servidor ainda pode ver o seu endereço IP.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-3">
+          <h3>Região <small lang="en" dir="ltr">Region</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Abrir um app em outro idioma ou com outro fuso horário.</dd></div><div><dt>Como funciona</dt><dd>Só esse app lê o idioma e o fuso horário que você escolher. O Android continua com os seus.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-4">
+          <h3>Spoof da torre de celular <small lang="en" dir="ltr">Cell Tower Spoof</small> <code dir="ltr">cell=</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para apps que descobrem onde você está pela torre de celular.</dd></div><div><dt>Como funciona</dt><dd>O app lê os números de torre que você digitar. É preciso ter um SIM funcionando, porque a opção só altera uma torre que já existe.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-5">
+          <h3>Proxy para este app <small lang="en" dir="ltr">Proxy for This App</small> <code dir="ltr">proxy=</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Passar um app por um proxy sem mexer no resto.</dd></div><div><dt>Como funciona</dt><dd>Você digita servidor:porta. Os apps que usam a conexão normal do Android respeitam o proxy; muitos jogos usam a própria rede e o ignoram.</dd></div></dl>
+        </article>
+        <article class="opt" id="network-6">
+          <h3>Ocultar VPN <small lang="en" dir="ltr">Hide VPN</small> <code dir="ltr">hidevpn</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para apps que se recusam a funcionar com uma VPN.</dd></div><div><dt>Como funciona</dt><dd>O app não vê a VPN, mas o tráfego dele continua passando por ela.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="system">
+      <div class="gsec__head"><h2>Sistema e app</h2><p class="lead">Detalhes mais finos que alguns apps verificam.</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="system-1">
+          <h3>Spoof de propriedades COW <small lang="en" dir="ltr">COW Prop Spoof</small> <code dir="ltr">cow</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para jogos escritos em código nativo que ainda reconhecem o seu celular real.</dd></div><div><dt>Como funciona</dt><dd>Também muda as propriedades do sistema, incluindo a plataforma do chip, em uma cópia privada para esse app. É o melhor complemento de um perfil de aparelho.</dd></div></dl>
+        </article>
+        <article class="opt" id="system-2">
+          <h3>Ocultar as opções do desenvolvedor <small lang="en" dir="ltr">Hide Developer Options</small> <code dir="ltr">hidedev</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para apps que reclamam da depuração USB.</dd></div><div><dt>Como funciona</dt><dd>Esse app vê as opções do desenvolvedor e a depuração desativadas. Nas suas configurações elas continuam ativadas.</dd></div></dl>
+        </article>
+        <article class="opt" id="system-3">
+          <h3>Ocultar a localização simulada <small lang="en" dir="ltr">Mock Location Hide</small> <code dir="ltr">mock</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Se você usa um app de GPS falso e outro app o detecta.</dd></div><div><dt>Como funciona</dt><dd>As localizações chegam sem a marca de &quot;simulada&quot;.</dd></div></dl>
+        </article>
+        <article class="opt" id="system-4">
+          <h3>Simular instalação pela Play Store <small lang="en" dir="ltr">Fake Play Install Source</small> <code dir="ltr">playsrc</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para apps que exigem ter sido instalados pela Play Store.</dd></div><div><dt>Como funciona</dt><dd>O app lê a Play Store como origem da instalação. Isso não passa por verificações feitas em um servidor.</dd></div></dl>
+        </article>
+        <article class="opt" id="system-5">
+          <h3>Permitir capturas de tela <small lang="en" dir="ltr">Allow Screenshots</small> <code dir="ltr">allowss</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para capturar ou gravar a tela em apps que bloqueiam isso.</dd></div><div><dt>Como funciona</dt><dd>O pedido do app para bloquear capturas é ignorado. Vídeos protegidos ainda podem sair pretos.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="comfort">
+      <div class="gsec__head"><h2>Enquanto você joga</h2><p class="lead">Estas opções afetam o celular inteiro, mas só enquanto o jogo está aberto. Suas configurações voltam quando você sai.</p></div>
+      <div class="gsec__body">
+        <div class="opts">
+        <article class="opt" id="comfort-1">
+          <h3>Não perturbe <small lang="en" dir="ltr">Do Not Disturb</small> <code dir="ltr">dnd</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Sem chamadas nem notificações no meio da partida.</dd></div><div><dt>Como funciona</dt><dd>Ativa o Não perturbe quando o jogo abre e volta à sua configuração quando você sai.</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-2">
+          <h3>Desativar o brilho automático <small lang="en" dir="ltr">Disable Auto-Brightness</small> <code dir="ltr">dab</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para que a tela não escureça nem clareie sozinha.</dd></div><div><dt>Como funciona</dt><dd>Mantém o brilho atual e depois restaura o modo automático.</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-3">
+          <h3>Manter a tela ligada <small lang="en" dir="ltr">Keep Screen On</small> <code dir="ltr">kso</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Para que a tela não apague se você não tocar nela.</dd></div><div><dt>Como funciona</dt><dd>O tempo limite da tela fica pausado enquanto o jogo está aberto.</dd></div></dl>
+        </article>
+        <article class="opt" id="comfort-4">
+          <h3>Desativar os logs <small lang="en" dir="ltr">Disable Logging</small> <code dir="ltr">nolog</code></h3>
+          <dl><div><dt>Para que serve</dt><dd>Liberar um pouco de CPU enquanto você joga.</dd></div><div><dt>Como funciona</dt><dd>Pausa o log do sistema e o reinicia quando você sai. Desative esta opção se quiser usar o relatório de spoof.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="actions">
+      <div class="gsec__head"><h2>O menu ⋮ de cada app</h2><p class="lead">Biblioteca → Pacotes → ⋮ em qualquer app.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/actions.webp"><img src="../../assets/shots/actions.webp" alt="COPG Next WebUI: O menu ⋮ de cada app" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="actions-1">
+          <h3>Editar perfil <small lang="en" dir="ltr">Edit profile</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Mudar o aparelho ou as opções de um app.</dd></div><div><dt>Como funciona</dt><dd>Abre o editor. As mudanças valem na próxima vez que o app abrir.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-2">
+          <h3>Copiar configurações para outro app <small lang="en" dir="ltr">Copy settings to another app</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Configurar vários jogos do mesmo jeito sem repetir cada passo.</dd></div><div><dt>Como funciona</dt><dd>Escolha o outro app e ele recebe o mesmo aparelho e as mesmas opções. IMEI, endereços MAC e IDs exatos não são copiados.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-3">
+          <h3>Relatório de spoof <small lang="en" dir="ltr">Spoof report</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Descobrir se tudo funciona de verdade e, quando não funciona, por quê.</dd></div><div><dt>Como funciona</dt><dd>Veja a seção abaixo.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-4">
+          <h3>Reabrir com perfil <small lang="en" dir="ltr">Relaunch with profile</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Aplicar o que você acabou de mudar.</dd></div><div><dt>Como funciona</dt><dd>Fecha o app por completo e o abre de novo.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-5">
+          <h3>Forçar parada <small lang="en" dir="ltr">Force stop</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Fechar um app por completo.</dd></div><div><dt>Como funciona</dt><dd>Igual ao botão do próprio Android.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-6">
+          <h3>Informações do app <small lang="en" dir="ltr">App info</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Ir para as configurações do app no Android.</dd></div><div><dt>Como funciona</dt><dd>Abre a tela do sistema: permissões, armazenamento, bateria.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-7">
+          <h3>Limpar dados <small lang="en" dir="ltr">Clear data</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Fazer o app começar do zero, por exemplo se ele guardou a sua GPU real.</dd></div><div><dt>Como funciona</dt><dd>Apaga logins, dados salvos localmente e cache. Pede confirmação antes e não pode ser desfeito.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-8">
+          <h3>Desinstalar <small lang="en" dir="ltr">Uninstall</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Remover o app do celular.</dd></div><div><dt>Como funciona</dt><dd>Pede confirmação antes. O perfil dele no COPG continua na lista.</dd></div></dl>
+        </article>
+        <article class="opt" id="actions-9">
+          <h3>Remover da lista <small lang="en" dir="ltr">Remove from list</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Voltar ao normal nesse app.</dd></div><div><dt>Como funciona</dt><dd>O COPG Next deixa de mexer nele na próxima vez que ele abrir. O app continua instalado.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="report">
+      <div class="gsec__head"><h2>Relatório de spoof</h2><p class="lead">Abre o app por alguns segundos e mostra o que ele recebe.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/report.webp"><img src="../../assets/shots/report.webp" alt="COPG Next WebUI: Relatório de spoof" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="report-1">
+          <h3>COPG neste app <small lang="en" dir="ltr">COPG in this app</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Verificar se o módulo entrou no app.</dd></div><div><dt>Como funciona</dt><dd>Se falhar aqui, a causa costuma ser o Zygisk desativado ou outro módulo.</dd></div></dl>
+        </article>
+        <article class="opt" id="report-2">
+          <h3>Aparelho e chip, CPU, GPU <small lang="en" dir="ltr">Device and chip, CPU, GPU</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Ver se o app lê os valores que você escolheu.</dd></div><div><dt>Como funciona</dt><dd>Cada parte indica Aplicado, Parcial ou Não aplicado, com o valor que o app vê ao lado do seu valor real.</dd></div></dl>
+        </article>
+        <article class="opt" id="report-3">
+          <h3>Arquivos do sistema <small lang="en" dir="ltr">System files</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Verificar /sys e /proc/meminfo.</dd></div><div><dt>Como funciona</dt><dd>Conta quantos dos arquivos combinam com o perfil.</dd></div></dl>
+        </article>
+        <article class="opt" id="report-4">
+          <h3>Relatórios salvos <small lang="en" dir="ltr">Saved reports</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Comparar o antes e o depois de uma mudança.</dd></div><div><dt>Como funciona</dt><dd>Os cinco últimos de cada app ficam salvos, e ele diz o que mudou.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="devices">
+      <div class="gsec__head"><h2>Aparelhos</h2><p class="lead">Biblioteca → Aparelhos: os celulares que você pode escolher.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/devices.webp"><img src="../../assets/shots/devices.webp" alt="COPG Next WebUI: Aparelhos" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="devices-1">
+          <h3>Adicionar <small lang="en" dir="ltr">Add</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Criar um celular que não está na lista.</dd></div><div><dt>Como funciona</dt><dd>Você preenche o modelo, o fabricante e o fingerprint. O que deixar vazio continua real.</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-2">
+          <h3>Editar ✎ <small lang="en" dir="ltr">Edit ✎</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Ajustar os dados de um celular.</dd></div><div><dt>Como funciona</dt><dd>A mudança chega a todos os apps que o usam.</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-3">
+          <h3>Compartilhar e Importar <small lang="en" dir="ltr">Share and Import</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Passar um celular para um amigo ou para o seu outro aparelho.</dd></div><div><dt>Como funciona</dt><dd>Salva um arquivo sem números de série nem Android ID; Importar lê esse arquivo.</dd></div></dl>
+        </article>
+        <article class="opt" id="devices-4">
+          <h3>Conteúdo novo <small lang="en" dir="ltr">New content</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Receber novos celulares, jogos, CPUs e GPUs sem atualizar o módulo.</dd></div><div><dt>Como funciona</dt><dd>A WebUI mostra cada novidade pelo nome e você decide. Se os dados de um celular foram corrigidos, ela oferece a mudança.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gsec" id="settings">
+      <div class="gsec__head"><h2>Configurações</h2><p class="lead">O próprio painel de controle.</p></div>
+      <div class="gsec__body gsec__body--shot">
+        <figure class="shot"><a href="../../assets/shots/settings.webp"><img src="../../assets/shots/settings.webp" alt="COPG Next WebUI: Configurações" width="540" height="1200" loading="lazy"></a></figure>
+        <div class="opts">
+        <article class="opt" id="settings-1">
+          <h3>Tema e cor de destaque <small lang="en" dir="ltr">Theme and Accent</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Deixar a WebUI do jeito que você gosta.</dd></div><div><dt>Como funciona</dt><dd>Claro, escuro, AMOLED ou automático, e 13 cores mais a sua própria.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-2">
+          <h3>Animação de abertura <small lang="en" dir="ltr">Opening animation</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Ativar ou desativar o logo 3D.</dd></div><div><dt>Como funciona</dt><dd>Desativada, a WebUI abre direto. Um toque também pula a animação.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-3">
+          <h3>Idioma e tela cheia <small lang="en" dir="ltr">Language and Fullscreen</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Mudar o idioma ou ocultar as barras do sistema.</dd></div><div><dt>Como funciona</dt><dd>Oito idiomas. A mudança é imediata.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-4">
+          <h3>Logs de depuração <small lang="en" dir="ltr">Debug Logs</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Ver mais detalhes no console quando algo falha.</dd></div><div><dt>Como funciona</dt><dd>Deixe desativado no uso normal.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-5">
+          <h3>Buscar conteúdo novo <small lang="en" dir="ltr">Check for new content</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Receber um aviso quando houver novos celulares ou jogos.</dd></div><div><dt>Como funciona</dt><dd>Verifica de tempos em tempos quando você abre a WebUI. &quot;Verificar agora&quot; busca na hora.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-6">
+          <h3>Integrações <small lang="en" dir="ltr">Integrations</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Verificar se root, Zygisk e o motor estão bem.</dd></div><div><dt>Como funciona</dt><dd>Mostra o estado e a versão de cada um.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-7">
+          <h3>Backup e sincronização <small lang="en" dir="ltr">Backup &amp; Sync</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Não perder os seus perfis.</dd></div><div><dt>Como funciona</dt><dd>Exporte e importe a sua configuração. As dez últimas versões também são salvas automaticamente.</dd></div></dl>
+        </article>
+        <article class="opt" id="settings-8">
+          <h3>Exportar relatório de erro <small lang="en" dir="ltr">Export bug report</small></h3>
+          <dl><div><dt>Para que serve</dt><dd>Pedir ajuda com tudo o que é necessário.</dd></div><div><dt>Como funciona</dt><dd>Cria um arquivo com logs e configuração. Confira antes de compartilhar: ele contém a sua lista de apps.</dd></div></dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+  <p class="note">Capturas da v0.1.0 em um Redmi Note 13. A WebUI tem 8 idiomas, mas ainda não o português: aqui os nomes das opções estão traduzidos do inglês.</p>
+</main>
+
+<footer class="foot">
+  <p><span data-i18n="foot">O COPG Next é um fork do COPG de Alireza Parsi. Para ter todos os recursos originais, apoie-o com uma licença oficial COPG PRO.</span> <a href="https://github.com/AlirezaParsi/COPG">COPG</a> · <a href="https://vendors.copg.my">COPG PRO</a></p>
+  <p>Apache-2.0 · <a href="https://github.com/kevxngg/COPG-Next">github.com/kevxngg/COPG-Next</a></p>
+</footer>
+<script src="../../tour-i18n.js?v=1"></script>
+<script src="../../i18n.js?v=6"></script>
+<script src="../../main.js?v=4"></script>
+</body>
+</html>
