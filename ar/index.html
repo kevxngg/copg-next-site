@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-page-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>COPG Next — وحدة Zygisk لنظام Android · امنح كل تطبيق هاتفه الخاص.</title>
+<meta name="description" content="الألعاب والتطبيقات التي تختارها تعتقد أنها تعمل على جهاز آخر — الطراز والمعالج ومعالج الرسوم والمعرّفات وشريحة SIM والمنطقة — بينما يبقى باقي هاتفك كما هو تمامًا.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:title" content="COPG Next — وحدة Zygisk لنظام Android · امنح كل تطبيق هاتفه الخاص.">
+<meta property="og:description" content="الألعاب والتطبيقات التي تختارها تعتقد أنها تعمل على جهاز آخر — الطراز والمعالج ومعالج الرسوم والمعرّفات وشريحة SIM والمنطقة — بينما يبقى باقي هاتفك كما هو تمامًا.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="COPG Next">
+<meta property="og:url" content="https://kevxngg.github.io/copg-next-site/ar/">
+<meta property="og:image" content="https://kevxngg.github.io/copg-next-site/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kevxngg.github.io/copg-next-site/ar/">
+<!-- alternates -->
+<link rel="alternate" hreflang="en" href="https://kevxngg.github.io/copg-next-site/">
+<link rel="alternate" hreflang="es" href="https://kevxngg.github.io/copg-next-site/es/">
+<link rel="alternate" hreflang="pt" href="https://kevxngg.github.io/copg-next-site/pt/">
+<link rel="alternate" hreflang="fr" href="https://kevxngg.github.io/copg-next-site/fr/">
+<link rel="alternate" hreflang="de" href="https://kevxngg.github.io/copg-next-site/de/">
+<link rel="alternate" hreflang="ru" href="https://kevxngg.github.io/copg-next-site/ru/">
+<link rel="alternate" hreflang="ar" href="https://kevxngg.github.io/copg-next-site/ar/">
+<link rel="alternate" hreflang="hi" href="https://kevxngg.github.io/copg-next-site/hi/">
+<link rel="alternate" hreflang="id" href="https://kevxngg.github.io/copg-next-site/id/">
+<link rel="alternate" hreflang="zh" href="https://kevxngg.github.io/copg-next-site/zh/">
+<link rel="alternate" hreflang="ja" href="https://kevxngg.github.io/copg-next-site/ja/">
+<link rel="alternate" hreflang="ko" href="https://kevxngg.github.io/copg-next-site/ko/">
+<link rel="alternate" hreflang="x-default" href="https://kevxngg.github.io/copg-next-site/">
+<!-- /alternates -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "COPG Next",
+ "alternateName": [
+  "COPGNext",
+  "COPG-Next"
+ ],
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Android 10+",
+ "url": "https://kevxngg.github.io/copg-next-site/",
+ "downloadUrl": "https://github.com/kevxngg/COPG-Next/releases/latest",
+ "license": "https://www.apache.org/licenses/LICENSE-2.0",
+ "isAccessibleForFree": true,
+ "author": {
+  "@type": "Person",
+  "name": "kevxngg",
+  "url": "https://github.com/kevxngg"
+ },
+ "sameAs": [
+  "https://github.com/kevxngg/COPG-Next"
+ ],
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<link rel="icon" href="../assets/logo.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png?v=2" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/logo.svg?v=2">
+<link rel="stylesheet" href="../style.css?v=4">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <video class="bg__video" src="../assets/bg.mp4" autoplay muted loop playsinline preload="auto"></video>
+  <div class="bg__shade"></div>
+</div>
+
+<header class="nav">
+  <a class="nav__brand" href="#top"><img src="../assets/logo.svg?v=2" alt="" width="28" height="28">COPG Next</a>
+  <nav class="nav__links">
+    <a href="#how" data-i18n="nav_how">طريقة العمل</a>
+    <a href="#features" data-i18n="nav_features">الميزات</a>
+    <a href="#install" data-i18n="nav_install">التثبيت</a>
+    <a href="#faq" data-i18n="nav_faq">الأسئلة</a>
+  </nav>
+  <div class="lang">
+    <button class="lang__btn" id="lang" type="button" aria-haspopup="listbox" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span class="lang__cur"></span>
+      <svg class="lang__chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <ul class="lang__menu" hidden role="listbox" tabindex="-1" data-i18n-label="lang_label" aria-label="Language"></ul>
+  </div>
+  <a class="btn btn--small" href="https://github.com/kevxngg/COPG-Next/releases/latest" data-i18n="nav_download">تنزيل</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="hero__eyebrow reveal"><span class="dot"></span><span data-version>أحدث إصدار</span> · <span data-i18n="hero_eyebrow">وحدة Zygisk لنظام Android</span></p>
+    <h1 class="hero__title reveal" aria-label="COPG Next"><span class="hero__copg">COPG</span> <span class="hero__next">Next</span></h1>
+    <p class="hero__tag reveal" data-i18n="hero_tag">امنح كل تطبيق هاتفه الخاص.</p>
+    <p class="hero__lead reveal" data-i18n="hero_lead">الألعاب والتطبيقات التي تختارها تعتقد أنها تعمل على جهاز آخر — الطراز والمعالج ومعالج الرسوم والمعرّفات وشريحة SIM والمنطقة — بينما يبقى باقي هاتفك كما هو تمامًا.</p>
+    <div class="hero__cta reveal">
+      <a class="btn" href="https://github.com/kevxngg/COPG-Next/releases/latest">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span data-i18n="cta_download">تنزيل أحدث إصدار</span>
+      </a>
+      <a class="btn btn--ghost" href="https://github.com/kevxngg/COPG-Next" data-i18n="cta_source">عرض الشيفرة على GitHub</a>
+    </div>
+    <ul class="hero__facts reveal">
+      <li><strong data-i18n="f1">مفتوح المصدر</strong><span>Apache-2.0</span></li>
+      <li><strong data-i18n="f2">لكل تطبيق</strong><span data-i18n="f2d">لا شيء على مستوى النظام</span></li>
+      <li><strong data-i18n="f3">دون إعادة تشغيل</strong><span data-i18n="f3d">يُطبَّق عند الفتح التالي</span></li>
+      <li><strong>Android 10+</strong><span>arm64</span></li>
+    </ul>
+  </section>
+
+  <section class="section" id="what">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="what_k">ما هو</p>
+      <h2 data-i18n="what_h">هاتف رائد مختلف لكل لعبة، وهاتفك الحقيقي لكل ما عدا ذلك.</h2>
+    </div>
+    <div class="cards cards--3">
+      <article class="card reveal"><h3 data-i18n="w1">افتح ما تخفيه الألعاب</h3><p data-i18n="w1p">كثير من الألعاب تحتفظ بأوضاع الإطارات العالية والرسومات عالية الدقة والميزات المميزة لقائمة قصيرة من الهواتف الرائدة. يجعل COPG Next اللعبة ترى أحدها لتعرض الخيارات نفسها.</p></article>
+      <article class="card reveal"><h3 data-i18n="w2">محصور في عملية واحدة</h3><p data-i18n="w2p">تُطبَّق الملفات الشخصية داخل التطبيق الذي تختاره فقط، لحظة تشغيله. لا يُكتب شيء في أقسام النظام، ولا تُعدَّل أي خدمة، وتبقى التطبيقات الأخرى ترى جهازك الحقيقي.</p></article>
+      <article class="card reveal"><h3 data-i18n="w3">يُدار من واجهة WebUI</h3><p data-i18n="w3p">لوحة تحكم داخل الوحدة: اختر تطبيقًا، وعيّن له جهازًا، وفعّل الخيارات، ثم أعد تشغيله. تصل الأجهزة والألعاب والمعالجات الجديدة عبر الإنترنت بأسمائها قبل إضافتها.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="how_k">طريقة العمل</p>
+      <h2 data-i18n="how_h">من لمس الأيقونة إلى الجهاز المزيّف، في خمس خطوات.</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="step__n">01</span><div><h3 data-i18n="s1">‏Zygote يبدأ التطبيق</h3><p data-i18n="s1p">كل تطبيق Android ينشأ من zygote. يتيح Zygisk ‏(Zygisk Next أو ReZygisk) للوحدة أن تعمل في تلك اللحظة، قبل أن يشغّل التطبيق أي شيفرة خاصة به.</p></div></li>
+      <li class="step reveal"><span class="step__n">02</span><div><h3 data-i18n="s2">‏COPG Next يراجع قائمته</h3><p data-i18n="s2p">إذا كان التطبيق في إعداداتك يُحمَّل ملفه الشخصي، وإلا تنسحب الوحدة ويبدأ التطبيق دون أي تغيير.</p></div></li>
+      <li class="step reveal"><span class="step__n">03</span><div><h3 data-i18n="s3">تبديل الجهاز والمعالج</h3><p data-i18n="s3p">تتغير خصائص النظام عبر نسخة خاصة لتلك العملية وحدها، ويُركَّب ملف ‎/proc/cpuinfo‎ مزيّف لا يراه إلا التطبيق.</p></div></li>
+      <li class="step reveal"><span class="step__n">04</span><div><h3 data-i18n="s4">ومعالج الرسوم والهوية أيضًا</h3><p data-i18n="s4p">يُعاد كتابة اسم معالج الرسوم في OpenGL ES وVulkan وEGL وتعريف الشركة المصنّعة. وتمر المعرّفات وDRM والشاشة والشبكة عبر محرك خطافات يُحمَّل فقط في التطبيقات التي تستخدمها.</p></div></li>
+      <li class="step reveal"><span class="step__n">05</span><div><h3 data-i18n="s5">احذفه فيختفي</h3><p data-i18n="s5p">أزل التطبيق من القائمة وسيبدأ نظيفًا في المرة التالية. دون إعادة تشغيل ودون بقايا.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="section" id="features">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="feat_k">الميزات</p>
+      <h2 data-i18n="feat_h">كل ما يمكن لتطبيق أن يقرأه عن هاتفك، لكل تطبيق على حدة.</h2>
+    </div>
+    <div class="cards cards--grid">
+      <article class="card reveal"><span class="card__tag" data-i18n="t_device">الجهاز</span><h3 data-i18n="c1">ملفات الأجهزة</h3><p data-i18n="c1p">العلامة والطراز والشركة المصنّعة والبصمة وSDK وحقول Build المتقدمة. اختيار جهاز يفعّل أيضًا معالج ومعالج رسوم شريحته الحقيقية.</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_hw">العتاد</span><h3>CPU</h3><p data-i18n="c2p">ملف ‎/proc/cpuinfo‎ مزيّف للتطبيق وحده — Snapdragon 8 Gen 3 و8 Elite و8 Elite Gen 5 وغيرها — مع وضع لحظر المعالج.</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_hw">العتاد</span><h3>GPU</h3><p data-i18n="c3p">اسم معالج الرسوم ومصنّعه ومعرّفاته وإصدارات تعريفه في كل مسارات القراءة المعروفة، من OpenGL ES وVulkan حتى تعريف الشركة المصنّعة.</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_display">الشاشة</span><h3 data-i18n="c4">معدل التحديث والكثافة</h3><p data-i18n="c4p">الهرتز وDPI اللذان يقرأهما التطبيق، للألعاب التي تحدّ الإطارات حسب ما تظنه عن شاشتك.</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_identity">الهوية</span><h3 data-i18n="c5">المعرّفات وDRM</h3><p data-i18n="c5p">Android ID وboot ID وGSF ومعرّف الإعلانات ومستوى Widevine وIMEI وIMSI وICCID وعناوين MAC — مشتقة أو محددة.</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_network">الشبكة</span><h3 data-i18n="c6">الشريحة والمنطقة والموقع</h3><p data-i18n="c6p">المشغّل والبلد، اللغة والمنطقة الزمنية، مدينة أو نقطة على الخريطة، برج الاتصال، وكيل لكل تطبيق وإخفاء VPN.</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_privacy">الخصوصية</span><h3 data-i18n="c7">سلوك التطبيق</h3><p data-i18n="c7p">إخفاء خيارات المطوّر والموقع الوهمي، وإظهار متجر Play مصدرًا للتثبيت، وإعدادات راحة أثناء اللعب.</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_diag">التشخيص</span><h3 data-i18n="c8">تقرير التزييف</h3><p data-i18n="c8p">شاهد ما يتلقاه التطبيق فعلًا، جزءًا بجزء، مع السبب عندما لا يُطبَّق شيء، والوحدات التي تعترض الطريق.</p></article>
+    </div>
+    <p class="note reveal" data-i18n="feat_note">تزييف معالج الرسوم يغيّر ما يقرأه التطبيق فقط. يبقى معالجك الحقيقي وامتداداته وأداؤه كما هي. الإطارات أو الخيارات الإضافية تعتمد على كل لعبة وخوادمها.</p>
+  </section>
+
+  <section class="section" id="install">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="inst_k">التثبيت</p>
+      <h2 data-i18n="inst_h">أربعة متطلبات، خمس خطوات.</h2>
+    </div>
+    <div class="split">
+      <div class="card reveal">
+        <h3 data-i18n="need">تحتاج إلى</h3>
+        <dl class="req">
+          <div><dt>Android</dt><dd data-i18n="r1">‏10 أو أحدث · المعرّفات والمنطقة تحتاج 12+</dd></div>
+          <div><dt data-i18n="r2t">البنية</dt><dd>ARM64 (arm64-v8a)</dd></div>
+          <div><dt>Root</dt><dd data-i18n="r3">KernelSU أو APatch أو Magisk — واحد فقط مثبّت</dd></div>
+          <div><dt>Zygisk</dt><dd data-i18n="r4">Zygisk Next أو ReZygisk (مع إيقاف Zygisk المدمج في Magisk)</dd></div>
+        </dl>
+      </div>
+      <ol class="card reveal list">
+        <li data-i18n="i1">نزّل ملف ZIP من أحدث إصدار.</li>
+        <li data-i18n="i2">ثبّته من مدير الروت ← الوحدات ← التثبيت من التخزين.</li>
+        <li data-i18n="i3">أعد التشغيل مرة واحدة.</li>
+        <li data-i18n="i4">افتح WebUI ← المكتبة ← الحزم ← إضافة، واختر التطبيق وعيّن له جهازًا.</li>
+        <li data-i18n="i5">اضغط ⋮ ← إعادة التشغيل بالملف الشخصي. انتهى.</li>
+      </ol>
+    </div>
+    <p class="note reveal" data-i18n="inst_note">تصل التحديثات عبر مدير الروت مثل أي وحدة وتحتفظ بإعداداتك. معرّف الوحدة هو COPG، لذا تحل محل COPG الأصلي بدل أن تُثبَّت بجانبه.</p>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="faq_k">الأسئلة</p>
+      <h2 data-i18n="faq_h">من المفيد معرفته.</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary data-i18n="q1">هل ستفتح اللعبة دائمًا 120 إطارًا؟</summary><p data-i18n="a1">لا. يغيّر COPG Next ما تقرأه اللعبة عن جهازك. أما الخيارات التي تعرضها فتقررها اللعبة وغالبًا خوادمها.</p></details>
+      <details class="reveal"><summary data-i18n="q2">هل يؤثر على تطبيقات أخرى أو على النظام؟</summary><p data-i18n="a2">لا. تعيش الملفات الشخصية داخل عملية كل تطبيق تضيفه. يبقى النظام وبقية التطبيقات ترى هاتفك الحقيقي.</p></details>
+      <details class="reveal"><summary data-i18n="q3">شيء ما لا يُطبَّق. من أين أبدأ؟</summary><p data-i18n="a3">افتح ⋮ ← تقرير التزييف في التطبيق. يعرض كل جزء: مطبَّق أو جزئي أو غير مطبَّق، مع السبب — مثل وحدة LSPosed/Vector أخرى تستهدف التطبيق نفسه.</p></details>
+      <details class="reveal"><summary data-i18n="q4">هل هذا COPG الأصلي؟</summary><p data-i18n="a4">لا. ‏COPG Next نسخة مفتوحة المصدر متفرعة من COPG لـ Alireza Parsi، بمحرك أصلي مُعاد كتابته وميزات جديدة. لا تتضمن ولا تنسخ ولا تفتح الملفات المغلقة أو ميزات PRO في الأصل.</p></details>
+    </div>
+  </section>
+
+  <section class="final reveal">
+    <h2 data-i18n="final_h">مستعد لتمنح ألعابك هاتفًا رائدًا؟</h2>
+    <p data-i18n="final_p">مجاني ومفتوح المصدر ويُحدَّث عبر مدير الروت.</p>
+    <div class="hero__cta">
+      <a class="btn" href="https://github.com/kevxngg/COPG-Next/releases/latest" data-i18n="cta_download">تنزيل أحدث إصدار</a>
+      <a class="btn btn--ghost" href="https://github.com/kevxngg/COPG-Next/issues" data-i18n="cta_bug">الإبلاغ عن خطأ</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><span data-i18n="foot">‏COPG Next نسخة متفرعة من COPG لـ Alireza Parsi. للحصول على كل الميزات الأصلية، ادعمه بترخيص COPG PRO الرسمي.</span> <a href="https://github.com/AlirezaParsi/COPG">COPG</a> · <a href="https://vendors.copg.my">COPG PRO</a></p>
+  <p>Apache-2.0 · <a href="https://github.com/kevxngg/COPG-Next">github.com/kevxngg/COPG-Next</a></p>
+</footer>
+<script src="../i18n.js?v=5"></script>
+<script src="../main.js?v=4"></script>
+</body>
+</html>

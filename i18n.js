@@ -411,7 +411,11 @@ foot:"COPG Next는 Alireza Parsi의 COPG 포크입니다. 원본의 모든 기�
   EN.v_latest = 'Latest release'; EN.v_avail = '{v} available';
   const KEY = 'copg-site-lang';
 
+  // Static per-language pages (es/, ru/…) are fixed to their language; see build.js.
+  const PAGE = document.documentElement.dataset.pageLang;
+
   function detect() {
+    if (PAGE) return PAGE;
     try { const saved = localStorage.getItem(KEY); if (saved && (saved === 'en' || T[saved])) return saved; } catch (_) {}
     for (const l of navigator.languages || [navigator.language || 'en']) {
       const base = String(l).toLowerCase().split('-')[0];
@@ -431,7 +435,7 @@ foot:"COPG Next는 Alireza Parsi의 COPG 포크입니다. 원본의 모든 기�
     if (cur) cur.textContent = NAMES[lang];
     document.querySelectorAll('.lang__opt').forEach(o => o.setAttribute('aria-selected', String(o.dataset.lang === lang)));
     const menu = document.querySelector('.lang__menu'); if (menu) menu.setAttribute('aria-label', t('lang_label'));
-    document.title = 'COPG Next — ' + t('hero_tag');
+    document.title = 'COPG Next — ' + t('hero_eyebrow') + ' · ' + t('hero_tag');
   }
 
   // Custom menu: the native <select> list can't be styled.
@@ -454,7 +458,7 @@ foot:"COPG Next는 Alireza Parsi의 COPG 포크입니다. 원본의 모든 기�
     let hideTimer;
     const open = () => { clearTimeout(hideTimer); menu.hidden = false; void menu.offsetWidth; box.classList.add('is-open'); btn.setAttribute('aria-expanded', 'true'); setActive(opts.findIndex(o => o.dataset.lang === lang)); menu.focus({ preventScroll: true }); };
     const close = (focusBtn) => { if (!box.classList.contains('is-open')) return; box.classList.remove('is-open'); clearTimeout(hideTimer); hideTimer = setTimeout(() => { menu.hidden = true; }, 160); btn.setAttribute('aria-expanded', 'false'); opts.forEach(o => o.classList.remove('is-active')); if (focusBtn) btn.focus(); };
-    const choose = code => { lang = code; try { localStorage.setItem(KEY, lang); } catch (_) {} apply(); close(true); };
+    const choose = code => { lang = code; try { localStorage.setItem(KEY, lang); } catch (_) {} if (PAGE && lang !== PAGE) { location.href = '../' + (lang === 'en' ? '' : lang + '/'); return; } apply(); close(true); };
     btn.addEventListener('click', () => (box.classList.contains('is-open') ? close() : open()));
     btn.addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); open(); } });
     menu.addEventListener('click', e => { const o = e.target.closest('.lang__opt'); if (o) choose(o.dataset.lang); });

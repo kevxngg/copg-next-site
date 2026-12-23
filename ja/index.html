@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ja" dir="ltr" data-page-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>COPG Next — Android 向け Zygisk モジュール · アプリごとに、専用のスマホを。</title>
+<meta name="description" content="選んだゲームやアプリは、別の端末で動いていると認識します——機種、CPU、GPU、識別子、SIM、地域まで。スマホのほかの部分はそのままです。">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:title" content="COPG Next — Android 向け Zygisk モジュール · アプリごとに、専用のスマホを。">
+<meta property="og:description" content="選んだゲームやアプリは、別の端末で動いていると認識します——機種、CPU、GPU、識別子、SIM、地域まで。スマホのほかの部分はそのままです。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="COPG Next">
+<meta property="og:url" content="https://kevxngg.github.io/copg-next-site/ja/">
+<meta property="og:image" content="https://kevxngg.github.io/copg-next-site/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kevxngg.github.io/copg-next-site/ja/">
+<!-- alternates -->
+<link rel="alternate" hreflang="en" href="https://kevxngg.github.io/copg-next-site/">
+<link rel="alternate" hreflang="es" href="https://kevxngg.github.io/copg-next-site/es/">
+<link rel="alternate" hreflang="pt" href="https://kevxngg.github.io/copg-next-site/pt/">
+<link rel="alternate" hreflang="fr" href="https://kevxngg.github.io/copg-next-site/fr/">
+<link rel="alternate" hreflang="de" href="https://kevxngg.github.io/copg-next-site/de/">
+<link rel="alternate" hreflang="ru" href="https://kevxngg.github.io/copg-next-site/ru/">
+<link rel="alternate" hreflang="ar" href="https://kevxngg.github.io/copg-next-site/ar/">
+<link rel="alternate" hreflang="hi" href="https://kevxngg.github.io/copg-next-site/hi/">
+<link rel="alternate" hreflang="id" href="https://kevxngg.github.io/copg-next-site/id/">
+<link rel="alternate" hreflang="zh" href="https://kevxngg.github.io/copg-next-site/zh/">
+<link rel="alternate" hreflang="ja" href="https://kevxngg.github.io/copg-next-site/ja/">
+<link rel="alternate" hreflang="ko" href="https://kevxngg.github.io/copg-next-site/ko/">
+<link rel="alternate" hreflang="x-default" href="https://kevxngg.github.io/copg-next-site/">
+<!-- /alternates -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "COPG Next",
+ "alternateName": [
+  "COPGNext",
+  "COPG-Next"
+ ],
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Android 10+",
+ "url": "https://kevxngg.github.io/copg-next-site/",
+ "downloadUrl": "https://github.com/kevxngg/COPG-Next/releases/latest",
+ "license": "https://www.apache.org/licenses/LICENSE-2.0",
+ "isAccessibleForFree": true,
+ "author": {
+  "@type": "Person",
+  "name": "kevxngg",
+  "url": "https://github.com/kevxngg"
+ },
+ "sameAs": [
+  "https://github.com/kevxngg/COPG-Next"
+ ],
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<link rel="icon" href="../assets/logo.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png?v=2" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/logo.svg?v=2">
+<link rel="stylesheet" href="../style.css?v=4">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <video class="bg__video" src="../assets/bg.mp4" autoplay muted loop playsinline preload="auto"></video>
+  <div class="bg__shade"></div>
+</div>
+
+<header class="nav">
+  <a class="nav__brand" href="#top"><img src="../assets/logo.svg?v=2" alt="" width="28" height="28">COPG Next</a>
+  <nav class="nav__links">
+    <a href="#how" data-i18n="nav_how">仕組み</a>
+    <a href="#features" data-i18n="nav_features">機能</a>
+    <a href="#install" data-i18n="nav_install">インストール</a>
+    <a href="#faq" data-i18n="nav_faq">よくある質問</a>
+  </nav>
+  <div class="lang">
+    <button class="lang__btn" id="lang" type="button" aria-haspopup="listbox" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span class="lang__cur"></span>
+      <svg class="lang__chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <ul class="lang__menu" hidden role="listbox" tabindex="-1" data-i18n-label="lang_label" aria-label="Language"></ul>
+  </div>
+  <a class="btn btn--small" href="https://github.com/kevxngg/COPG-Next/releases/latest" data-i18n="nav_download">ダウンロード</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="hero__eyebrow reveal"><span class="dot"></span><span data-version>最新版</span> · <span data-i18n="hero_eyebrow">Android 向け Zygisk モジュール</span></p>
+    <h1 class="hero__title reveal" aria-label="COPG Next"><span class="hero__copg">COPG</span> <span class="hero__next">Next</span></h1>
+    <p class="hero__tag reveal" data-i18n="hero_tag">アプリごとに、専用のスマホを。</p>
+    <p class="hero__lead reveal" data-i18n="hero_lead">選んだゲームやアプリは、別の端末で動いていると認識します——機種、CPU、GPU、識別子、SIM、地域まで。スマホのほかの部分はそのままです。</p>
+    <div class="hero__cta reveal">
+      <a class="btn" href="https://github.com/kevxngg/COPG-Next/releases/latest">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span data-i18n="cta_download">最新版をダウンロード</span>
+      </a>
+      <a class="btn btn--ghost" href="https://github.com/kevxngg/COPG-Next" data-i18n="cta_source">GitHub でソースを見る</a>
+    </div>
+    <ul class="hero__facts reveal">
+      <li><strong data-i18n="f1">オープンソース</strong><span>Apache-2.0</span></li>
+      <li><strong data-i18n="f2">アプリ単位</strong><span data-i18n="f2d">システム全体には影響なし</span></li>
+      <li><strong data-i18n="f3">再起動不要</strong><span data-i18n="f3d">次回起動時に反映</span></li>
+      <li><strong>Android 10+</strong><span>arm64</span></li>
+    </ul>
+  </section>
+
+  <section class="section" id="what">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="what_k">これは何か</p>
+      <h2 data-i18n="what_h">ゲームごとに別のフラッグシップを。それ以外はいつものスマホで。</h2>
+    </div>
+    <div class="cards cards--3">
+      <article class="card reveal"><h3 data-i18n="w1">ゲームが隠す設定を解放</h3><p data-i18n="w1p">多くのゲームは、高フレームレートや高画質、プレミアム設定を一部のフラッグシップ機だけに用意しています。COPG Next はゲームにその機種を見せ、同じ設定を選べるようにします。</p></article>
+      <article class="card reveal"><h3 data-i18n="w2">ひとつのプロセスだけに作用</h3><p data-i18n="w2p">プロファイルは選んだアプリの中だけで、起動した瞬間から適用されます。システム領域には何も書き込まず、システムサービスも変更しません。ほかのアプリは本当の端末を見たままです。</p></article>
+      <article class="card reveal"><h3 data-i18n="w3">WebUI で管理</h3><p data-i18n="w3p">モジュール内蔵のコントロールパネルで、アプリを選び、端末を割り当て、オプションを切り替えて再起動するだけ。新しい端末、ゲーム、CPU、GPU はオンラインで届き、追加前に名前が表示されます。</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="how_k">仕組み</p>
+      <h2 data-i18n="how_h">アイコンをタップしてから偽装された端末になるまで、5 ステップ。</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="step__n">01</span><div><h3 data-i18n="s1">Zygote がアプリを起動</h3><p data-i18n="s1p">Android アプリはすべて zygote から生まれます。Zygisk（Zygisk Next または ReZygisk）により、アプリ自身のコードが動く前のその瞬間にモジュールが動作できます。</p></div></li>
+      <li class="step reveal"><span class="step__n">02</span><div><h3 data-i18n="s2">COPG Next がリストを確認</h3><p data-i18n="s2p">アプリが設定にあればプロファイルを読み込み、なければモジュールは外れてアプリはそのまま起動します。</p></div></li>
+      <li class="step reveal"><span class="step__n">03</span><div><h3 data-i18n="s3">端末と CPU を入れ替え</h3><p data-i18n="s3p">システムプロパティはそのプロセス専用のコピーで変更され、偽の /proc/cpuinfo はアプリからだけ見える場所にマウントされます。</p></div></li>
+      <li class="step reveal"><span class="step__n">04</span><div><h3 data-i18n="s4">GPU と識別情報も</h3><p data-i18n="s4p">GPU 名は OpenGL ES、Vulkan、EGL、メーカーのドライバーで書き換えられます。識別子、DRM、ディスプレイ、ネットワークは、必要なアプリにだけ読み込まれるフックエンジンで処理されます。</p></div></li>
+      <li class="step reveal"><span class="step__n">05</span><div><h3 data-i18n="s5">外せば元どおり</h3><p data-i18n="s5p">リストから外せば、次回の起動でクリーンな状態に戻ります。再起動も痕跡もありません。</p></div></li>
+    </ol>
+  </section>
+
+  <section class="section" id="features">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="feat_k">機能</p>
+      <h2 data-i18n="feat_h">アプリがスマホについて読み取れるものすべてを、アプリごとに。</h2>
+    </div>
+    <div class="cards cards--grid">
+      <article class="card reveal"><span class="card__tag" data-i18n="t_device">端末</span><h3 data-i18n="c1">端末プロファイル</h3><p data-i18n="c1p">ブランド、機種、メーカー、フィンガープリント、SDK、詳細な Build 項目。端末を選ぶと、実際のチップの CPU と GPU も有効になります。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_hw">ハードウェア</span><h3>CPU</h3><p data-i18n="c2p">アプリ専用の偽の /proc/cpuinfo——Snapdragon 8 Gen 3、8 Elite、8 Elite Gen 5 など——と CPU ブロックモード。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_hw">ハードウェア</span><h3>GPU</h3><p data-i18n="c3p">GPU 名、ベンダー、ID、ドライバーバージョンを、OpenGL ES や Vulkan からメーカーのドライバーまで既知のすべての経路で。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_display">ディスプレイ</span><h3 data-i18n="c4">リフレッシュレートと解像度</h3><p data-i18n="c4p">アプリが読み取る Hz と DPI。画面性能でフレームレートを制限するゲームに。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_identity">識別情報</span><h3 data-i18n="c5">識別子と DRM</h3><p data-i18n="c5p">Android ID、boot ID、GSF と広告 ID、Widevine レベル、IMEI、IMSI、ICCID、MAC アドレス——派生値または指定値。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_network">ネットワーク</span><h3 data-i18n="c6">SIM・地域・位置情報</h3><p data-i18n="c6p">キャリアと国、言語とタイムゾーン、都市や地図上の地点、基地局、アプリ別プロキシ、VPN の非表示。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_privacy">プライバシー</span><h3 data-i18n="c7">アプリの動作</h3><p data-i18n="c7p">開発者オプションと仮の位置情報を隠し、インストール元を Play ストアに。プレイ中の快適設定も。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_diag">診断</span><h3 data-i18n="c8">偽装レポート</h3><p data-i18n="c8p">アプリが実際に受け取っている内容を項目ごとに確認。適用されない理由や、邪魔しているモジュールも表示します。</p></article>
+    </div>
+    <p class="note reveal" data-i18n="feat_note">GPU の偽装は、アプリが読み取る情報だけを変えます。実際の GPU、拡張機能、性能は変わりません。追加のフレームレートや画質設定は、各ゲームとそのサーバー次第です。</p>
+  </section>
+
+  <section class="section" id="install">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="inst_k">インストール</p>
+      <h2 data-i18n="inst_h">4 つの条件と 5 つのステップ。</h2>
+    </div>
+    <div class="split">
+      <div class="card reveal">
+        <h3 data-i18n="need">必要なもの</h3>
+        <dl class="req">
+          <div><dt>Android</dt><dd data-i18n="r1">10 以降 · 識別子と地域は 12 以降</dd></div>
+          <div><dt data-i18n="r2t">アーキテクチャ</dt><dd>ARM64 (arm64-v8a)</dd></div>
+          <div><dt>Root</dt><dd data-i18n="r3">KernelSU、APatch、Magisk のいずれかひとつ</dd></div>
+          <div><dt>Zygisk</dt><dd data-i18n="r4">Zygisk Next または ReZygisk（Magisk 内蔵の Zygisk はオフ）</dd></div>
+        </dl>
+      </div>
+      <ol class="card reveal list">
+        <li data-i18n="i1">最新版の ZIP をダウンロード。</li>
+        <li data-i18n="i2">root マネージャー → モジュール → ストレージからインストール。</li>
+        <li data-i18n="i3">一度だけ再起動。</li>
+        <li data-i18n="i4">WebUI → ライブラリ → パッケージ → 追加 で、アプリを選んで端末を割り当て。</li>
+        <li data-i18n="i5">⋮ → プロファイルで再起動 をタップ。完了です。</li>
+      </ol>
+    </div>
+    <p class="note reveal" data-i18n="inst_note">アップデートはほかのモジュールと同じく root マネージャーから届き、設定は保持されます。モジュール ID は COPG なので、元の COPG と並べずに置き換えます。</p>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="faq_k">よくある質問</p>
+      <h2 data-i18n="faq_h">知っておきたいこと。</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary data-i18n="q1">ゲームは必ず 120 FPS になりますか？</summary><p data-i18n="a1">いいえ。COPG Next はゲームが端末について読み取る情報を変えます。どの設定を出すかは、ゲームと多くの場合そのサーバーが決めます。</p></details>
+      <details class="reveal"><summary data-i18n="q2">ほかのアプリやシステムに影響しますか？</summary><p data-i18n="a2">いいえ。プロファイルは追加した各アプリのプロセスの中だけにあります。システムとほかのアプリは本当のスマホを見たままです。</p></details>
+      <details class="reveal"><summary data-i18n="q3">適用されない項目があります。どこから確認すれば？</summary><p data-i18n="a3">アプリの ⋮ → 偽装レポート を開いてください。各項目を適用済み・一部・未適用で示し、理由も表示します——たとえば同じアプリを対象にした別の LSPosed/Vector モジュールなど。</p></details>
+      <details class="reveal"><summary data-i18n="q4">これはオリジナルの COPG ですか？</summary><p data-i18n="a4">いいえ。COPG Next は Alireza Parsi 氏の COPG をもとにしたオープンソースのフォークで、ネイティブエンジンを書き直し、新機能を加えています。オリジナルの非公開バイナリや PRO 機能は含まず、コピーも解除もしません。</p></details>
+    </div>
+  </section>
+
+  <section class="final reveal">
+    <h2 data-i18n="final_h">あなたのゲームにフラッグシップを。</h2>
+    <p data-i18n="final_p">無料・オープンソースで、root マネージャーから更新できます。</p>
+    <div class="hero__cta">
+      <a class="btn" href="https://github.com/kevxngg/COPG-Next/releases/latest" data-i18n="cta_download">最新版をダウンロード</a>
+      <a class="btn btn--ghost" href="https://github.com/kevxngg/COPG-Next/issues" data-i18n="cta_bug">不具合を報告</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><span data-i18n="foot">COPG Next は Alireza Parsi 氏の COPG のフォークです。オリジナルの全機能を使うには、公式 COPG PRO ライセンスで作者を応援してください。</span> <a href="https://github.com/AlirezaParsi/COPG">COPG</a> · <a href="https://vendors.copg.my">COPG PRO</a></p>
+  <p>Apache-2.0 · <a href="https://github.com/kevxngg/COPG-Next">github.com/kevxngg/COPG-Next</a></p>
+</footer>
+<script src="../i18n.js?v=5"></script>
+<script src="../main.js?v=4"></script>
+</body>
+</html>

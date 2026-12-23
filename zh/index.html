@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh" dir="ltr" data-page-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>COPG Next — Android 的 Zygisk 模块 · 让每个应用都拥有自己的手机。</title>
+<meta name="description" content="你选择的游戏和应用会以为自己运行在另一台设备上——型号、CPU、GPU、标识符、SIM 卡和地区——而手机的其他部分完全保持原样。">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:title" content="COPG Next — Android 的 Zygisk 模块 · 让每个应用都拥有自己的手机。">
+<meta property="og:description" content="你选择的游戏和应用会以为自己运行在另一台设备上——型号、CPU、GPU、标识符、SIM 卡和地区——而手机的其他部分完全保持原样。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="COPG Next">
+<meta property="og:url" content="https://kevxngg.github.io/copg-next-site/zh/">
+<meta property="og:image" content="https://kevxngg.github.io/copg-next-site/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kevxngg.github.io/copg-next-site/zh/">
+<!-- alternates -->
+<link rel="alternate" hreflang="en" href="https://kevxngg.github.io/copg-next-site/">
+<link rel="alternate" hreflang="es" href="https://kevxngg.github.io/copg-next-site/es/">
+<link rel="alternate" hreflang="pt" href="https://kevxngg.github.io/copg-next-site/pt/">
+<link rel="alternate" hreflang="fr" href="https://kevxngg.github.io/copg-next-site/fr/">
+<link rel="alternate" hreflang="de" href="https://kevxngg.github.io/copg-next-site/de/">
+<link rel="alternate" hreflang="ru" href="https://kevxngg.github.io/copg-next-site/ru/">
+<link rel="alternate" hreflang="ar" href="https://kevxngg.github.io/copg-next-site/ar/">
+<link rel="alternate" hreflang="hi" href="https://kevxngg.github.io/copg-next-site/hi/">
+<link rel="alternate" hreflang="id" href="https://kevxngg.github.io/copg-next-site/id/">
+<link rel="alternate" hreflang="zh" href="https://kevxngg.github.io/copg-next-site/zh/">
+<link rel="alternate" hreflang="ja" href="https://kevxngg.github.io/copg-next-site/ja/">
+<link rel="alternate" hreflang="ko" href="https://kevxngg.github.io/copg-next-site/ko/">
+<link rel="alternate" hreflang="x-default" href="https://kevxngg.github.io/copg-next-site/">
+<!-- /alternates -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "COPG Next",
+ "alternateName": [
+  "COPGNext",
+  "COPG-Next"
+ ],
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Android 10+",
+ "url": "https://kevxngg.github.io/copg-next-site/",
+ "downloadUrl": "https://github.com/kevxngg/COPG-Next/releases/latest",
+ "license": "https://www.apache.org/licenses/LICENSE-2.0",
+ "isAccessibleForFree": true,
+ "author": {
+  "@type": "Person",
+  "name": "kevxngg",
+  "url": "https://github.com/kevxngg"
+ },
+ "sameAs": [
+  "https://github.com/kevxngg/COPG-Next"
+ ],
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<link rel="icon" href="../assets/logo.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png?v=2" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/logo.svg?v=2">
+<link rel="stylesheet" href="../style.css?v=4">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <video class="bg__video" src="../assets/bg.mp4" autoplay muted loop playsinline preload="auto"></video>
+  <div class="bg__shade"></div>
+</div>
+
+<header class="nav">
+  <a class="nav__brand" href="#top"><img src="../assets/logo.svg?v=2" alt="" width="28" height="28">COPG Next</a>
+  <nav class="nav__links">
+    <a href="#how" data-i18n="nav_how">工作原理</a>
+    <a href="#features" data-i18n="nav_features">功能</a>
+    <a href="#install" data-i18n="nav_install">安装</a>
+    <a href="#faq" data-i18n="nav_faq">常见问题</a>
+  </nav>
+  <div class="lang">
+    <button class="lang__btn" id="lang" type="button" aria-haspopup="listbox" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span class="lang__cur"></span>
+      <svg class="lang__chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <ul class="lang__menu" hidden role="listbox" tabindex="-1" data-i18n-label="lang_label" aria-label="Language"></ul>
+  </div>
+  <a class="btn btn--small" href="https://github.com/kevxngg/COPG-Next/releases/latest" data-i18n="nav_download">下载</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="hero__eyebrow reveal"><span class="dot"></span><span data-version>最新版本</span> · <span data-i18n="hero_eyebrow">Android 的 Zygisk 模块</span></p>
+    <h1 class="hero__title reveal" aria-label="COPG Next"><span class="hero__copg">COPG</span> <span class="hero__next">Next</span></h1>
+    <p class="hero__tag reveal" data-i18n="hero_tag">让每个应用都拥有自己的手机。</p>
+    <p class="hero__lead reveal" data-i18n="hero_lead">你选择的游戏和应用会以为自己运行在另一台设备上——型号、CPU、GPU、标识符、SIM 卡和地区——而手机的其他部分完全保持原样。</p>
+    <div class="hero__cta reveal">
+      <a class="btn" href="https://github.com/kevxngg/COPG-Next/releases/latest">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span data-i18n="cta_download">下载最新版本</span>
+      </a>
+      <a class="btn btn--ghost" href="https://github.com/kevxngg/COPG-Next" data-i18n="cta_source">在 GitHub 查看源码</a>
+    </div>
+    <ul class="hero__facts reveal">
+      <li><strong data-i18n="f1">开源</strong><span>Apache-2.0</span></li>
+      <li><strong data-i18n="f2">按应用</strong><span data-i18n="f2d">不影响整个系统</span></li>
+      <li><strong data-i18n="f3">无需重启</strong><span data-i18n="f3d">下次启动时生效</span></li>
+      <li><strong>Android 10+</strong><span>arm64</span></li>
+    </ul>
+  </section>
+
+  <section class="section" id="what">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="what_k">这是什么</p>
+      <h2 data-i18n="what_h">每个游戏一台不同的旗舰机，其他一切仍是你的真机。</h2>
+    </div>
+    <div class="cards cards--3">
+      <article class="card reveal"><h3 data-i18n="w1">解锁游戏隐藏的内容</h3><p data-i18n="w1p">许多游戏只为少数旗舰机开放高帧率、高清画质或高级选项。COPG Next 让游戏看到其中一台，从而提供相同的选项。</p></article>
+      <article class="card reveal"><h3 data-i18n="w2">只作用于一个进程</h3><p data-i18n="w2p">配置只在你选择的应用启动时、在其内部生效。不写入系统分区，不修改系统服务，其他应用看到的仍是你的真实设备。</p></article>
+      <article class="card reveal"><h3 data-i18n="w3">通过 WebUI 管理</h3><p data-i18n="w3p">模块内置的控制面板：选择应用、分配设备、开关选项并重新启动。新的设备、游戏、CPU 和 GPU 会在线推送，添加前会列出名称。</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="how_k">工作原理</p>
+      <h2 data-i18n="how_h">从点击图标到伪装设备，只需五步。</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="step__n">01</span><div><h3 data-i18n="s1">Zygote 启动应用</h3><p data-i18n="s1p">每个 Android 应用都由 zygote 派生。Zygisk（Zygisk Next 或 ReZygisk）让模块在这一刻运行，早于应用自身的任何代码。</p></div></li>
+      <li class="step reveal"><span class="step__n">02</span><div><h3 data-i18n="s2">COPG Next 检查列表</h3><p data-i18n="s2p">如果应用在你的配置中，就加载它的配置；否则模块自行卸载，应用原样启动。</p></div></li>
+      <li class="step reveal"><span class="step__n">03</span><div><h3 data-i18n="s3">替换设备和 CPU</h3><p data-i18n="s3p">系统属性通过仅属于该进程的私有副本修改，伪造的 /proc/cpuinfo 只挂载在该应用可见的位置。</p></div></li>
+      <li class="step reveal"><span class="step__n">04</span><div><h3 data-i18n="s4">GPU 和身份随之改变</h3><p data-i18n="s4p">GPU 名称在 OpenGL ES、Vulkan、EGL 和厂商驱动中被改写。标识符、DRM、显示和网络通过钩子引擎处理，且只加载到需要它们的应用中。</p></div></li>
+      <li class="step reveal"><span class="step__n">05</span><div><h3 data-i18n="s5">移除即恢复</h3><p data-i18n="s5p">把应用移出列表，下次启动即恢复干净。无需重启，不留痕迹。</p></div></li>
+    </ol>
+  </section>
+
+  <section class="section" id="features">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="feat_k">功能</p>
+      <h2 data-i18n="feat_h">应用能读取的关于手机的一切，都可按应用设置。</h2>
+    </div>
+    <div class="cards cards--grid">
+      <article class="card reveal"><span class="card__tag" data-i18n="t_device">设备</span><h3 data-i18n="c1">设备配置</h3><p data-i18n="c1p">品牌、型号、制造商、指纹、SDK 及高级 Build 字段。选择设备时也会启用其真实芯片的 CPU 和 GPU。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_hw">硬件</span><h3>CPU</h3><p data-i18n="c2p">仅对应用可见的伪造 /proc/cpuinfo——Snapdragon 8 Gen 3、8 Elite、8 Elite Gen 5 等——以及屏蔽 CPU 模式。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_hw">硬件</span><h3>GPU</h3><p data-i18n="c3p">GPU 名称、厂商、ID 和驱动版本，覆盖所有已知读取路径，从 OpenGL ES、Vulkan 到厂商驱动。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_display">显示</span><h3 data-i18n="c4">刷新率与密度</h3><p data-i18n="c4p">应用读取的刷新率和 DPI，适用于根据屏幕能力限制帧率的游戏。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_identity">身份</span><h3 data-i18n="c5">标识符与 DRM</h3><p data-i18n="c5p">Android ID、boot ID、GSF 与广告 ID、Widevine 级别、IMEI、IMSI、ICCID 和 MAC 地址——派生或指定。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_network">网络</span><h3 data-i18n="c6">SIM、地区与位置</h3><p data-i18n="c6p">运营商和国家、语言和时区、城市或地图位置、基站、按应用代理以及隐藏 VPN。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_privacy">隐私</span><h3 data-i18n="c7">应用行为</h3><p data-i18n="c7p">隐藏开发者选项和模拟位置，报告 Play 商店为安装来源，并在游戏时提供舒适设置。</p></article>
+      <article class="card reveal"><span class="card__tag" data-i18n="t_diag">诊断</span><h3 data-i18n="c8">伪装报告</h3><p data-i18n="c8p">逐项查看应用实际收到的内容，未生效时给出原因，并列出造成干扰的模块。</p></article>
+    </div>
+    <p class="note reveal" data-i18n="feat_note">GPU 伪装只改变应用读取到的信息。你的真实 GPU、扩展和性能保持不变。额外的帧率或画质选项取决于各个游戏及其服务器。</p>
+  </section>
+
+  <section class="section" id="install">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="inst_k">安装</p>
+      <h2 data-i18n="inst_h">四个条件，五个步骤。</h2>
+    </div>
+    <div class="split">
+      <div class="card reveal">
+        <h3 data-i18n="need">你需要</h3>
+        <dl class="req">
+          <div><dt>Android</dt><dd data-i18n="r1">10 或更高 · 标识符和地区需要 12+</dd></div>
+          <div><dt data-i18n="r2t">架构</dt><dd>ARM64 (arm64-v8a)</dd></div>
+          <div><dt>Root</dt><dd data-i18n="r3">KernelSU、APatch 或 Magisk——只能安装一个</dd></div>
+          <div><dt>Zygisk</dt><dd data-i18n="r4">Zygisk Next 或 ReZygisk（关闭 Magisk 内置 Zygisk）</dd></div>
+        </dl>
+      </div>
+      <ol class="card reveal list">
+        <li data-i18n="i1">从最新版本下载 ZIP。</li>
+        <li data-i18n="i2">在 root 管理器中 → 模块 → 从存储安装。</li>
+        <li data-i18n="i3">重启一次。</li>
+        <li data-i18n="i4">打开 WebUI → 库 → 应用包 → 添加，选择应用并分配设备。</li>
+        <li data-i18n="i5">点击 ⋮ → 使用配置重新启动。完成。</li>
+      </ol>
+    </div>
+    <p class="note reveal" data-i18n="inst_note">更新会像其他模块一样通过 root 管理器推送，并保留你的配置。模块 ID 为 COPG，因此会替换原版 COPG，而不是并存安装。</p>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section__head reveal">
+      <p class="kicker" data-i18n="faq_k">常见问题</p>
+      <h2 data-i18n="faq_h">值得了解。</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary data-i18n="q1">游戏一定能解锁 120 帧吗？</summary><p data-i18n="a1">不一定。COPG Next 改变的是游戏读取到的设备信息。游戏为该设备提供哪些选项，由游戏本身、通常也由其服务器决定。</p></details>
+      <details class="reveal"><summary data-i18n="q2">会影响其他应用或系统吗？</summary><p data-i18n="a2">不会。配置只存在于你添加的每个应用的进程中。系统和其他应用看到的仍是你的真实手机。</p></details>
+      <details class="reveal"><summary data-i18n="q3">某项没有生效，从哪里开始排查？</summary><p data-i18n="a3">在应用上打开 ⋮ → 伪装报告。它会显示每一项是已生效、部分生效还是未生效，以及原因——例如另一个 LSPosed/Vector 模块作用于同一应用。</p></details>
+      <details class="reveal"><summary data-i18n="q4">这是原版 COPG 吗？</summary><p data-i18n="a4">不是。COPG Next 是 Alireza Parsi 所作 COPG 的开源分支，重写了原生引擎并加入新功能。它不包含、不复制、也不解锁原版的闭源二进制文件或 PRO 功能。</p></details>
+    </div>
+  </section>
+
+  <section class="final reveal">
+    <h2 data-i18n="final_h">准备好让你的游戏用上旗舰机了吗？</h2>
+    <p data-i18n="final_p">免费、开源，并通过 root 管理器更新。</p>
+    <div class="hero__cta">
+      <a class="btn" href="https://github.com/kevxngg/COPG-Next/releases/latest" data-i18n="cta_download">下载最新版本</a>
+      <a class="btn btn--ghost" href="https://github.com/kevxngg/COPG-Next/issues" data-i18n="cta_bug">报告问题</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><span data-i18n="foot">COPG Next 是 Alireza Parsi 所作 COPG 的分支。如需原版全部功能，请购买官方 COPG PRO 许可支持作者。</span> <a href="https://github.com/AlirezaParsi/COPG">COPG</a> · <a href="https://vendors.copg.my">COPG PRO</a></p>
+  <p>Apache-2.0 · <a href="https://github.com/kevxngg/COPG-Next">github.com/kevxngg/COPG-Next</a></p>
+</footer>
+<script src="../i18n.js?v=5"></script>
+<script src="../main.js?v=4"></script>
+</body>
+</html>
